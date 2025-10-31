@@ -1,0 +1,77 @@
+# .gitignore para proyecto Python con venv y carpeta models (modelos IA locales)
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+
+# Python packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Installer / logs
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+
+# Test / coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# Type checkers / caches
+.mypy_cache/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / credentials
+.env
+.env.* 
+credentials.json
+secret-*.json
+
+# Model files: ignorar modelos grandes locales (ej. Llama)
+# Ignora todo dentro de /models/ pero permite README/.gitkeep si quieres mantener la carpeta vacía en el repo
+/models/*
+!/models/README.md
+!/models/.gitkeep
+
+# Extensiones de pesos/modelos (por si aparecen fuera de /models/)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.onnx
+*.tflite
+*.pb
+
+# Otros archivos que no suelen versionarse
+*.sqlite3
+*.db
