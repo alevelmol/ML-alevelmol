@@ -27,8 +27,8 @@ def test_scrape_jobs():
 def desglosar_trabajos(trabajos):
     # devuelve lista de tuplas (title, company, description)
     return [
-        (t, c, d)
-        for t, c, d in zip(trabajos["title"], trabajos["company"], trabajos["description"])
+        (i, t, c, d)
+        for i, t, c, d in zip(trabajos["id"],trabajos["title"], trabajos["company"], trabajos["description"])
     ]
 
 def llm_request(prompt):
@@ -42,12 +42,12 @@ def llm_request(prompt):
     text = response.json()["choices"][0]["message"]["content"]
     return text
 
-def extraer_salarios(trabajos):
+def extraer_salarios(trabajos, pais):
     trabajos_desglosados = desglosar_trabajos(trabajos)
     salarios = dict()
-    for titulo, empresa, descripcion in trabajos_desglosados:
+    for id, titulo, empresa, descripcion in trabajos_desglosados:
         prompt1 = (
-            f"Dame el salario anual para el puesto de: {titulo} en la empresa: {empresa} en España."
+            f"Dame el salario anual para el puesto de: {titulo} en la empresa: {empresa} en {pais}."
             " Si solo puedes estimar un rango y la media, devuélvelos exactamente así:"
             " 'Rango: XX.XXX€ - YY.YYY€\nMedia: ZZ.ZZZ€.'"
             " No incluyas explicaciones ni ningún otro texto, solo el rango y la media, exactamente como en el ejemplo."
@@ -60,14 +60,14 @@ def extraer_salarios(trabajos):
         else:
             salario_l = "Rango: N/A Media: N/A"
 
-        key = (empresa.strip(), titulo.strip())
+        key = (id.strip(), empresa.strip(), titulo.strip())
         salarios[key] = salario_l.strip() if isinstance(salario_l, str) else salario_l
     return salarios
 
 def extraer_herramientas(trabajos):
     trabajos_desglosados = desglosar_trabajos(trabajos)
     herramientas = dict()
-    for titulo, empresa, descripcion in trabajos_desglosados:
+    for id, titulo, empresa, descripcion in trabajos_desglosados:
         prompt2 = (
             f"Lee SOLO el texto que sigue y extrae literalmente todas las herramientas, lenguajes y conocimientos técnicos para análisis de datos QUE APARECEN TAL CUAL en el texto, como Excel, Python, AWS, Spark, Hadoop, SQL, PowerBI, Tableau, etc."
             " NO inventes herramientas, NO añadas ninguna que no esté escrita explícitamente."
@@ -101,7 +101,22 @@ def extraer_empleados(trabajos):
     return empleados
         
 
-
+def extraer_beneficios(trabajos, pais):
+    trabajos_desglosados = desglosar_trabajos(trabajos)
+    beneficios = dict()
+    for id, titulo, empresa, descripcion in trabajos_desglosados:
+        prompt3 = (
+            f"Eres un sistema de traducción profesional. Tu única tarea es traducir descripciones de empleo del idioma del pais {pais} al español. Mantén el formato original (bullet points, encabezados). No añadidas notas, comentarios ni introducciones. Preserva los términos técnicos como \"Python\", \"SQL\", \"Cloud\" o \"Big Data\"."
+            f"Lee SOLO el texto que sigue y extrae literalmente todos los beneficios, ventajas, perks o similares que se mencionan en la descripción del trabajo para el puesto de {titulo} en la empresa {empresa} en {pais}."
+            " NO inventes beneficios, NO añadas ninguno que no esté escrito explícitamente."
+            " Devuelve solo una lista separada por comas con los nombres tal como aparecen en la descripción."
+            " No pongas ninguna explicación, introducción, ni palabras extra: solo la lista."
+            f" Texto: '''{descripcion}'''"
+        )
+        beneficio = llm_request(prompt3)
+        beneficios[(empresa.strip(), titulo.strip())] = beneficio.strip() if isinstance(beneficio, str) else beneficio
+    return beneficios
+        
 
 def ejecutar_scrape_jobs(site_name, search_term, location, results_wanted, country_indeed):
     jobs = scrape_jobs(
@@ -123,59 +138,186 @@ def ejecutar_scrape_jobs(site_name, search_term, location, results_wanted, count
     print(f"Scraping completado. Resultados guardados en {file_name}")
     return jobs
 
+def extraer_pais_desde_filename(nombre_archivo):
+    # Espera formato: data_analyst_jobs_PAIS_xx_xx_xxxx.csv
+    match = re.search(r"data_analyst_jobs_(.*?)_\d{2}_\d{2}_\d{4}\.csv$", nombre_archivo)
+    if not match:
+        return None
+    return match.group(1).replace('_', ' ').strip().title()
+
 def listar_csv():
     # List CSV files in the 'scrap' directory
-    csv_files = [f"scrap/{f}" for f in os.listdir('scrap') if f.endswith('.csv')]
+    csv_files = [f for f in os.listdir('scrap') if f.endswith('.csv')]
     if not csv_files:
         print("No se encontraron archivos CSV en el directorio 'scrap'.")
         return None
 
     print("Archivos CSV disponibles:")
+    archivos = []
     for idx, file in enumerate(csv_files, start=1):
-        print(f"{idx}. {file}")
+        pais = extraer_pais_desde_filename(file) or "Desconocido"
+        archivos.append({"ruta": f"scrap/{file}", "pais": pais})
+        print(f"{idx}. scrap/{file} (País: {pais})")
 
     while True:
         try:
             opcion = int(input("Selecciona el número del archivo CSV que deseas usar: "))
-            if 1 <= opcion <= len(csv_files):
-                return csv_files[opcion - 1]
+            if 1 <= opcion <= len(archivos):
+                return archivos[opcion - 1]
             else:
                 print("Opción no válida. Intenta de nuevo.")
         except ValueError:
             print("Entrada no válida. Por favor, introduce un número.")
 
 def extraer_salarios_desde_csv():
-    csv_file = listar_csv()
-    if not csv_file:
+    seleccion = listar_csv()
+    if not seleccion:
         return
 
-    trabajos = pd.read_csv(csv_file)
-    salarios = extraer_salarios(trabajos)
+    trabajos = pd.read_csv(seleccion["ruta"])
+    salarios = extraer_salarios(trabajos, seleccion["pais"])
+    
+    def parsear_salario(salario_str):
+        """Parsea el string de salario y devuelve rango, min, max, media"""
+        if pd.isna(salario_str) or "N/A" in str(salario_str):
+            return "N/A", None, None, None
+        
+        # Buscar rango: XX.XXX€ - YY.YYY€
+        rango_match = re.search(r'Rango:\s*(\d{1,3}(?:[.,]\d{3})*€?)\s*-\s*(\d{1,3}(?:[.,]\d{3})*€?)', salario_str)
+        # Buscar media: ZZ.ZZZ€
+        media_match = re.search(r'Media:\s*(\d{1,3}(?:[.,]\d{3})*€?)', salario_str)
+        
+        if rango_match:
+            min_sal = rango_match.group(1).replace('.', '').replace('€', '').strip()
+            max_sal = rango_match.group(2).replace('.', '').replace('€', '').strip()
+            rango = f"{rango_match.group(1)} - {rango_match.group(2)}"
+        else:
+            min_sal, max_sal, rango = None, None, "N/A"
+        
+        if media_match:
+            media = media_match.group(1).replace('.', '').replace('€', '').strip()
+        else:
+            media = None
+        
+        return rango, min_sal, max_sal, media
+    
+    # Inicializar columnas
+    trabajos["Range Salary (LLM)"] = None
+    trabajos["min_salary (LLM)"] = None
+    trabajos["max_salary (LLM)"] = None
+    trabajos["avg_salary (LLM)"] = None
+    
     print("Salarios extraídos:")
-    for key, salario in salarios.items():
-        print(f"Empresa: {key[0]}, Título: {key[1]}, Salario: {salario}")
+    for idx, row in trabajos.iterrows():
+        id_val = str(row.get("id", "")).strip()
+        empresa = str(row.get("company", "")).strip()
+        titulo = str(row.get("title", "")).strip()
+        key = (id_val, empresa, titulo)
+        
+        if key in salarios:
+            salario_str = salarios[key]
+            print(f"Id: {id_val}, Empresa: {empresa}, Título: {titulo}, Salario: {salario_str}")
+            
+            rango, min_sal, max_sal, media = parsear_salario(salario_str)
+            trabajos.at[idx, "Range Salary (LLM)"] = rango
+            trabajos.at[idx, "min_salary (LLM)"] = min_sal
+            trabajos.at[idx, "max_salary (LLM)"] = max_sal
+            trabajos.at[idx, "avg_salary (LLM)"] = media
+    
+    # Guardar CSV actualizado
+    trabajos.to_csv(seleccion["ruta"], index=False)
+    print(f"\nCSV actualizado con salarios: {seleccion['ruta']}")
+
+
 
 def extraer_herramientas_desde_csv():
-    csv_file = listar_csv()
-    if not csv_file:
+    seleccion = listar_csv()
+    if not seleccion:
         return
 
-    trabajos = pd.read_csv(csv_file)
+    trabajos = pd.read_csv(seleccion["ruta"])
     herramientas = extraer_herramientas(trabajos)
     print("Herramientas extraídas:")
     for key, herramienta in herramientas.items():
-        print(f"Empresa: {key[0]}, Título: {key[1]}, Herramientas: {herramienta}")
+        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Herramientas: {herramienta}")
 
 def extraer_empleados_desde_csv():
-    csv_file = listar_csv()
-    if not csv_file:
+    seleccion = listar_csv()
+    if not seleccion:
         return
 
-    trabajos = pd.read_csv(csv_file)
+    trabajos = pd.read_csv(seleccion["ruta"])
     empleados = extraer_empleados(trabajos)
     print("Empleados extraídos:")
     for key, empleado in empleados.items():
-        print(f"Empresa: {key[0]}, Título: {key[1]}, Empleados: {empleado}")
+        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Empleados: {empleado}")
+
+def extraer_beneficios_desde_csv():
+    seleccion = listar_csv()
+    if not seleccion:
+        return
+
+    trabajos = pd.read_csv(seleccion["ruta"])
+    beneficios = extraer_beneficios(trabajos, seleccion["pais"])
+    print("Beneficios extraídos:")
+    for key, beneficio in beneficios.items():
+        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Beneficios: {beneficio}")
+    
+def precarga_csv():
+    selection = listar_csv()
+    if not selection:
+        return
+    trabajos = pd.read_csv(selection["ruta"])
+
+    def obtener_columna(df, opciones):
+        for col in opciones:
+            if col in df.columns:
+                return df[col]
+        return pd.Series([None] * len(df))
+
+    # Mapeo de columnas: nombre en JOBS.csv -> lista de posibles nombres en CSV origen
+    mapeo_columnas = {
+        "Id": ["id", "job_id", "jobId"],
+        "Job": ["title", "job", "puesto", "position", "role"],
+        "Description": ["description", "descripcion", "desc"],
+        "Company": ["company", "compania", "empresa"],
+        "Location": ["location", "localizacion", "ubicacion"],
+        "Jornada": ["job_type", "type", "tipo", "jornada"],
+        "Remoto": ["is_remote", "remote", "remoto"],
+        "Nivel": ["job_level", "level", "nivel"],
+        "Funcion": ["job_function", "function", "funcion"],
+        "Industria": ["company_industry", "industry", "industria"],
+        "Range Salary (LLM)": ["Range Salary (LLM)", "range_salary_llm", "salario_range_llm"],
+        "min_salary (LLM)": ["min_salary (LLM)", "min_salary_llm", "salario_min_llm"],
+        "max_salary (LLM)": ["max_salary (LLM)", "max_salary_llm", "salario_max_llm"],
+        "avg_salary (LLM)": ["avg_salary (LLM)", "avg_salary_llm", "salario_avg_llm"],
+    }
+
+    os.makedirs("data", exist_ok=True)
+    ruta_global = "data/JOBS.csv"
+    existe = os.path.exists(ruta_global)
+
+    # Leer columnas existentes de JOBS.csv
+    if existe:
+        try:
+            columnas_destino = pd.read_csv(ruta_global, nrows=0).columns.str.strip().tolist()
+        except Exception:
+            columnas_destino = list(mapeo_columnas.keys())
+    else:
+        columnas_destino = list(mapeo_columnas.keys())
+
+    # Crear DataFrame vacío con todas las columnas destino
+    datos = pd.DataFrame({col: [None] * len(trabajos) for col in columnas_destino})
+
+    # Llenar solo las columnas que están en el mapeo
+    for col_destino in columnas_destino:
+        if col_destino in mapeo_columnas:
+            datos[col_destino] = obtener_columna(trabajos, mapeo_columnas[col_destino])
+
+    datos.to_csv(ruta_global, mode="a", index=False, header=not existe)
+    print(f"Datos añadidos a {ruta_global}")
+
+
 
 def main():
     print(r"""                                                                                                                
@@ -194,6 +336,8 @@ def main():
     print("2. Extraer salarios desde un CSV")
     print("3. Extraer herramientas desde un CSV")
     print("4. Extraer empleados desde un CSV")
+    print("5. Extraer beneficios desde un CSV")
+    print("6. Precargar datos de un CSV a JOBS.csv")
     opcion = input("Introduce el número de la opción deseada: ")
 
     if opcion == "1":
@@ -222,6 +366,14 @@ def main():
     elif opcion == "4":
         print("Ejecutando extracción de empleados desde un CSV...")
         extraer_empleados_desde_csv()
+
+    elif opcion == "5":
+        print("Ejecutando extracción de beneficios desde un CSV...")
+        extraer_beneficios_desde_csv()
+
+    elif opcion == "6":
+        print("Ejecutando precarga de datos desde un CSV a JOBS.csv...")
+        precarga_csv()
 
     else:
         print("Opción no válida. Saliendo...")
