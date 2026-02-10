@@ -76,7 +76,8 @@ def extraer_herramientas(trabajos):
             f" Texto: '''{descripcion}'''"
         )
         herramienta = llm_request(prompt2)
-        herramientas[(empresa.strip(), titulo.strip())] = herramienta.strip() if isinstance(herramienta, str) else herramienta
+        key = (id.strip(), empresa.strip(), titulo.strip())
+        herramientas[key] = herramienta.strip() if isinstance(herramienta, str) else herramienta
     return herramientas
 
 def extraer_empleados(trabajos):
@@ -237,9 +238,46 @@ def extraer_herramientas_desde_csv():
 
     trabajos = pd.read_csv(seleccion["ruta"])
     herramientas = extraer_herramientas(trabajos)
+    
+    # Parsear herramientas en listas y obtener todas las herramientas únicas
+    todas_las_herramientas = set()
+    for key, herramientas_str in herramientas.items():
+        if pd.isna(herramientas_str) or herramientas_str == "":
+            continue
+        else:
+            # Dividir por comas y limpiar espacios
+            lista = [h.strip() for h in str(herramientas_str).split(',')]
+            todas_las_herramientas.update(lista)
+    
+    # Inicializar columnas para cada herramienta
+    for herramienta in todas_las_herramientas:
+        if herramienta not in trabajos.columns:
+            trabajos[herramienta] = 0
+    
     print("Herramientas extraídas:")
-    for key, herramienta in herramientas.items():
-        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Herramientas: {herramienta}")
+    for idx, row in trabajos.iterrows():
+        id_val = str(row.get("id", "")).strip()
+        empresa = str(row.get("company", "")).strip()
+        titulo = str(row.get("title", "")).strip()
+        key = (id_val, empresa, titulo)
+        
+        if key in herramientas:
+            herramientas_str = herramientas[key]
+            print(f"Id: {id_val}, Empresa: {empresa}, Título: {titulo}, Herramientas: {herramientas_str}")
+            
+            # Parsear las herramientas para este trabajo
+            if pd.isna(herramientas_str) or herramientas_str == "":
+                herramientas_trabajo = []
+            else:
+                herramientas_trabajo = [h.strip() for h in str(herramientas_str).split(',')]
+            
+            # Establecer 1 para las herramientas que aparecen, 0 para el resto
+            for herramienta in todas_las_herramientas:
+                trabajos.at[idx, herramienta] = 1 if herramienta in herramientas_trabajo else 0
+    
+    # Guardar CSV actualizado
+    trabajos.to_csv(seleccion["ruta"], index=False)
+    print(f"\nCSV actualizado con herramientas: {seleccion['ruta']}")
 
 def extraer_empleados_desde_csv():
     seleccion = listar_csv()
