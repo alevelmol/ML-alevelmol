@@ -9,6 +9,8 @@ from bs4 import BeautifulSoup
 import lxml
 import urllib.request
 from datetime import datetime
+from tqdm import tqdm
+import time
 
 
 def test_scrape_jobs():
@@ -45,7 +47,8 @@ def llm_request(prompt):
 def extraer_salarios(trabajos, pais):
     trabajos_desglosados = desglosar_trabajos(trabajos)
     salarios = dict()
-    for id, titulo, empresa, descripcion in trabajos_desglosados:
+    print(f"\nExtrayendo salarios para {len(trabajos_desglosados)} trabajos...")
+    for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo salarios", unit="trabajo"):
         prompt1 = (
             f"Dame el salario anual para el puesto de: {titulo} en la empresa: {empresa} en {pais}."
             " Si solo puedes estimar un rango y la media, devuélvelos exactamente así:"
@@ -67,7 +70,8 @@ def extraer_salarios(trabajos, pais):
 def extraer_herramientas(trabajos):
     trabajos_desglosados = desglosar_trabajos(trabajos)
     herramientas = dict()
-    for id, titulo, empresa, descripcion in trabajos_desglosados:
+    print(f"\nExtrayendo herramientas para {len(trabajos_desglosados)} trabajos...")
+    for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo herramientas", unit="trabajo"):
         prompt2 = (
             f"Lee SOLO el texto que sigue y extrae literalmente todas las herramientas, lenguajes y conocimientos técnicos para análisis de datos QUE APARECEN TAL CUAL en el texto, como Excel, Python, AWS, Spark, Hadoop, SQL, PowerBI, Tableau, etc."
             " NO inventes herramientas, NO añadas ninguna que no esté escrita explícitamente."
@@ -105,7 +109,8 @@ def extraer_empleados(trabajos):
 def extraer_beneficios(trabajos, pais):
     trabajos_desglosados = desglosar_trabajos(trabajos)
     beneficios = dict()
-    for id, titulo, empresa, descripcion in trabajos_desglosados:
+    print(f"\nExtrayendo beneficios para {len(trabajos_desglosados)} trabajos...")
+    for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo beneficios", unit="trabajo"):
         prompt3 = (
             f"Lee SOLO el texto que sigue y extrae literalmente todos los beneficios, ventajas, perks o similares que se mencionan en la descripción del trabajo."
             " Ejemplos de beneficios: seguro médico, teletrabajo, horario flexible, formación, vehículo de empresa, comedor, guardería, baja parental, etc."
@@ -171,8 +176,8 @@ def listar_csv():
         except ValueError:
             print("Entrada no válida. Por favor, introduce un número.")
 
-def extraer_salarios_desde_csv():
-    seleccion = listar_csv()
+def extraer_salarios_desde_csv(archivo_info=None):
+    seleccion = archivo_info if archivo_info else listar_csv()
     if not seleccion:
         return
 
@@ -232,8 +237,8 @@ def extraer_salarios_desde_csv():
 
 
 
-def extraer_herramientas_desde_csv():
-    seleccion = listar_csv()
+def extraer_herramientas_desde_csv(archivo_info=None):
+    seleccion = archivo_info if archivo_info else listar_csv()
     if not seleccion:
         return
 
@@ -358,8 +363,8 @@ def extraer_empleados_desde_csv():
     for key, empleado in empleados.items():
         print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Empleados: {empleado}")
 
-def extraer_beneficios_desde_csv():
-    seleccion = listar_csv()
+def extraer_beneficios_desde_csv(archivo_info=None):
+    seleccion = archivo_info if archivo_info else listar_csv()
     if not seleccion:
         return
 
@@ -458,8 +463,8 @@ def extraer_beneficios_desde_csv():
     trabajos.to_csv(seleccion["ruta"], index=False)
     print(f"\nCSV actualizado con beneficios: {seleccion['ruta']}")
     
-def precarga_csv():
-    selection = listar_csv()
+def precarga_csv(archivo_info=None):
+    selection = archivo_info if archivo_info else listar_csv()
     if not selection:
         return
     trabajos = pd.read_csv(selection["ruta"])
@@ -501,14 +506,34 @@ def precarga_csv():
     ruta_global = "data/JOBS.csv"
     existe = os.path.exists(ruta_global)
 
-    # Leer columnas existentes de JOBS.csv
+    # Leer IDs existentes para evitar duplicados
+    ids_existentes = set()
     if existe:
         try:
-            columnas_destino = pd.read_csv(ruta_global, nrows=0).columns.str.strip().tolist()
+            df_existente = pd.read_csv(ruta_global)
+            if 'Id' in df_existente.columns:
+                ids_existentes = set(df_existente['Id'].astype(str).str.strip())
+            columnas_destino = df_existente.columns.str.strip().tolist()
         except Exception:
             columnas_destino = list(mapeo_columnas_base.keys()) + columnas_salarios + columnas_beneficios
     else:
         columnas_destino = list(mapeo_columnas_base.keys()) + columnas_salarios + columnas_beneficios
+
+    # Filtrar trabajos para excluir IDs duplicados
+    trabajos_originales = len(trabajos)
+    if ids_existentes:
+        # Obtener IDs de los trabajos nuevos
+        ids_trabajos = obtener_columna(trabajos, ["id", "job_id", "jobId"]).astype(str).str.strip()
+        mascara_nuevos = ~ids_trabajos.isin(ids_existentes)
+        trabajos = trabajos[mascara_nuevos].reset_index(drop=True)
+        
+        trabajos_duplicados = trabajos_originales - len(trabajos)
+        if trabajos_duplicados > 0:
+            print(f"⚠️  Se detectaron {trabajos_duplicados} trabajo(s) duplicado(s). Se omitirán.")
+        
+        if len(trabajos) == 0:
+            print("ℹ️  Todos los trabajos ya existen en JOBS.csv. No hay nada que agregar.")
+            return
 
     # Crear DataFrame vacío con todas las columnas destino
     datos = pd.DataFrame({col: [None] * len(trabajos) for col in columnas_destino})
@@ -542,7 +567,7 @@ def precarga_csv():
             datos[col] = trabajos[col]
 
     datos.to_csv(ruta_global, mode="a", index=False, header=not existe)
-    print(f"Datos añadidos a {ruta_global}")
+    print(f"✓ {len(datos)} registro(s) nuevo(s) añadido(s) a {ruta_global}")
     
     # Resumen de columnas copiadas
     cols_copiadas = [col for col in datos.columns if datos[col].notna().any()]
@@ -551,6 +576,117 @@ def precarga_csv():
     if herramientas_copiadas:
         print(f"Herramientas encontradas: {', '.join(herramientas_copiadas)}")
 
+
+def pipeline_completo():
+    """
+    Procesa automáticamente todos los CSVs encontrados en la carpeta scrap:
+    1. Extrae salarios
+    2. Extrae herramientas
+    3. Extrae beneficios
+    4. Precarga al CSV final (JOBS.csv)
+    """
+    # Listar todos los CSVs en el directorio 'scrap'
+    if not os.path.exists('scrap'):
+        print("No se encontró el directorio 'scrap'.")
+        return
+    
+    csv_files = [f for f in os.listdir('scrap') if f.endswith('.csv')]
+    if not csv_files:
+        print("No se encontraron archivos CSV en el directorio 'scrap'.")
+        return
+    
+    archivos = []
+    for file in csv_files:
+        pais = extraer_pais_desde_filename(file) or "Desconocido"
+        archivos.append({"ruta": f"scrap/{file}", "pais": pais, "nombre": file})
+    
+    # Calcular tiempo estimado (3 extracciones * 5 mins = 15 mins por CSV)
+    tiempo_por_csv = 15  # minutos
+    tiempo_total = len(archivos) * tiempo_por_csv
+    horas = tiempo_total // 60
+    minutos = tiempo_total % 60
+    
+    print(f"\n{'='*70}")
+    print(f"PIPELINE COMPLETO - Procesamiento automático de CSVs")
+    print(f"{'='*70}")
+    print(f"\nArchivos encontrados: {len(archivos)}")
+    for idx, archivo in enumerate(archivos, 1):
+        print(f"  {idx}. {archivo['nombre']} (País: {archivo['pais']})")
+    
+    print(f"\n⏱️  TIEMPO ESTIMADO: ", end="")
+    if horas > 0:
+        print(f"{horas}h {minutos}min")
+    else:
+        print(f"{minutos} minutos")
+    
+    print(f"\n⚠️  ADVERTENCIA: Este proceso realizará:")
+    print(f"   - {len(archivos)} extracciones de salarios")
+    print(f"   - {len(archivos)} extracciones de herramientas")
+    print(f"   - {len(archivos)} extracciones de beneficios")
+    print(f"   - {len(archivos)} precargas al CSV final")
+    print(f"   Total: {len(archivos) * 4} operaciones\n")
+    
+    confirmacion = input("¿Deseas continuar? (s/n): ").lower()
+    if confirmacion != 's':
+        print("Operación cancelada.")
+        return
+    
+    inicio_total = time.time()
+    
+    # Procesar cada archivo
+    for idx, archivo_info in enumerate(archivos, 1):
+        print(f"\n{'='*70}")
+        print(f"Procesando archivo {idx}/{len(archivos)}: {archivo_info['nombre']}")
+        print(f"País: {archivo_info['pais']}")
+        print(f"{'='*70}\n")
+        
+        inicio_archivo = time.time()
+        
+        try:
+            # 1. Extraer salarios
+            print(f"\n[{idx}/{len(archivos)}] Paso 1/4: Extrayendo salarios...")
+            extraer_salarios_desde_csv(archivo_info)
+            print(f"✓ Salarios extraídos y guardados")
+            
+            # 2. Extraer herramientas
+            print(f"\n[{idx}/{len(archivos)}] Paso 2/4: Extrayendo herramientas...")
+            extraer_herramientas_desde_csv(archivo_info)
+            print(f"✓ Herramientas extraídas y guardadas")
+            
+            # 3. Extraer beneficios
+            print(f"\n[{idx}/{len(archivos)}] Paso 3/4: Extrayendo beneficios...")
+            extraer_beneficios_desde_csv(archivo_info)
+            print(f"✓ Beneficios extraídos y guardados")
+            
+            # 4. Precargar al CSV final
+            print(f"\n[{idx}/{len(archivos)}] Paso 4/4: Precargando al CSV final...")
+            precarga_csv(archivo_info)
+            print(f"✓ Datos precargados a data/JOBS.csv")
+            
+            fin_archivo = time.time()
+            tiempo_archivo = (fin_archivo - inicio_archivo) / 60
+            print(f"\n✓ Archivo {idx}/{len(archivos)} procesado en {tiempo_archivo:.1f} minutos")
+            
+        except Exception as e:
+            print(f"\n❌ Error procesando {archivo_info['nombre']}: {str(e)}")
+            print("Continuando con el siguiente archivo...")
+            continue
+    
+    fin_total = time.time()
+    tiempo_total_real = (fin_total - inicio_total) / 60
+    horas_real = int(tiempo_total_real // 60)
+    minutos_real = int(tiempo_total_real % 60)
+    
+    print(f"\n{'='*70}")
+    print(f"PIPELINE COMPLETO FINALIZADO")
+    print(f"{'='*70}")
+    print(f"Archivos procesados: {len(archivos)}")
+    print(f"Tiempo total: ", end="")
+    if horas_real > 0:
+        print(f"{horas_real}h {minutos_real}min")
+    else:
+        print(f"{minutos_real} minutos")
+    print(f"{'='*70}\n")
 
 
 def main():
@@ -572,6 +708,7 @@ def main():
     print("4. Extraer empleados desde un CSV DEPRECATED")
     print("5. Extraer beneficios desde un CSV")
     print("6. Precargar datos desde un CSV a JOBS.csv")
+    print("7. PIPELINE COMPLETO - Procesar todos los CSVs automáticamente")
     opcion = input("Introduce el número de la opción deseada: ")
 
     if opcion == "1":
@@ -610,6 +747,10 @@ def main():
     elif opcion == "6":
         print("Ejecutando precarga de datos desde un CSV a JOBS.csv...")
         precarga_csv()
+
+    elif opcion == "7":
+        print("\n🚀 Iniciando PIPELINE COMPLETO...")
+        pipeline_completo()
 
     else:
         print("Opción no válida. Saliendo...")
