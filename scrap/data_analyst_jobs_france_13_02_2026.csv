@@ -1,4 +1,4 @@
-id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg_salary (LLM),python,excel,hadoop,spark,tableau,azure,sql,etl,snowflake,powerbi,aws,r,gcp,airflow,looker,formacion,flexible,flexibilidad,baja,familia,seguro,medico,guarderia,transporte,teletrabajo,curso,vehiculo,comedor
 li-4368200529,linkedin,https://www.linkedin.com/jobs/view/4368200529,,Data Analyst,Leonar,"Nice, Provence-Alpes-Côte d'Azur, France",2026-02-03,fulltime,,,,,,False,associate,Analyst,,,"Licorne Society a été missionné par une startup en pleine croissance pour les aider à trouver leur Data Analyst.
    
 
@@ -46,7 +46,7 @@ li-4368200529,linkedin,https://www.linkedin.com/jobs/view/4368200529,,Data Analy
 * Un environnement stimulant, à l’intersection de la finance et de la technologie.
 * Des projets concrets avec des acteurs institutionnels de premier plan.
 * Une équipe expérimentée et internationale.
-* CDI basé à Nice, en présentiel, au sein de nos bureaux.","Technology, Information and Internet",https://fr.linkedin.com/company/leonar-app,https://media.licdn.com/dms/image/v2/D4E0BAQGOMxTaUk0Hog/company-logo_100_100/company-logo_100_100/0/1727114331257/leonar_app_logo?e=2147483647&v=beta&t=Ge85uIpFH5ah39L_8lypvrPRXTzoqtloyQk7ub1p8NA,,,,,,,,,,,
+* CDI basé à Nice, en présentiel, au sein de nos bureaux.","Technology, Information and Internet",https://fr.linkedin.com/company/leonar-app,https://media.licdn.com/dms/image/v2/D4E0BAQGOMxTaUk0Hog/company-logo_100_100/company-logo_100_100/0/1727114331257/leonar_app_logo?e=2147483647&v=beta&t=Ge85uIpFH5ah39L_8lypvrPRXTzoqtloyQk7ub1p8NA,,,,,,,,,,,,65.000€ - 85.000€,65000,85000,74950,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
 li-4368230671,linkedin,https://www.linkedin.com/jobs/view/4368230671,,Data Analyst Senior H/F,Infotel,,2026-02-03,fulltime,,,,,,False,associate,Information Technology,,,"Les missions du poste
  
 
@@ -154,7 +154,7 @@ li-4368230671,linkedin,https://www.linkedin.com/jobs/view/4368230671,,Data Analy
 * Bénéficier de l’accompagnement et du suivi de Capucine et Mélany, chargées de recrutement. Grégoire, Jérôme et Jérémy, ingénieurs d’affaires, vous aideront à atteindre vos objectifs et vos ambitions professionnelles,
 * Accéder à des missions enrichissantes basées à Nantes et ses alentours,
 * Intégrer une équipe bienveillante, toujours partante pour un footing ou un jeu de société et partager des moments conviviaux tout au long de l’année,
-* Évoluer dans une agence qui valorise la proximité, l’écoute et la collaboration au sein de ses équipes !",IT Services and IT Consulting,https://fr.linkedin.com/company/infotel,https://media.licdn.com/dms/image/v2/C4E0BAQEe6Kc3tfOh4w/company-logo_100_100/company-logo_100_100/0/1631376327376?e=2147483647&v=beta&t=fKV7921ZbwvMT3Vp_-sX-pE3tveApioaGYZGYQHdzFI,,,,,,,,,,,
+* Évoluer dans une agence qui valorise la proximité, l’écoute et la collaboration au sein de ses équipes !",IT Services and IT Consulting,https://fr.linkedin.com/company/infotel,https://media.licdn.com/dms/image/v2/C4E0BAQEe6Kc3tfOh4w/company-logo_100_100/company-logo_100_100/0/1631376327376?e=2147483647&v=beta&t=fKV7921ZbwvMT3Vp_-sX-pE3tveApioaGYZGYQHdzFI,,,,,,,,,,,,65.000€ - 90.000€,65000,90000,77500,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
 li-4249620755,linkedin,https://www.linkedin.com/jobs/view/4249620755,https://www.davidson.fr/nos-offres/consultant-bi-h-f&urlHash=ENSK,Consultant BI (H/F),Davidson consulting,"Toulouse, Occitanie, France",2026-02-03,fulltime,,,,,,False,entry level,Information Technology,,,"Rejoindre Davidson, ce n’est pas seulement intégrer un groupe de 3000 consultants dans 6 pays et 2 continents, c’est intégrer LA société qui a été élue par ses salariés Great Place To Work France et Europe pendant 4 ans mais aussi une des plus grandes B Corp de France, nommée Best of the World dans la catégorie “collaborateurs” en 2022 ! (Les “B Corp” formant une communauté de sociétés qui ont décidé d’être non pas les meilleures du monde mais les meilleures POUR le monde).
    
 
@@ -203,7 +203,7 @@ li-4249620755,linkedin,https://www.linkedin.com/jobs/view/4249620755,https://www
 * Capacité d’analyse
 * Curiosité
 * Rigueur
-* Anglais",Business Consulting and Services,https://fr.linkedin.com/company/davidson-consulting,https://media.licdn.com/dms/image/v2/C4E0BAQFdSPFzWWPyEA/company-logo_100_100/company-logo_100_100/0/1630594613647/davidson_consulting_logo?e=2147483647&v=beta&t=6ay6tLMxEn--prfNR1jySIXZiJM5lQpG3zRUfVul8hc,,,,,,,,,,,
+* Anglais",Business Consulting and Services,https://fr.linkedin.com/company/davidson-consulting,https://media.licdn.com/dms/image/v2/C4E0BAQFdSPFzWWPyEA/company-logo_100_100/company-logo_100_100/0/1630594613647/davidson_consulting_logo?e=2147483647&v=beta&t=6ay6tLMxEn--prfNR1jySIXZiJM5lQpG3zRUfVul8hc,,,,,,,,,,,,55.000€ - 90.000€,55000,90000,72500,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,0,1
 li-4368805943,linkedin,https://www.linkedin.com/jobs/view/4368805943,,DATA Analyst Secteur Retail H/F,Smile,"Asnières-sur-Seine, Île-de-France, France",2026-02-03,fulltime,,,,,,False,mid-senior level,Information Technology,,,"Passionné(e) par la tech, le numérique et l’innovation ? Rejoignez les 1 800 collaborateurs de
  **Smile** 
  ,
@@ -350,7 +350,7 @@ li-4368805943,linkedin,https://www.linkedin.com/jobs/view/4368805943,,DATA Analy
 
   
 
- Alors, prêt(e) à rejoindre l'équipe ? 😉",IT Services and IT Consulting,https://fr.linkedin.com/company/smile,https://media.licdn.com/dms/image/v2/D4E0BAQGoHbNQ4yxjiw/company-logo_100_100/company-logo_100_100/0/1692346073403/smile_logo?e=2147483647&v=beta&t=fSDq6r-2YtGdhJuBK0WzY4v5K-2sdY_kZ0DoGz8RwQo,,,,,,,,,,,
+ Alors, prêt(e) à rejoindre l'équipe ? 😉",IT Services and IT Consulting,https://fr.linkedin.com/company/smile,https://media.licdn.com/dms/image/v2/D4E0BAQGoHbNQ4yxjiw/company-logo_100_100/company-logo_100_100/0/1692346073403/smile_logo?e=2147483647&v=beta&t=fSDq6r-2YtGdhJuBK0WzY4v5K-2sdY_kZ0DoGz8RwQo,,,,,,,,,,,,42.000€ - 62.000€,42000,62000,51500,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,1,0,1,1
 li-4368811481,linkedin,https://www.linkedin.com/jobs/view/4368811481,,Engineering Graduate Program 2026 - Data Analyst (Automation & Digital Solutions),Volvo Group,"Lyon, Auvergne-Rhône-Alpes, France",2026-02-03,fulltime,,,,,,False,not applicable,"Science, Analyst, and Information Technology",,,"Transport is at the core of modern society. Imagine using your data expertise to shape sustainable transport and infrastructure solutions for the future. If you seek to make a difference on a global scale, working with next\-gen digital technologies and highly collaborative teams, then we could be a perfect match.
    
 
@@ -494,4 +494,4 @@ li-4368811481,linkedin,https://www.linkedin.com/jobs/view/4368811481,,Engineerin
 
   
 
- Join us to collaborate on innovative, sustainable technologies that redefine how we design, build, and deliver value. Bring your curiosity, your expertise, and your collaborative energy, and together, we’ll turn bold ideas into tangible solutions for our customers and contribute to a more sustainable tomorrow.",Motor Vehicle Manufacturing,https://se.linkedin.com/company/volvo-group,https://media.licdn.com/dms/image/v2/C4D0BAQF6VxeKGI-lyg/company-logo_100_100/company-logo_100_100/0/1632477690193/volvo_group_logo?e=2147483647&v=beta&t=TBHevHwbPwxnhRBqx67f6OU1m1_kaUIXM7pWA0RrNyw,,,,,,,,,,,
+ Join us to collaborate on innovative, sustainable technologies that redefine how we design, build, and deliver value. Bring your curiosity, your expertise, and your collaborative energy, and together, we’ll turn bold ideas into tangible solutions for our customers and contribute to a more sustainable tomorrow.",Motor Vehicle Manufacturing,https://se.linkedin.com/company/volvo-group,https://media.licdn.com/dms/image/v2/C4D0BAQF6VxeKGI-lyg/company-logo_100_100/company-logo_100_100/0/1632477690193/volvo_group_logo?e=2147483647&v=beta&t=TBHevHwbPwxnhRBqx67f6OU1m1_kaUIXM7pWA0RrNyw,,,,,,,,,,,,55.000€ - 80.000€,55000,80000,67500,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0

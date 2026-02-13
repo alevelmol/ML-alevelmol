@@ -107,15 +107,16 @@ def extraer_beneficios(trabajos, pais):
     beneficios = dict()
     for id, titulo, empresa, descripcion in trabajos_desglosados:
         prompt3 = (
-            f"Eres un sistema de traducción profesional. Tu única tarea es traducir descripciones de empleo del idioma del pais {pais} al español. Mantén el formato original (bullet points, encabezados). No añadidas notas, comentarios ni introducciones. Preserva los términos técnicos como \"Python\", \"SQL\", \"Cloud\" o \"Big Data\"."
-            f"Lee SOLO el texto que sigue y extrae literalmente todos los beneficios, ventajas, perks o similares que se mencionan en la descripción del trabajo para el puesto de {titulo} en la empresa {empresa} en {pais}."
+            f"Lee SOLO el texto que sigue y extrae literalmente todos los beneficios, ventajas, perks o similares que se mencionan en la descripción del trabajo."
+            " Ejemplos de beneficios: seguro médico, teletrabajo, horario flexible, formación, vehículo de empresa, comedor, guardería, baja parental, etc."
             " NO inventes beneficios, NO añadas ninguno que no esté escrito explícitamente."
-            " Devuelve solo una lista separada por comas con los nombres tal como aparecen en la descripción."
-            " No pongas ninguna explicación, introducción, ni palabras extra: solo la lista."
+            " Si el texto está en otro idioma que no sea español, traduce SOLO los beneficios al español, sin añadir ninguno que no esté mencionado."
+            " Devuelve solo una lista separada por comas con los nombres de los beneficios."
+            " No pongas ninguna explicación, introducción, ni palabras extra: solo la lista de beneficios separados por comas."
             f" Texto: '''{descripcion}'''"
         )
         beneficio = llm_request(prompt3)
-        beneficios[(empresa.strip(), titulo.strip())] = beneficio.strip() if isinstance(beneficio, str) else beneficio
+        beneficios[(id.strip(), empresa.strip(), titulo.strip())] = beneficio.strip() if isinstance(beneficio, str) else beneficio
     return beneficios
         
 
@@ -239,20 +240,85 @@ def extraer_herramientas_desde_csv():
     trabajos = pd.read_csv(seleccion["ruta"])
     herramientas = extraer_herramientas(trabajos)
     
-    # Parsear herramientas en listas y obtener todas las herramientas únicas
-    todas_las_herramientas = set()
-    for key, herramientas_str in herramientas.items():
-        if pd.isna(herramientas_str) or herramientas_str == "":
-            continue
-        else:
-            # Dividir por comas y limpiar espacios
-            lista = [h.strip() for h in str(herramientas_str).split(',')]
-            todas_las_herramientas.update(lista)
+    # Columnas fijas de herramientas que queremos en JOBS.csv
+    columnas_herramientas = [
+        "python", "excel", "hadoop", "spark", "tableau", "azure", 
+        "sql", "etl", "snowflake", "powerbi", "aws", "r", "gcp", 
+        "airflow", "looker"
+    ]
     
-    # Inicializar columnas para cada herramienta
-    for herramienta in todas_las_herramientas:
-        if herramienta not in trabajos.columns:
-            trabajos[herramienta] = 0
+    # Mapeo de términos encontrados a columnas fijas
+    def mapear_herramienta(herramienta_texto):
+        """Mapea una herramienta extraída a una columna fija"""
+        herramienta_lower = herramienta_texto.lower().strip()
+        columnas_activadas = []
+        
+        # Python
+        if "python" in herramienta_lower:
+            columnas_activadas.append("python")
+        
+        # Excel
+        if any(term in herramienta_lower for term in ["excel", "ms excel", "microsoft excel"]):
+            columnas_activadas.append("excel")
+        
+        # Hadoop
+        if "hadoop" in herramienta_lower:
+            columnas_activadas.append("hadoop")
+        
+        # Spark
+        if any(term in herramienta_lower for term in ["spark", "apache spark", "pyspark"]):
+            columnas_activadas.append("spark")
+        
+        # Tableau
+        if "tableau" in herramienta_lower:
+            columnas_activadas.append("tableau")
+        
+        # Azure
+        if any(term in herramienta_lower for term in ["azure", "microsoft azure", "azure cloud"]):
+            columnas_activadas.append("azure")
+        
+        # SQL
+        if any(term in herramienta_lower for term in ["sql", "mysql", "postgresql", "tsql", "t-sql", "sql server", "oracle sql", "plsql"]):
+            columnas_activadas.append("sql")
+        
+        # ETL
+        if "etl" in herramienta_lower:
+            columnas_activadas.append("etl")
+        
+        # Snowflake
+        if "snowflake" in herramienta_lower:
+            columnas_activadas.append("snowflake")
+        
+        # PowerBI
+        if any(term in herramienta_lower for term in ["powerbi", "power bi", "power-bi"]):
+            columnas_activadas.append("powerbi")
+        
+        # AWS
+        if any(term in herramienta_lower for term in ["aws", "amazon web services", "amazon aws"]):
+            columnas_activadas.append("aws")
+        
+        # R
+        if herramienta_lower == "r" or herramienta_lower.startswith("r ") or " r " in herramienta_lower or herramienta_lower.endswith(" r"):
+            columnas_activadas.append("r")
+        
+        # GCP
+        if any(term in herramienta_lower for term in ["gcp", "google cloud", "google cloud platform"]):
+            columnas_activadas.append("gcp")
+        
+        # Airflow
+        if any(term in herramienta_lower for term in ["airflow", "apache airflow"]):
+            columnas_activadas.append("airflow")
+        
+        # Looker
+        if "looker" in herramienta_lower:
+            columnas_activadas.append("looker")
+        
+        return list(set(columnas_activadas))  # Eliminar duplicados
+    
+    # Inicializar columnas de herramientas si no existen
+    for col in columnas_herramientas:
+        if col not in trabajos.columns:
+            trabajos[col] = 0
     
     print("Herramientas extraídas:")
     for idx, row in trabajos.iterrows():
@@ -269,11 +335,13 @@ def extraer_herramientas_desde_csv():
             if pd.isna(herramientas_str) or herramientas_str == "":
                 herramientas_trabajo = []
             else:
-                herramientas_trabajo = [h.strip() for h in str(herramientas_str).split(',')]
+                herramientas_trabajo = [h.strip() for h in str(herramientas_str).split(',') if h.strip()]
             
-            # Establecer 1 para las herramientas que aparecen, 0 para el resto
-            for herramienta in todas_las_herramientas:
-                trabajos.at[idx, herramienta] = 1 if herramienta in herramientas_trabajo else 0
+            # Mapear cada herramienta extraída a las columnas fijas
+            for herramienta in herramientas_trabajo:
+                columnas_a_activar = mapear_herramienta(herramienta)
+                for col in columnas_a_activar:
+                    trabajos.at[idx, col] = 1
     
     # Guardar CSV actualizado
     trabajos.to_csv(seleccion["ruta"], index=False)
@@ -297,9 +365,98 @@ def extraer_beneficios_desde_csv():
 
     trabajos = pd.read_csv(seleccion["ruta"])
     beneficios = extraer_beneficios(trabajos, seleccion["pais"])
+    
+    # Columnas fijas de beneficios que queremos en JOBS.csv
+    columnas_beneficios = [
+        "formacion", "flexible", "flexibilidad", "baja", "familia", 
+        "seguro", "medico", "guarderia", "transporte", "teletrabajo", 
+        "curso", "vehiculo", "comedor"
+    ]
+    
+    # Mapeo de términos encontrados a columnas fijas
+    def mapear_beneficio(beneficio_texto):
+        """Mapea un beneficio extraído a una o más columnas fijas"""
+        beneficio_lower = beneficio_texto.lower().strip()
+        columnas_activadas = []
+        
+        # Formación, cursos, capacitación
+        if any(term in beneficio_lower for term in ["formación", "formacion", "capacitación", "capacitacion", "training", "desarrollo profesional", "aprendizaje"]):
+            columnas_activadas.append("formacion")
+        if any(term in beneficio_lower for term in ["curso", "cursos", "course"]):
+            columnas_activadas.append("curso")
+        
+        # Flexibilidad horaria
+        if any(term in beneficio_lower for term in ["flexible", "flexibilidad", "horario flexible", "flexibility", "flexible hours", "flexible schedule"]):
+            columnas_activadas.extend(["flexible", "flexibilidad"])
+        
+        # Baja y familia
+        if any(term in beneficio_lower for term in ["baja", "permiso", "licencia", "maternidad", "paternidad", "parental", "leave"]):
+            columnas_activadas.append("baja")
+        if any(term in beneficio_lower for term in ["familia", "familiar", "family", "conciliación", "conciliacion"]):
+            columnas_activadas.append("familia")
+        
+        # Seguro y médico
+        if any(term in beneficio_lower for term in ["seguro", "insurance", "cobertura"]):
+            columnas_activadas.append("seguro")
+        if any(term in beneficio_lower for term in ["médico", "medico", "salud", "health", "dental", "vision", "sanitario"]):
+            columnas_activadas.append("medico")
+            # Si menciona seguro médico, activar ambos
+            if "seguro" in beneficio_lower or "insurance" in beneficio_lower:
+                columnas_activadas.append("seguro")
+        
+        # Guardería
+        if any(term in beneficio_lower for term in ["guardería", "guarderia", "daycare", "childcare", "cuidado infantil"]):
+            columnas_activadas.append("guarderia")
+        
+        # Transporte
+        if any(term in beneficio_lower for term in ["transporte", "transport", "desplazamiento", "movilidad", "metro", "autobús", "autobus"]):
+            columnas_activadas.append("transporte")
+        
+        # Teletrabajo / remoto
+        if any(term in beneficio_lower for term in ["teletrabajo", "remoto", "remote", "work from home", "wfh", "home office", "trabajo en casa", "distancia"]):
+            columnas_activadas.append("teletrabajo")
+        
+        # Vehículo
+        if any(term in beneficio_lower for term in ["vehículo", "vehiculo", "coche", "car", "auto", "company car", "carro de empresa"]):
+            columnas_activadas.append("vehiculo")
+        
+        # Comedor
+        if any(term in beneficio_lower for term in ["comedor", "cafetería", "cafeteria", "meal", "comida", "lunch", "restaurante", "food"]):
+            columnas_activadas.append("comedor")
+        
+        return list(set(columnas_activadas))  # Eliminar duplicados
+    
+    # Inicializar columnas de beneficios si no existen
+    for col in columnas_beneficios:
+        if col not in trabajos.columns:
+            trabajos[col] = 0
+    
     print("Beneficios extraídos:")
-    for key, beneficio in beneficios.items():
-        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Beneficios: {beneficio}")
+    for idx, row in trabajos.iterrows():
+        id_val = str(row.get("id", "")).strip()
+        empresa = str(row.get("company", "")).strip()
+        titulo = str(row.get("title", "")).strip()
+        key = (id_val, empresa, titulo)
+        
+        if key in beneficios:
+            beneficios_str = beneficios[key]
+            print(f"Id: {id_val}, Empresa: {empresa}, Título: {titulo}, Beneficios: {beneficios_str}")
+            
+            # Parsear los beneficios para este trabajo
+            if pd.isna(beneficios_str) or beneficios_str == "":
+                beneficios_trabajo = []
+            else:
+                beneficios_trabajo = [b.strip() for b in str(beneficios_str).split(',') if b.strip()]
+            
+            # Mapear cada beneficio extraído a las columnas fijas
+            for beneficio in beneficios_trabajo:
+                columnas_a_activar = mapear_beneficio(beneficio)
+                for col in columnas_a_activar:
+                    trabajos.at[idx, col] = 1
+    
+    # Guardar CSV actualizado
+    trabajos.to_csv(seleccion["ruta"], index=False)
+    print(f"\nCSV actualizado con beneficios: {seleccion['ruta']}")
     
 def precarga_csv():
     selection = listar_csv()
@@ -313,8 +470,8 @@ def precarga_csv():
                 return df[col]
         return pd.Series([None] * len(df))
 
-    # Mapeo de columnas: nombre en JOBS.csv -> lista de posibles nombres en CSV origen
-    mapeo_columnas = {
+    # Mapeo de columnas base: nombre en JOBS.csv -> lista de posibles nombres en CSV origen
+    mapeo_columnas_base = {
         "Id": ["id", "job_id", "jobId"],
         "Job": ["title", "job", "puesto", "position", "role"],
         "Description": ["description", "descripcion", "desc"],
@@ -325,11 +482,20 @@ def precarga_csv():
         "Nivel": ["job_level", "level", "nivel"],
         "Funcion": ["job_function", "function", "funcion"],
         "Industria": ["company_industry", "industry", "industria"],
-        "Range Salary (LLM)": ["Range Salary (LLM)", "range_salary_llm", "salario_range_llm"],
-        "min_salary (LLM)": ["min_salary (LLM)", "min_salary_llm", "salario_min_llm"],
-        "max_salary (LLM)": ["max_salary (LLM)", "max_salary_llm", "salario_max_llm"],
-        "avg_salary (LLM)": ["avg_salary (LLM)", "avg_salary_llm", "salario_avg_llm"],
     }
+    
+    # Columnas de salarios
+    columnas_salarios = [
+        "Range Salary (LLM)", "min_salary (LLM)", 
+        "max_salary (LLM)", "avg_salary (LLM)"
+    ]
+    
+    # Columnas de beneficios fijas
+    columnas_beneficios = [
+        "formacion", "flexible", "flexibilidad", "baja", "familia", 
+        "seguro", "medico", "guarderia", "transporte", "teletrabajo", 
+        "curso", "vehiculo", "comedor"
+    ]
 
     os.makedirs("data", exist_ok=True)
     ruta_global = "data/JOBS.csv"
@@ -340,20 +506,50 @@ def precarga_csv():
         try:
             columnas_destino = pd.read_csv(ruta_global, nrows=0).columns.str.strip().tolist()
         except Exception:
-            columnas_destino = list(mapeo_columnas.keys())
+            columnas_destino = list(mapeo_columnas_base.keys()) + columnas_salarios + columnas_beneficios
     else:
-        columnas_destino = list(mapeo_columnas.keys())
+        columnas_destino = list(mapeo_columnas_base.keys()) + columnas_salarios + columnas_beneficios
 
     # Crear DataFrame vacío con todas las columnas destino
     datos = pd.DataFrame({col: [None] * len(trabajos) for col in columnas_destino})
 
-    # Llenar solo las columnas que están en el mapeo
+    # Llenar columnas base usando el mapeo
     for col_destino in columnas_destino:
-        if col_destino in mapeo_columnas:
-            datos[col_destino] = obtener_columna(trabajos, mapeo_columnas[col_destino])
+        if col_destino in mapeo_columnas_base:
+            datos[col_destino] = obtener_columna(trabajos, mapeo_columnas_base[col_destino])
+    
+    # Copiar columnas de salarios si existen en origen
+    for col_salario in columnas_salarios:
+        if col_salario in trabajos.columns and col_salario in datos.columns:
+            datos[col_salario] = trabajos[col_salario]
+    
+    # Copiar columnas de beneficios si existen en origen
+    for col_beneficio in columnas_beneficios:
+        if col_beneficio in trabajos.columns and col_beneficio in datos.columns:
+            datos[col_beneficio] = trabajos[col_beneficio]
+    
+    # Copiar herramientas (columnas extras que no están en mapeo base, salarios ni beneficios)
+    columnas_conocidas = (
+        set(mapeo_columnas_base.keys()) | 
+        set(columnas_salarios) | 
+        set(columnas_beneficios) |
+        set([alias for aliases in mapeo_columnas_base.values() for alias in aliases])
+    )
+    
+    for col in trabajos.columns:
+        # Si la columna existe en JOBS.csv y no está en las conocidas, es una herramienta
+        if col in datos.columns and col not in columnas_conocidas:
+            datos[col] = trabajos[col]
 
     datos.to_csv(ruta_global, mode="a", index=False, header=not existe)
     print(f"Datos añadidos a {ruta_global}")
+    
+    # Resumen de columnas copiadas
+    cols_copiadas = [col for col in datos.columns if datos[col].notna().any()]
+    print(f"Columnas copiadas: {len(cols_copiadas)}")
+    herramientas_copiadas = [col for col in cols_copiadas if col not in columnas_conocidas]
+    if herramientas_copiadas:
+        print(f"Herramientas encontradas: {', '.join(herramientas_copiadas)}")
 
 
 
@@ -373,9 +569,9 @@ def main():
     print("1. Ejecutar scrape_jobs")
     print("2. Extraer salarios desde un CSV")
     print("3. Extraer herramientas desde un CSV")
-    print("4. Extraer empleados desde un CSV")
+    print("4. Extraer empleados desde un CSV DEPRECATED")
     print("5. Extraer beneficios desde un CSV")
-    print("6. Precargar datos de un CSV a JOBS.csv")
+    print("6. Precargar datos desde un CSV a JOBS.csv")
     opcion = input("Introduce el número de la opción deseada: ")
 
     if opcion == "1":
@@ -402,8 +598,10 @@ def main():
         extraer_herramientas_desde_csv()
 
     elif opcion == "4":
-        print("Ejecutando extracción de empleados desde un CSV...")
-        extraer_empleados_desde_csv()
+        print("La extracción de empleados desde un CSV está actualmente deshabilitada debido a cambios en las páginas de empleo que dificultan la extracción de esta información. Estamos trabajando en una solución alternativa para recuperar estos datos en el futuro. Lamentamos las molestias y agradecemos tu comprensión.")
+        sys.exit(0)
+        """ print("Ejecutando extracción de empleados desde un CSV...")
+        extraer_empleados_desde_csv() """
 
     elif opcion == "5":
         print("Ejecutando extracción de beneficios desde un CSV...")
