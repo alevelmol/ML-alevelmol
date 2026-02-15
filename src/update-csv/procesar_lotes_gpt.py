@@ -23,14 +23,14 @@ def dividir_csv_en_lotes(archivo_entrada, tamano_lote=50, carpeta_salida="lotes_
     os.makedirs(carpeta_salida, exist_ok=True)
     
     # Leer CSV original
-    print(f"📂 Leyendo {archivo_entrada}...")
+    print(f" Leyendo {archivo_entrada}...")
     try:
         df = pd.read_csv(archivo_entrada)
     except FileNotFoundError:
-        print(f"❌ Error: No se encontró el archivo {archivo_entrada}")
+        print(f" Error: No se encontró el archivo {archivo_entrada}")
         return []
     except Exception as e:
-        print(f"❌ Error al leer el archivo: {e}")
+        print(f" Error al leer el archivo: {e}")
         return []
     
     total_registros = len(df)
@@ -38,8 +38,8 @@ def dividir_csv_en_lotes(archivo_entrada, tamano_lote=50, carpeta_salida="lotes_
     # Calcular número de lotes
     num_lotes = (total_registros + tamano_lote - 1) // tamano_lote
     
-    print(f"📊 Total de registros: {total_registros}")
-    print(f"📦 Se crearán {num_lotes} lotes de hasta {tamano_lote} registros\n")
+    print(f" Total de registros: {total_registros}")
+    print(f" Se crearán {num_lotes} lotes de hasta {tamano_lote} registros\n")
     
     # Agregar columnas GPT si no existen
     columnas_gpt = ["min_salary (GPT)", "max_salary (GPT)", "avg_salary (GPT)"]
@@ -59,10 +59,10 @@ def dividir_csv_en_lotes(archivo_entrada, tamano_lote=50, carpeta_salida="lotes_
         lote.to_csv(nombre_archivo, index=False)
         archivos_creados.append(nombre_archivo)
         
-        print(f"✅ Lote {i+1}/{num_lotes}: {nombre_archivo} ({len(lote)} registros)")
+        print(f" Lote {i+1}/{num_lotes}: {nombre_archivo} ({len(lote)} registros)")
     
-    print(f"\n🎉 Se crearon {len(archivos_creados)} archivos en '{carpeta_salida}/'")
-    print(f"\n📋 SIGUIENTE PASO:")
+    print(f"\n Se crearon {len(archivos_creados)} archivos en '{carpeta_salida}/'")
+    print(f"\n SIGUIENTE PASO:")
     print(f"   1. Lee el archivo 'prompt_maestro.md' en la raíz del proyecto")
     print(f"   2. Copia el prompt completo")
     print(f"   3. Abre cada archivo CSV en orden (lote_001, lote_002, etc.)")
@@ -84,16 +84,16 @@ def unir_lotes_procesados(carpeta_lotes="lotes_gpt", archivo_salida="data/JOBS_C
         Ruta del archivo creado o None si hay error
     """
     if not os.path.exists(carpeta_lotes):
-        print(f"❌ Error: No se encontró la carpeta '{carpeta_lotes}'")
+        print(f" Error: No se encontró la carpeta '{carpeta_lotes}'")
         return None
     
     archivos = sorted([f for f in os.listdir(carpeta_lotes) if f.endswith('.csv')])
     
     if not archivos:
-        print(f"❌ No se encontraron archivos CSV en '{carpeta_lotes}'")
+        print(f" No se encontraron archivos CSV en '{carpeta_lotes}'")
         return None
     
-    print(f"📂 Uniendo {len(archivos)} lotes...")
+    print(f" Uniendo {len(archivos)} lotes...")
     
     dfs = []
     errores = []
@@ -103,13 +103,13 @@ def unir_lotes_procesados(carpeta_lotes="lotes_gpt", archivo_salida="data/JOBS_C
         try:
             df = pd.read_csv(ruta)
             dfs.append(df)
-            print(f"   ✓ {archivo}: {len(df)} registros")
+            print(f"    {archivo}: {len(df)} registros")
         except Exception as e:
-            print(f"   ❌ Error en {archivo}: {e}")
+            print(f"    Error en {archivo}: {e}")
             errores.append(archivo)
     
     if errores:
-        print(f"\n⚠️  Se encontraron {len(errores)} archivos con errores:")
+        print(f"\n  Se encontraron {len(errores)} archivos con errores:")
         for err in errores:
             print(f"      - {err}")
         continuar = input("\n¿Continuar sin estos archivos? (s/n): ").lower()
@@ -118,7 +118,7 @@ def unir_lotes_procesados(carpeta_lotes="lotes_gpt", archivo_salida="data/JOBS_C
             return None
     
     if not dfs:
-        print("❌ No hay datos para unir.")
+        print(" Error: No hay datos para unir.")
         return None
     
     # Unir todos
@@ -130,15 +130,15 @@ def unir_lotes_procesados(carpeta_lotes="lotes_gpt", archivo_salida="data/JOBS_C
         df_final = df_final.drop_duplicates(subset=['Id'], keep='first')
         despues = len(df_final)
         if antes != despues:
-            print(f"\n⚠️  Se eliminaron {antes - despues} registros duplicados")
+            print(f"\n  Se eliminaron {antes - despues} registros duplicados")
     
     # Crear directorio data si no existe
     os.makedirs(os.path.dirname(archivo_salida), exist_ok=True)
     
     # Guardar
     df_final.to_csv(archivo_salida, index=False)
-    print(f"\n🎉 CSV unificado guardado en: {archivo_salida}")
-    print(f"📊 Total de registros: {len(df_final)}")
+    print(f"\n CSV unificado guardado en: {archivo_salida}")
+    print(f" Total de registros: {len(df_final)}")
     
     # Estadísticas de columnas GPT
     columnas_gpt = ["min_salary (GPT)", "max_salary (GPT)", "avg_salary (GPT)"]
@@ -159,16 +159,16 @@ def validar_lotes(carpeta_lotes="lotes_gpt"):
         carpeta_lotes: Carpeta donde están los lotes
     """
     if not os.path.exists(carpeta_lotes):
-        print(f"❌ Error: No se encontró la carpeta '{carpeta_lotes}'")
+        print(f" Error: No se encontró la carpeta '{carpeta_lotes}'")
         return
     
     archivos = sorted([f for f in os.listdir(carpeta_lotes) if f.endswith('.csv')])
     
     if not archivos:
-        print(f"❌ No se encontraron archivos CSV en '{carpeta_lotes}'")
+        print(f" No se encontraron archivos CSV en '{carpeta_lotes}'")
         return
     
-    print(f"\n📋 VALIDACIÓN DE LOTES ({len(archivos)} archivos)\n")
+    print(f"\n VALIDACIÓN DE LOTES ({len(archivos)} archivos)\n")
     print(f"{'Archivo':<30} {'Registros':<12} {'min_GPT':<10} {'max_GPT':<10} {'avg_GPT':<10}")
     print("=" * 75)
     
@@ -193,7 +193,7 @@ def validar_lotes(carpeta_lotes="lotes_gpt"):
             total_max_completo += max_completo
             total_avg_completo += avg_completo
             
-            estado = "✅" if min_completo == registros else "⚠️" if min_completo > 0 else "❌"
+            estado = "Bien" if min_completo == registros else "Peligro" if min_completo > 0 else "Mal"
             
             print(f"{estado} {archivo:<27} {registros:<12} {min_completo:<10} {max_completo:<10} {avg_completo:<10}")
             
@@ -201,17 +201,17 @@ def validar_lotes(carpeta_lotes="lotes_gpt"):
                 lotes_sin_procesar.append(archivo)
                 
         except Exception as e:
-            print(f"❌ {archivo:<27} ERROR: {str(e)[:40]}")
+            print(f" {archivo:<27} ERROR: {str(e)[:40]}")
     
     print("=" * 75)
     print(f"{'TOTAL':<30} {total_registros:<12} {total_min_completo:<10} {total_max_completo:<10} {total_avg_completo:<10}")
     
     if total_registros > 0:
         porcentaje = (total_min_completo / total_registros) * 100
-        print(f"\n📊 Progreso global: {porcentaje:.1f}% completado")
+        print(f"\n Progreso global: {porcentaje:.1f}% completado")
     
     if lotes_sin_procesar:
-        print(f"\n⚠️  Lotes sin procesar: {len(lotes_sin_procesar)}")
+        print(f"\n  Lotes sin procesar: {len(lotes_sin_procesar)}")
         for lote in lotes_sin_procesar[:5]:  # Mostrar solo los primeros 5
             print(f"      - {lote}")
         if len(lotes_sin_procesar) > 5:
@@ -231,40 +231,40 @@ def main():
     
     if opcion == "1":
         print("\n--- DIVIDIR CSV EN LOTES ---\n")
-        archivo = input("📄 Ruta del CSV maestro (default: data/JOBS.csv): ").strip()
+        archivo = input(" Ruta del CSV maestro (default: data/JOBS.csv): ").strip()
         archivo = archivo if archivo else "data/JOBS.csv"
         
-        tamano = input("📦 Tamaño de lote (default: 50): ").strip()
+        tamano = input(" Tamaño de lote (default: 50): ").strip()
         tamano = int(tamano) if tamano else 50
         
-        carpeta = input("📁 Carpeta de salida (default: lotes_gpt): ").strip()
+        carpeta = input(" Carpeta de salida (default: lotes_gpt): ").strip()
         carpeta = carpeta if carpeta else "lotes_gpt"
         
         dividir_csv_en_lotes(archivo, tamano_lote=tamano, carpeta_salida=carpeta)
         
     elif opcion == "2":
         print("\n--- UNIR LOTES PROCESADOS ---\n")
-        carpeta = input("📂 Carpeta con lotes (default: lotes_gpt): ").strip()
+        carpeta = input(" Carpeta con lotes (default: lotes_gpt): ").strip()
         carpeta = carpeta if carpeta else "lotes_gpt"
         
-        salida = input("💾 Nombre archivo salida (default: data/JOBS_COMPLETO_GPT.csv): ").strip()
+        salida = input(" Nombre archivo salida (default: data/JOBS_COMPLETO_GPT.csv): ").strip()
         salida = salida if salida else "data/JOBS_COMPLETO_GPT.csv"
         
         unir_lotes_procesados(carpeta_lotes=carpeta, archivo_salida=salida)
         
     elif opcion == "3":
         print("\n--- VALIDAR LOTES ---\n")
-        carpeta = input("📂 Carpeta con lotes (default: lotes_gpt): ").strip()
+        carpeta = input(" Carpeta con lotes (default: lotes_gpt): ").strip()
         carpeta = carpeta if carpeta else "lotes_gpt"
         
         validar_lotes(carpeta_lotes=carpeta)
         
     elif opcion == "4":
-        print("👋 Hasta luego!")
+        print(" Hasta luego!")
         sys.exit(0)
         
     else:
-        print("❌ Opción no válida. Saliendo...")
+        print(" Opción no válida. Saliendo...")
         sys.exit(1)
 
 if __name__ == "__main__":

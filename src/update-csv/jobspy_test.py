@@ -529,10 +529,10 @@ def precarga_csv(archivo_info=None):
         
         trabajos_duplicados = trabajos_originales - len(trabajos)
         if trabajos_duplicados > 0:
-            print(f"⚠️  Se detectaron {trabajos_duplicados} trabajo(s) duplicado(s). Se omitirán.")
+            print(f"Se detectaron {trabajos_duplicados} trabajo(s) duplicado(s). Se omitirán.")
         
         if len(trabajos) == 0:
-            print("ℹ️  Todos los trabajos ya existen en JOBS.csv. No hay nada que agregar.")
+            print("Todos los trabajos ya existen en JOBS.csv. No hay nada que agregar.")
             return
 
     # Crear DataFrame vacío con todas las columnas destino
@@ -567,7 +567,7 @@ def precarga_csv(archivo_info=None):
             datos[col] = trabajos[col]
 
     datos.to_csv(ruta_global, mode="a", index=False, header=not existe)
-    print(f"✓ {len(datos)} registro(s) nuevo(s) añadido(s) a {ruta_global}")
+    print(f"{len(datos)} registro(s) nuevo(s) añadido(s) a {ruta_global}")
     
     # Resumen de columnas copiadas
     cols_copiadas = [col for col in datos.columns if datos[col].notna().any()]
@@ -619,7 +619,7 @@ def pipeline_completo():
     else:
         print(f"{minutos} minutos")
     
-    print(f"\n⚠️  ADVERTENCIA: Este proceso realizará:")
+    print(f"\nADVERTENCIA: Este proceso realizará:")
     print(f"   - {len(archivos)} extracciones de salarios")
     print(f"   - {len(archivos)} extracciones de herramientas")
     print(f"   - {len(archivos)} extracciones de beneficios")
@@ -646,29 +646,29 @@ def pipeline_completo():
             # 1. Extraer salarios
             print(f"\n[{idx}/{len(archivos)}] Paso 1/4: Extrayendo salarios...")
             extraer_salarios_desde_csv(archivo_info)
-            print(f"✓ Salarios extraídos y guardados")
+            print(f"Salarios extraídos y guardados")
             
             # 2. Extraer herramientas
             print(f"\n[{idx}/{len(archivos)}] Paso 2/4: Extrayendo herramientas...")
             extraer_herramientas_desde_csv(archivo_info)
-            print(f"✓ Herramientas extraídas y guardadas")
+            print(f"Herramientas extraídas y guardadas")
             
             # 3. Extraer beneficios
             print(f"\n[{idx}/{len(archivos)}] Paso 3/4: Extrayendo beneficios...")
             extraer_beneficios_desde_csv(archivo_info)
-            print(f"✓ Beneficios extraídos y guardados")
+            print(f"Beneficios extraídos y guardados")
             
             # 4. Precargar al CSV final
             print(f"\n[{idx}/{len(archivos)}] Paso 4/4: Precargando al CSV final...")
             precarga_csv(archivo_info)
-            print(f"✓ Datos precargados a data/JOBS.csv")
+            print(f"Datos precargados a data/JOBS.csv")
             
             fin_archivo = time.time()
             tiempo_archivo = (fin_archivo - inicio_archivo) / 60
-            print(f"\n✓ Archivo {idx}/{len(archivos)} procesado en {tiempo_archivo:.1f} minutos")
+            print(f"\nArchivo {idx}/{len(archivos)} procesado en {tiempo_archivo:.1f} minutos")
             
         except Exception as e:
-            print(f"\n❌ Error procesando {archivo_info['nombre']}: {str(e)}")
+            print(f"\nError procesando {archivo_info['nombre']}: {str(e)}")
             print("Continuando con el siguiente archivo...")
             continue
     
@@ -749,7 +749,7 @@ def main():
         precarga_csv()
 
     elif opcion == "7":
-        print("\n🚀 Iniciando PIPELINE COMPLETO...")
+        print("\nIniciando PIPELINE COMPLETO...")
         pipeline_completo()
 
     else:

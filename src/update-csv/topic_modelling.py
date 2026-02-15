@@ -188,7 +188,7 @@ plt.savefig('lda_analysis.png', dpi=300, bbox_inches='tight')
 plt.show()
 
 print("\n" + "=" * 80)
-print("✓ Análisis completado. Gráfico guardado como 'lda_analysis.png'")
+print("Análisis completado. Gráfico guardado como 'lda_analysis.png'")
 print("=" * 80)
 
 # ANÁLISIS ADICIONAL: Ranking de herramientas BASADO EN LDA
@@ -238,7 +238,7 @@ if len(herramientas_ordenadas_lda) > 0:
     plt.savefig('herramientas_lda_ranking.png', dpi=300, bbox_inches='tight')
     plt.show()
     
-    print("\n✓ Gráfico de herramientas (LDA) guardado como 'herramientas_lda_ranking.png'")
+    print("\nGráfico de herramientas (LDA) guardado como 'herramientas_lda_ranking.png'")
 
 print("\n" + "=" * 80)
 
@@ -446,7 +446,7 @@ plt.tight_layout()
 plt.savefig('lda_beneficios_analysis.png', dpi=300, bbox_inches='tight')
 plt.show()
 
-print("\n✓ Análisis LDA de beneficios guardado como 'lda_beneficios_analysis.png'")
+print("\nAnálisis LDA de beneficios guardado como 'lda_beneficios_analysis.png'")
 print("=" * 80)
 
 # Gráfico separado de beneficios según peso LDA
@@ -469,6 +469,6 @@ if len(beneficios_ordenados_lda) > 0:
     plt.savefig('beneficios_lda_ranking.png', dpi=300, bbox_inches='tight')
     plt.show()
     
-    print("\n✓ Gráfico de beneficios (LDA) guardado como 'beneficios_lda_ranking.png'")
+    print("\nGráfico de beneficios (LDA) guardado como 'beneficios_lda_ranking.png'")
 
 print("\n" + "=" * 80)

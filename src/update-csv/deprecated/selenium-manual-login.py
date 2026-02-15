@@ -32,14 +32,14 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
     driver.maximize_window()  # Maximizar para mejor visibilidad
     
     try:
-        print("🌐 Abriendo navegador para login manual...")
+        print("Abriendo navegador para login manual...")
         
         # Ir primero a la página de login de Glassdoor
         login_url = "https://www.glassdoor.es/profile/login_input.htm"
         driver.get(login_url)
         
         print("=" * 60)
-        print("🔐 LOGUEATE MANUALMENTE EN EL NAVEGADOR")
+        print("LOGUEATE MANUALMENTE EN EL NAVEGADOR")
         print("=" * 60)
         print("1. Se ha abierto el navegador con la página de login")
         print("2. Loguéate usando tu método preferido:")
@@ -52,19 +52,19 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
         print("=" * 60)
         
         # Esperar a que el usuario se loguee manualmente
-        input("⏳ Presiona ENTER cuando hayas terminado de loguearte y estés en la página correcta...")
+        input("Presiona ENTER cuando hayas terminado de loguearte y estés en la página correcta...")
         
         # Obtener la URL actual (por si el usuario navegó a otra página)
         current_url = driver.current_url
-        print(f"📍 URL actual: {current_url}")
+        print(f"URL actual: {current_url}")
         
         # Si el usuario no navegó a la URL objetivo, ir ahí
         if url not in current_url:
-            print(f"🚀 Navegando a la página objetivo: {url}")
+            print(f"Navegando a la página objetivo: {url}")
             driver.get(url)
             time.sleep(3)
         
-        print("📜 Iniciando scroll infinito automático...")
+        print("Iniciando scroll infinito automático...")
         print("=" * 60)
         
         # Variables para controlar el scroll
@@ -82,16 +82,16 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
             # Obtiene la nueva altura de la página
             nuevo_alto = driver.execute_script("return document.body.scrollHeight")
             
-            print(f"📏 Scroll {scroll_count + 1}: Altura anterior: {ultimo_alto}, Nueva altura: {nuevo_alto}")
+            print(f"Scroll {scroll_count + 1}: Altura anterior: {ultimo_alto}, Nueva altura: {nuevo_alto}")
             
             # Si no hay cambio en la altura
             if nuevo_alto == ultimo_alto:
                 contenido_sin_cambios += 1
-                print(f"⚠️ Sin cambios detectados ({contenido_sin_cambios}/3)")
+                print(f"Sin cambios detectados ({contenido_sin_cambios}/3)")
                 
                 # Si no hay cambios por 3 veces consecutivas, probablemente terminamos
                 if contenido_sin_cambios >= 3:
-                    print("🔚 No se detectó más contenido nuevo después de 3 intentos. Finalizando scroll.")
+                    print("No se detectó más contenido nuevo después de 3 intentos. Finalizando scroll.")
                     break
             else:
                 contenido_sin_cambios = 0  # Reset contador si hay cambios
@@ -103,54 +103,54 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
             time.sleep(0.5)
         
         if scroll_count >= max_scrolls:
-            print(f"⚠️ Se alcanzó el máximo de scrolls ({max_scrolls}). Finalizando.")
+            print(f"Se alcanzó el máximo de scrolls ({max_scrolls}). Finalizando.")
         
         # Scroll adicional más lento para asegurar que todo esté cargado
-        print("🐌 Realizando scrolls finales para asegurar carga completa...")
+        print("Realizando scrolls finales para asegurar carga completa...")
         for i in range(5):
             driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
             time.sleep(wait_time + 1)
             print(f"   Scroll final {i + 1}/5...")
         
         # Scroll hasta arriba y luego hasta abajo una vez más
-        print("🔄 Scroll final completo...")
+        print("Scroll final completo...")
         driver.execute_script("window.scrollTo(0, 0);")
         time.sleep(2)
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
         time.sleep(3)
         
         # Obtiene el HTML completo de la página
-        print("📄 Obteniendo HTML completo de la página...")
+        print("Obteniendo HTML completo de la página...")
         html_completo = driver.page_source
         
         print("=" * 60)
-        print(f"✅ ¡PROCESO COMPLETADO!")
-        print(f"📊 Página completamente cargada")
-        print(f"📏 Tamaño del HTML: {len(html_completo):,} caracteres")
-        print(f"🔢 Scrolls realizados: {scroll_count}")
+        print(f"¡PROCESO COMPLETADO!")
+        print(f"Página completamente cargada")
+        print(f"Tamaño del HTML: {len(html_completo):,} caracteres")
+        print(f"Scrolls realizados: {scroll_count}")
         print("=" * 60)
         
         # Preguntar si quiere mantener el navegador abierto
-        mantener_abierto = input("🔍 ¿Quieres mantener el navegador abierto para revisar? (s/N): ").strip().lower()
+        mantener_abierto = input("¿Quieres mantener el navegador abierto para revisar? (s/N): ").strip().lower()
         if mantener_abierto in ['s', 'si', 'sí', 'y', 'yes']:
-            print("🌐 Navegador mantenido abierto. Ciérralo manualmente cuando termines.")
-            print("⚠️ IMPORTANTE: El HTML ya se ha capturado, puedes cerrar cuando quieras.")
+            print("Navegador mantenido abierto. Ciérralo manualmente cuando termines.")
+            print("IMPORTANTE: El HTML ya se ha capturado, puedes cerrar cuando quieras.")
             input("Presiona ENTER cuando quieras cerrar el navegador y continuar...")
         
         return html_completo
         
     except KeyboardInterrupt:
-        print("\n⚠️ Proceso interrumpido por el usuario")
+        print("\nProceso interrumpido por el usuario")
         return None
         
     except Exception as e:
-        print(f"❌ Error durante el proceso: {str(e)}")
+        print(f"Error durante el proceso: {str(e)}")
         return None
         
     finally:
         try:
             driver.quit()
-            print("🔒 Navegador cerrado.")
+            print("Navegador cerrado.")
         except:
             pass
 
@@ -167,7 +167,7 @@ def scroll_sin_login(url, max_scrolls=50, wait_time=2):
     driver = webdriver.Chrome(options=chrome_options)
     
     try:
-        print(f"🌐 Cargando página sin login: {url}")
+        print(f"Cargando página sin login: {url}")
         driver.get(url)
         time.sleep(wait_time * 2)
         
@@ -179,10 +179,10 @@ def scroll_sin_login(url, max_scrolls=50, wait_time=2):
             time.sleep(wait_time)
             nuevo_alto = driver.execute_script("return document.body.scrollHeight")
             
-            print(f"📏 Scroll {scroll_count + 1}: {ultimo_alto} -> {nuevo_alto}")
+            print(f"Scroll {scroll_count + 1}: {ultimo_alto} -> {nuevo_alto}")
             
             if nuevo_alto == ultimo_alto:
-                print("🔚 Sin más contenido. Finalizando.")
+                print("Sin más contenido. Finalizando.")
                 break
             
             ultimo_alto = nuevo_alto
@@ -191,14 +191,14 @@ def scroll_sin_login(url, max_scrolls=50, wait_time=2):
         return driver.page_source
         
     except Exception as e:
-        print(f"❌ Error: {str(e)}")
+        print(f"Error: {str(e)}")
         return None
     finally:
         driver.quit()
 
 # Ejemplo de uso:
 if __name__ == "__main__":
-    print("🚀 Glassdoor Scraper - Login Manual")
+    print("Glassdoor Scraper - Login Manual")
     print("=" * 50)
     print("1. LOGIN MANUAL + Scroll automático (RECOMENDADO)")
     print("2. Scraping SIN login (limitado)")
@@ -206,8 +206,8 @@ if __name__ == "__main__":
     opcion = input("\nElige una opción (1 o 2): ").strip()
     
     if opcion == "1":
-        print("\n🔐 Opción seleccionada: Login manual + Scroll automático")
-        print("📝 Configuración opcional:")
+        print("\nOpción seleccionada: Login manual + Scroll automático")
+        print("Configuración opcional:")
         
         # Opciones de configuración
         url_personalizada = input("URL personalizada (Enter para Glassdoor Jobs): ").strip()
@@ -223,10 +223,10 @@ if __name__ == "__main__":
         except ValueError:
             wait_time = 2
         
-        print(f"\n⚙️ Configuración:")
-        print(f"   📍 URL: {url_objetivo}")
-        print(f"   🔢 Max scrolls: {max_scrolls}")
-        print(f"   ⏱️ Tiempo espera: {wait_time}s")
+        print(f"\nConfiguración:")
+        print(f"   URL: {url_objetivo}")
+        print(f"   Max scrolls: {max_scrolls}")
+        print(f"   Tiempo espera: {wait_time}s")
         print()
         
         html_completo = login_manual_y_scroll_infinito(
@@ -236,14 +236,14 @@ if __name__ == "__main__":
         )
         
     else:
-        print("\n🌐 Scraping sin login seleccionado")
+        print("\nScraping sin login seleccionado")
         url_ejemplo = 'https://www.glassdoor.es/Job/index.htm'
         html_completo = scroll_sin_login(url_ejemplo)
     
     if html_completo:
-        print("\n✅ ¡Proceso completado exitosamente!")
-        print(f"📊 Tamaño total del HTML: {len(html_completo):,} caracteres")
-        print(f"📄 Primeros 500 caracteres:\n{html_completo[:500]}...")
+        print("\n¡Proceso completado exitosamente!")
+        print(f"Tamaño total del HTML: {len(html_completo):,} caracteres")
+        print(f"Primeros 500 caracteres:\n{html_completo[:500]}...")
         
         # Guardar el HTML en un archivo
         timestamp = time.strftime("%Y%m%d_%H%M%S")
@@ -253,12 +253,12 @@ if __name__ == "__main__":
         try:
             with open(filename, 'w', encoding='utf-8') as f:
                 f.write(html_completo)
-            print(f"\n💾 HTML guardado exitosamente en: '{filename}'")
-            print(f"📁 Ubicación: {filename}")
+            print(f"\nHTML guardado exitosamente en: '{filename}'")
+            print(f"Ubicación: {filename}")
         except Exception as e:
-            print(f"\n⚠️ Error al guardar archivo: {str(e)}")
+            print(f"\nError al guardar archivo: {str(e)}")
             
     else:
-        print("\n❌ Error: No se pudo obtener el contenido de la página")
+        print("\nError: No se pudo obtener el contenido de la página")
     
-    print("\n🎉 ¡Gracias por usar Glassdoor Scraper!")
+    print("\n¡Gracias por usar Glassdoor Scraper!")

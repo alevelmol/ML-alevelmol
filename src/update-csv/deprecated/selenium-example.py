@@ -21,7 +21,7 @@ def login_glassdoor_con_google(driver, email=None, password=None):
         bool: True si el login fue exitoso, False en caso contrario
     """
     try:
-        print("🔐 Iniciando proceso de login con Google en Glassdoor...")
+        print("Iniciando proceso de login con Google en Glassdoor...")
         
         # Ir a la página de login
         driver.get("https://www.glassdoor.es/profile/login_input.htm")
@@ -53,7 +53,7 @@ def login_glassdoor_con_google(driver, email=None, password=None):
                     continue
             
             if not google_button:
-                print("❌ No se encontró el botón de Google. Buscando manualmente...")
+                print("No se encontró el botón de Google. Buscando manualmente...")
                 # Imprimir todos los botones disponibles para debug
                 buttons = driver.find_elements(By.TAG_NAME, "button")
                 links = driver.find_elements(By.TAG_NAME, "a")
@@ -84,30 +84,30 @@ def login_glassdoor_con_google(driver, email=None, password=None):
                             continue
             
             if not google_button:
-                print("❌ No se pudo encontrar el botón de Google")
+                print("No se pudo encontrar el botón de Google")
                 return False
             
-            print("🔄 Haciendo clic en 'Continuar con Google'...")
+            print("Haciendo clic en 'Continuar con Google'...")
             driver.execute_script("arguments[0].click();", google_button)
             time.sleep(3)
             
         except Exception as e:
-            print(f"❌ Error al buscar el botón de Google: {str(e)}")
+            print(f"Error al buscar el botón de Google: {str(e)}")
             return False
         
         # Pedir credenciales si no se proporcionaron
         if not email:
-            email = input("📧 Ingresa tu email de Google: ")
+            email = input("Ingresa tu email de Google: ")
         if not password:
-            password = getpass.getpass("🔒 Ingresa tu contraseña de Google: ")
+            password = getpass.getpass("Ingresa tu contraseña de Google: ")
         
         # Ahora estamos en la página de Google - llenar email
         try:
-            print("📧 Ingresando email de Google...")
+            print("Ingresando email de Google...")
             email_field = wait.until(EC.presence_of_element_located((By.ID, "identifierId")))
             email_field.clear()
             email_field.send_keys(email)
-            print("✅ Email de Google ingresado")
+            print("Email de Google ingresado")
             
             # Hacer clic en "Siguiente"
             next_button = wait.until(EC.element_to_be_clickable((By.ID, "identifierNext")))
@@ -115,16 +115,16 @@ def login_glassdoor_con_google(driver, email=None, password=None):
             time.sleep(3)
             
         except TimeoutException:
-            print("❌ No se pudo encontrar el campo de email de Google")
+            print("No se pudo encontrar el campo de email de Google")
             return False
         
         # Llenar contraseña
         try:
-            print("🔒 Ingresando contraseña de Google...")
+            print("Ingresando contraseña de Google...")
             password_field = wait.until(EC.element_to_be_clickable((By.NAME, "password")))
             password_field.clear()
             password_field.send_keys(password)
-            print("✅ Contraseña de Google ingresada")
+            print("Contraseña de Google ingresada")
             
             # Hacer clic en "Siguiente"
             password_next = wait.until(EC.element_to_be_clickable((By.ID, "passwordNext")))
@@ -132,7 +132,7 @@ def login_glassdoor_con_google(driver, email=None, password=None):
             time.sleep(5)
             
         except TimeoutException:
-            print("❌ No se pudo encontrar el campo de contraseña de Google")
+            print("No se pudo encontrar el campo de contraseña de Google")
             return False
         
         # Verificar si hay verificación en 2 pasos
@@ -140,8 +140,8 @@ def login_glassdoor_con_google(driver, email=None, password=None):
             # Buscar si aparece verificación en 2 pasos
             two_factor_elements = driver.find_elements(By.XPATH, "//*[contains(text(), 'verificación') or contains(text(), '2-Step') or contains(text(), 'código')]")
             if two_factor_elements:
-                print("🔐 Se detectó verificación en 2 pasos...")
-                codigo_2fa = input("📱 Ingresa el código de verificación en 2 pasos: ")
+                print("Se detectó verificación en 2 pasos...")
+                codigo_2fa = input("Ingresa el código de verificación en 2 pasos: ")
                 
                 # Buscar el campo para el código
                 code_field = driver.find_element(By.ID, "totpPin")
@@ -156,7 +156,7 @@ def login_glassdoor_con_google(driver, email=None, password=None):
             # No hay 2FA, continuar
             pass
         except Exception as e:
-            print(f"⚠️ Posible problema con 2FA: {str(e)}")
+            print(f"Posible problema con 2FA: {str(e)}")
         
         # Esperar a que regrese a Glassdoor
         time.sleep(5)
@@ -164,15 +164,15 @@ def login_glassdoor_con_google(driver, email=None, password=None):
         # Verificar si el login fue exitoso
         current_url = driver.current_url
         if "glassdoor" in current_url.lower() and "login" not in current_url.lower():
-            print("✅ Login con Google exitoso!")
+            print("Login con Google exitoso!")
             return True
         else:
-            print("❌ Login con Google falló")
+            print("Login con Google falló")
             print(f"URL actual: {current_url}")
             return False
             
     except Exception as e:
-        print(f"❌ Error durante el login con Google: {str(e)}")
+        print(f"Error durante el login con Google: {str(e)}")
         return False
 
 def login_glassdoor(driver, email=None, password=None):
@@ -180,7 +180,7 @@ def login_glassdoor(driver, email=None, password=None):
     Realiza login en Glassdoor (versión original con email/contraseña directo)
     """
     try:
-        print("🔐 Iniciando proceso de login directo en Glassdoor...")
+        print("Iniciando proceso de login directo en Glassdoor...")
         
         # Ir a la página de login
         driver.get("https://www.glassdoor.es/profile/login_input.htm")
@@ -191,25 +191,25 @@ def login_glassdoor(driver, email=None, password=None):
         
         # Pedir credenciales si no se proporcionaron
         if not email:
-            email = input("📧 Ingresa tu email de Glassdoor: ")
+            email = input("Ingresa tu email de Glassdoor: ")
         if not password:
-            password = getpass.getpass("🔒 Ingresa tu contraseña: ")
+            password = getpass.getpass("Ingresa tu contraseña: ")
         
         # Buscar y llenar el campo de email
         try:
             email_field = wait.until(EC.presence_of_element_located((By.ID, "inlineUserEmail")))
             email_field.clear()
             email_field.send_keys(email)
-            print("✅ Email ingresado")
+            print("Email ingresado")
         except TimeoutException:
             # Intentar con otros selectores posibles
             try:
                 email_field = driver.find_element(By.NAME, "username")
                 email_field.clear()
                 email_field.send_keys(email)
-                print("✅ Email ingresado (selector alternativo)")
+                print("Email ingresado (selector alternativo)")
             except NoSuchElementException:
-                print("❌ No se pudo encontrar el campo de email")
+                print("No se pudo encontrar el campo de email")
                 return False
         
         time.sleep(1)
@@ -219,15 +219,15 @@ def login_glassdoor(driver, email=None, password=None):
             password_field = driver.find_element(By.ID, "inlineUserPassword")
             password_field.clear()
             password_field.send_keys(password)
-            print("✅ Contraseña ingresada")
+            print("Contraseña ingresada")
         except NoSuchElementException:
             try:
                 password_field = driver.find_element(By.NAME, "password")
                 password_field.clear()
                 password_field.send_keys(password)
-                print("✅ Contraseña ingresada (selector alternativo)")
+                print("Contraseña ingresada (selector alternativo)")
             except NoSuchElementException:
-                print("❌ No se pudo encontrar el campo de contraseña")
+                print("No se pudo encontrar el campo de contraseña")
                 return False
         
         time.sleep(1)
@@ -236,14 +236,14 @@ def login_glassdoor(driver, email=None, password=None):
         try:
             login_button = driver.find_element(By.XPATH, "//button[@type='submit' and contains(text(), 'Iniciar')]")
             login_button.click()
-            print("🔄 Enviando formulario de login...")
+            print("Enviando formulario de login...")
         except NoSuchElementException:
             try:
                 login_button = driver.find_element(By.XPATH, "//input[@type='submit']")
                 login_button.click()
-                print("🔄 Enviando formulario de login (selector alternativo)...")
+                print("Enviando formulario de login (selector alternativo)...")
             except NoSuchElementException:
-                print("❌ No se pudo encontrar el botón de login")
+                print("No se pudo encontrar el botón de login")
                 return False
         
         # Esperar a que el login se complete
@@ -252,14 +252,14 @@ def login_glassdoor(driver, email=None, password=None):
         # Verificar si el login fue exitoso
         current_url = driver.current_url
         if "login" not in current_url.lower() and "profile" not in current_url.lower():
-            print("✅ Login exitoso!")
+            print("Login exitoso!")
             return True
         else:
-            print("❌ Login falló - verificar credenciales")
+            print("Login falló - verificar credenciales")
             return False
             
     except Exception as e:
-        print(f"❌ Error durante el login: {str(e)}")
+        print(f"Error durante el login: {str(e)}")
         return False
 
 def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_login=60):
@@ -287,14 +287,14 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
     driver.maximize_window()  # Maximizar para mejor visibilidad
     
     try:
-        print("🌐 Abriendo navegador para login manual...")
+        print("Abriendo navegador para login manual...")
         
         # Ir primero a la página de login de Glassdoor
         login_url = "https://www.glassdoor.es/profile/login_input.htm"
         driver.get(login_url)
         
         print("=" * 60)
-        print("🔐 LOGUEATE MANUALMENTE EN EL NAVEGADOR")
+        print("LOGUEATE MANUALMENTE EN EL NAVEGADOR")
         print("=" * 60)
         print("1. Se ha abierto el navegador con la página de login")
         print("2. Loguéate usando tu método preferido:")
@@ -307,19 +307,19 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
         print("=" * 60)
         
         # Esperar a que el usuario se loguee manualmente
-        input("⏳ Presiona ENTER cuando hayas terminado de loguearte y estés en la página correcta...")
+        input("Presiona ENTER cuando hayas terminado de loguearte y estés en la página correcta...")
         
         # Obtener la URL actual (por si el usuario navegó a otra página)
         current_url = driver.current_url
-        print(f"📍 URL actual: {current_url}")
+        print(f"URL actual: {current_url}")
         
         # Si el usuario no navegó a la URL objetivo, ir ahí
         if url not in current_url:
-            print(f"🚀 Navegando a la página objetivo: {url}")
+            print(f"Navegando a la página objetivo: {url}")
             driver.get(url)
             time.sleep(3)
         
-        print("📜 Iniciando scroll infinito automático...")
+        print("Iniciando scroll infinito automático...")
         print("=" * 60)
         
         # Variables para controlar el scroll
@@ -337,16 +337,16 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
             # Obtiene la nueva altura de la página
             nuevo_alto = driver.execute_script("return document.body.scrollHeight")
             
-            print(f"📏 Scroll {scroll_count + 1}: Altura anterior: {ultimo_alto}, Nueva altura: {nuevo_alto}")
+            print(f"Scroll {scroll_count + 1}: Altura anterior: {ultimo_alto}, Nueva altura: {nuevo_alto}")
             
             # Si no hay cambio en la altura
             if nuevo_alto == ultimo_alto:
                 contenido_sin_cambios += 1
-                print(f"⚠️ Sin cambios detectados ({contenido_sin_cambios}/3)")
+                print(f"Sin cambios detectados ({contenido_sin_cambios}/3)")
                 
                 # Si no hay cambios por 3 veces consecutivas, probablemente terminamos
                 if contenido_sin_cambios >= 3:
-                    print("🔚 No se detectó más contenido nuevo después de 3 intentos. Finalizando scroll.")
+                    print("No se detectó más contenido nuevo después de 3 intentos. Finalizando scroll.")
                     break
             else:
                 contenido_sin_cambios = 0  # Reset contador si hay cambios
@@ -358,54 +358,54 @@ def login_manual_y_scroll_infinito(url, max_scrolls=50, wait_time=2, tiempo_logi
             time.sleep(0.5)
         
         if scroll_count >= max_scrolls:
-            print(f"⚠️ Se alcanzó el máximo de scrolls ({max_scrolls}). Finalizando.")
+            print(f"Se alcanzó el máximo de scrolls ({max_scrolls}). Finalizando.")
         
         # Scroll adicional más lento para asegurar que todo esté cargado
-        print("🐌 Realizando scrolls finales para asegurar carga completa...")
+        print("Realizando scrolls finales para asegurar carga completa...")
         for i in range(5):
             driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
             time.sleep(wait_time + 1)
             print(f"   Scroll final {i + 1}/5...")
         
         # Scroll hasta arriba y luego hasta abajo una vez más
-        print("🔄 Scroll final completo...")
+        print("Scroll final completo...")
         driver.execute_script("window.scrollTo(0, 0);")
         time.sleep(2)
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
         time.sleep(3)
         
         # Obtiene el HTML completo de la página
-        print("📄 Obteniendo HTML completo de la página...")
+        print("Obteniendo HTML completo de la página...")
         html_completo = driver.page_source
         
         print("=" * 60)
-        print(f"✅ ¡PROCESO COMPLETADO!")
-        print(f"📊 Página completamente cargada")
-        print(f"📏 Tamaño del HTML: {len(html_completo):,} caracteres")
-        print(f"🔢 Scrolls realizados: {scroll_count}")
+        print(f"¡PROCESO COMPLETADO!")
+        print(f"Página completamente cargada")
+        print(f"Tamaño del HTML: {len(html_completo):,} caracteres")
+        print(f"Scrolls realizados: {scroll_count}")
         print("=" * 60)
         
         # Preguntar si quiere mantener el navegador abierto
-        mantener_abierto = input("🔍 ¿Quieres mantener el navegador abierto para revisar? (s/N): ").strip().lower()
+        mantener_abierto = input("¿Quieres mantener el navegador abierto para revisar? (s/N): ").strip().lower()
         if mantener_abierto in ['s', 'si', 'sí', 'y', 'yes']:
-            print("🌐 Navegador mantenido abierto. Ciérralo manualmente cuando termines.")
-            print("⚠️ IMPORTANTE: El HTML ya se ha capturado, puedes cerrar cuando quieras.")
+            print("Navegador mantenido abierto. Ciérralo manualmente cuando termines.")
+            print("IMPORTANTE: El HTML ya se ha capturado, puedes cerrar cuando quieras.")
             input("Presiona ENTER cuando quieras cerrar el navegador y continuar...")
         
         return html_completo
         
     except KeyboardInterrupt:
-        print("\n⚠️ Proceso interrumpido por el usuario")
+        print("\nProceso interrumpido por el usuario")
         return None
         
     except Exception as e:
-        print(f"❌ Error durante el proceso: {str(e)}")
+        print(f"Error durante el proceso: {str(e)}")
         return None
         
     finally:
         try:
             driver.quit()
-            print("🔒 Navegador cerrado.")
+            print("Navegador cerrado.")
         except:
             pass
 
@@ -423,7 +423,7 @@ def scroll_infinito_y_obtener_pagina_completa(url, max_scrolls=50, wait_time=2):
     driver = webdriver.Chrome(options=chrome_options)
     
     try:
-        print(f"🌐 Cargando página sin login: {url}")
+        print(f"Cargando página sin login: {url}")
         driver.get(url)
         time.sleep(wait_time * 2)
         
@@ -444,7 +444,7 @@ def scroll_infinito_y_obtener_pagina_completa(url, max_scrolls=50, wait_time=2):
         return driver.page_source
         
     except Exception as e:
-        print(f"❌ Error: {str(e)}")
+        print(f"Error: {str(e)}")
         return None
     finally:
         driver.quit()
@@ -465,7 +465,7 @@ def obtener_pagina_glassdoor_sin_login():
 
 # Ejemplo de uso:
 if __name__ == "__main__":
-    print("🚀 Opciones de scraping disponibles:")
+    print("Opciones de scraping disponibles:")
     print("1. Login con GOOGLE (recomendado)")
     print("2. Login DIRECTO con email/contraseña")
     print("3. Scraping SIN login (limitado)")
@@ -473,8 +473,8 @@ if __name__ == "__main__":
     opcion = input("Elige una opción (1, 2 o 3): ").strip()
     
     if opcion == "1":
-        print("� Login con Google seleccionado")
-        print("�📧 Puedes ingresar tus credenciales de Google ahora o cuando se te pida")
+        print("Login con Google seleccionado")
+        print("Puedes ingresar tus credenciales de Google ahora o cuando se te pida")
         email = input("Email de Google (opcional, presiona Enter para ingresarlo después): ").strip()
         password = getpass.getpass("Contraseña de Google (opcional, presiona Enter para ingresarla después): ") if email else ""
         
@@ -484,8 +484,8 @@ if __name__ == "__main__":
         )
         
     elif opcion == "2":
-        print("🔐 Login directo seleccionado")
-        print("📧 Puedes ingresar tus credenciales de Glassdoor ahora o cuando se te pida")
+        print("Login directo seleccionado")
+        print("Puedes ingresar tus credenciales de Glassdoor ahora o cuando se te pida")
         email = input("Email de Glassdoor (opcional, presiona Enter para ingresarlo después): ").strip()
         password = getpass.getpass("Contraseña de Glassdoor (opcional, presiona Enter para ingresarla después): ") if email else ""
         
@@ -498,12 +498,12 @@ if __name__ == "__main__":
         )
         
     else:
-        print("🌐 Scraping sin login seleccionado")
+        print("Scraping sin login seleccionado")
         url_ejemplo = 'https://www.glassdoor.es/Job/index.htm'
         html_completo = scroll_infinito_y_obtener_pagina_completa(url_ejemplo)
     
     if html_completo:
-        print("✅ Página cargada exitosamente!")
+        print("Página cargada exitosamente!")
         print(f"Primeros 500 caracteres del HTML:\n{html_completo[:500]}...")
         
         # Opcional: guardar el HTML en un archivo
@@ -512,7 +512,7 @@ if __name__ == "__main__":
         filename = f'glassdoor_{tipo_login}_{timestamp}.html'
         with open(filename, 'w', encoding='utf-8') as f:
             f.write(html_completo)
-        print(f"💾 HTML guardado en '{filename}'")
+        print(f"HTML guardado en '{filename}'")
     else:
-        print("❌ Error al cargar la página")
+        print("Error al cargar la página")
 
