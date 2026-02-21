@@ -50,14 +50,22 @@ def extraer_salarios(trabajos, pais):
     print(f"\nExtrayendo salarios para {len(trabajos_desglosados)} trabajos...")
     for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo salarios", unit="trabajo"):
         prompt1 = (
-            f"Dame el salario anual para el puesto de: {titulo} en la empresa: {empresa} en {pais}."
-            " Si solo puedes estimar un rango y la media, devuélvelos exactamente así:"
-            " 'Rango: XX.XXX€ - YY.YYY€\nMedia: ZZ.ZZZ€.'"
-            " No incluyas explicaciones ni ningún otro texto, solo el rango y la media, exactamente como en el ejemplo."
+            f"Analiza la siguiente descripción de trabajo y extrae el salario anual:\n\n"
+            f"Puesto: {titulo}\n"
+            f"Empresa: {empresa}\n"
+            f"País: {pais}\n"
+            f"Descripción: '''{descripcion}'''\n\n"
+            f"INSTRUCCIONES:\n"
+            f"1. Primero, busca cuidadosamente en la descripción si hay un salario explícito mencionado.\n"
+            f"2. Si encuentras un salario explícito, úsalo.\n"
+            f"3. Si NO encuentras un salario explícito en la descripción, estima uno basándote en el puesto, empresa y país.\n"
+            f"4. Debes devolver el resultado EXACTAMENTE en este formato:\n"
+            f"   'Rango: XX.XXX€ - YY.YYY€\nMedia: ZZ.ZZZ€'\n"
+            f"5. NO incluyas explicaciones, comentarios ni ningún otro texto. Solo el rango y la media como en el ejemplo."
         )
 
         salario = llm_request(prompt1)
-        match = re.search(r'(Rango:\s*\d{1,3}(?:[.,]\d{3})*€?\s*-\s*\d{1,3}(?:[.,]\d{3})*€?\s*\nMedia:\s*\d{1,3}(?:[.,]\d{3})*€?)', salario)
+        match = re.search(r'(Rango:\s*\d{1,3}(?:[.,]\d{3})*[€$£¥]?\s*-\s*\d{1,3}(?:[.,]\d{3})*[€$£¥]?\s*\nMedia:\s*\d{1,3}(?:[.,]\d{3})*[€$£¥]?)', salario)
         if match:
             salario_l = match.group(1).replace('\n', ' ')
         else:
@@ -73,37 +81,30 @@ def extraer_herramientas(trabajos):
     print(f"\nExtrayendo herramientas para {len(trabajos_desglosados)} trabajos...")
     for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo herramientas", unit="trabajo"):
         prompt2 = (
-            f"Lee SOLO el texto que sigue y extrae literalmente todas las herramientas, lenguajes y conocimientos técnicos para análisis de datos QUE APARECEN TAL CUAL en el texto, como Excel, Python, AWS, Spark, Hadoop, SQL, PowerBI, Tableau, etc."
-            " NO inventes herramientas, NO añadas ninguna que no esté escrita explícitamente."
-            " Devuelve solo una lista separada por comas con los nombres tal como aparecen en la descripción."
-            " No pongas ninguna explicación, introducción, ni palabras extra: solo la lista."
-            f" Texto: '''{descripcion}'''"
+            f"Analiza la siguiente descripción de trabajo y extrae ÚNICAMENTE las herramientas técnicas explícitamente mencionadas:\n\n"
+            f"Descripción:\n'''{descripcion}'''\n\n"
+            f"INSTRUCCIONES ESTRICTAS:\n"
+            f"1. Busca SOLO herramientas, lenguajes de programación, software y tecnologías que estén LITERALMENTE escritas en la descripción.\n"
+            f"2. Ejemplos de herramientas válidas: Python, SQL, Excel, R, Tableau, Power BI, AWS (si localizas Amazon Web Services, traducelo a AWS), Azure, GCP, Spark, Hadoop, Snowflake, Airflow, Apache, MySQL, PostgreSQL, MongoDB, Docker, Kubernetes, Git, Jupyter, Pandas, NumPy, TensorFlow, scikit-learn, etc.\n"
+            f"3. Si una herramienta NO está mencionada explícitamente en el texto, NO la incluyas.\n"
+            f"4. NO inventes, NO supongas, NO deduzcas herramientas que no aparecen en el texto.\n"
+            f"5. Si el texto está en inglés, mantén los nombres en inglés. Si está en español y menciona nombres de herramientas, úsalos tal cual.\n"
+            f"6. Devuelve SOLO una lista separada por comas con los nombres exactos de las herramientas encontradas.\n"
+            f"7. Si NO encuentras ninguna herramienta mencionada explícitamente, devuelve: Ninguna\n"
+            f"8. NO incluyas explicaciones, comentarios, introducciones ni ningún texto adicional.\n\n"
+            f"FORMATO DE SALIDA: herramienta1, herramienta2, herramienta3\n"
+            f"O si no hay herramientas: Ninguna"
         )
         herramienta = llm_request(prompt2)
+        
+        # Limpiar la respuesta
+        herramienta_clean = herramienta.strip()
+        if herramienta_clean.lower() in ["ninguna", "none", "n/a", "no aplica"]:
+            herramienta_clean = ""
+        
         key = (id.strip(), empresa.strip(), titulo.strip())
-        herramientas[key] = herramienta.strip() if isinstance(herramienta, str) else herramienta
+        herramientas[key] = herramienta_clean if isinstance(herramienta_clean, str) else herramienta_clean
     return herramientas
-
-def extraer_empleados(trabajos):
-    empleados = dict()
-    for _, trabajo in trabajos.iterrows():
-        job_url = trabajo.get("job_url")
-        if not job_url:
-            print(f"No se encontró 'job_url' para el trabajo: {trabajo['title']} en {trabajo['company']}")
-            continue
-    
-        pagina = urllib.request.urlopen(job_url)
-        soup = BeautifulSoup(pagina, 'lxml')
-        ps = soup.find_all('p')
-        empleados = None
-        for p in ps:
-            print(p.text)
-            if "Servicios profesionales" in p.text:
-                print(p.prettify())
-                empleados = p
-                break
-
-    return empleados
         
 
 def extraer_beneficios(trabajos, pais):
@@ -112,16 +113,29 @@ def extraer_beneficios(trabajos, pais):
     print(f"\nExtrayendo beneficios para {len(trabajos_desglosados)} trabajos...")
     for id, titulo, empresa, descripcion in tqdm(trabajos_desglosados, desc="Extrayendo beneficios", unit="trabajo"):
         prompt3 = (
-            f"Lee SOLO el texto que sigue y extrae literalmente todos los beneficios, ventajas, perks o similares que se mencionan en la descripción del trabajo."
-            " Ejemplos de beneficios: seguro médico, teletrabajo, horario flexible, formación, vehículo de empresa, comedor, guardería, baja parental, etc."
-            " NO inventes beneficios, NO añadas ninguno que no esté escrito explícitamente."
-            " Si el texto está en otro idioma que no sea español, traduce SOLO los beneficios al español, sin añadir ninguno que no esté mencionado."
-            " Devuelve solo una lista separada por comas con los nombres de los beneficios."
-            " No pongas ninguna explicación, introducción, ni palabras extra: solo la lista de beneficios separados por comas."
-            f" Texto: '''{descripcion}'''"
+            f"Analiza la siguiente descripción de trabajo y extrae ÚNICAMENTE los beneficios, ventajas o perks explícitamente mencionados:\n\n"
+            f"Descripción:\n'''{descripcion}'''\n\n"
+            f"INSTRUCCIONES ESTRICTAS:\n"
+            f"1. Busca SOLO beneficios que estén LITERALMENTE escritos en el texto. No deduzcas ni supongas.\n"
+            f"2. Ejemplos de beneficios válidos (solo si aparecen en el texto): seguro médico, teletrabajo, horario flexible, formación, vehículo de empresa, comedor, guardería, baja parental, bonus, ticket restaurante, plan de pensiones, etc.\n"
+            f"3. Si el texto NO menciona explícitamente un beneficio, NO lo incluyas bajo ningún concepto.\n"
+            f"4. Si el texto está en inglés u otro idioma, traduce los beneficios encontrados al español, pero NO añadas ninguno que no esté en el texto.\n"
+            f"5. NO incluyas responsabilidades del puesto, requisitos, ni características del trabajo como si fueran beneficios.\n"
+            f"6. NO incluyas explicaciones, introducciones, ni ningún texto adicional.\n"
+            f"7. Devuelve SOLO una lista separada por comas con los beneficios encontrados.\n"
+            f"8. Si NO encuentras ningún beneficio mencionado explícitamente, devuelve: Ninguna\n\n"
+            f"FORMATO DE SALIDA: beneficio1, beneficio2, beneficio3\n"
+            f"O si no hay beneficios: Ninguna"
         )
         beneficio = llm_request(prompt3)
-        beneficios[(id.strip(), empresa.strip(), titulo.strip())] = beneficio.strip() if isinstance(beneficio, str) else beneficio
+
+        # Limpiar la respuesta
+        beneficio_clean = beneficio.strip() if isinstance(beneficio, str) else ""
+        if beneficio_clean.lower() in ["ninguna", "none", "n/a", "no aplica", "ninguno"]:
+            beneficio_clean = ""
+
+        key = (id.strip(), empresa.strip(), titulo.strip())
+        beneficios[key] = beneficio_clean
     return beneficios
         
 
@@ -182,8 +196,37 @@ def extraer_salarios_desde_csv(archivo_info=None):
         return
 
     trabajos = pd.read_csv(seleccion["ruta"])
-    salarios = extraer_salarios(trabajos, seleccion["pais"])
-    
+
+    # --- Comprobar qué trabajos ya tienen sueldo ---
+    col_rango = "Range Salary (LLM)"
+    tiene_col_salario = col_rango in trabajos.columns
+
+    def tiene_salario(row):
+        if not tiene_col_salario:
+            return False
+        val = row.get(col_rango, None)
+        return pd.notna(val) and str(val).strip() not in ("", "N/A", "Rango: N/A Media: N/A")
+
+    mask_con_salario = trabajos.apply(tiene_salario, axis=1)
+    n_con_salario = mask_con_salario.sum()
+    n_sin_salario = (~mask_con_salario).sum()
+
+    if n_con_salario > 0:
+        print(f"\n{n_con_salario} trabajo(s) ya tienen sueldo registrado.")
+        print(f"{n_sin_salario} trabajo(s) no tienen sueldo aún.")
+        respuesta = input("¿Quieres re-procesar también los que ya tienen sueldo? (s/N): ").strip().lower()
+        if respuesta == "s":
+            trabajos_a_procesar = trabajos.copy()
+        else:
+            trabajos_a_procesar = trabajos[~mask_con_salario].copy()
+            if trabajos_a_procesar.empty:
+                print("Todos los trabajos ya tienen sueldo. No hay nada que procesar.")
+                return
+    else:
+        trabajos_a_procesar = trabajos.copy()
+
+    salarios = extraer_salarios(trabajos_a_procesar, seleccion["pais"])
+
     def parsear_salario(salario_str):
         """Parsea el string de salario y devuelve rango, min, max, media"""
         if pd.isna(salario_str) or "N/A" in str(salario_str):
@@ -208,11 +251,10 @@ def extraer_salarios_desde_csv(archivo_info=None):
         
         return rango, min_sal, max_sal, media
     
-    # Inicializar columnas
-    trabajos["Range Salary (LLM)"] = None
-    trabajos["min_salary (LLM)"] = None
-    trabajos["max_salary (LLM)"] = None
-    trabajos["avg_salary (LLM)"] = None
+    # Inicializar columnas solo si no existen (no pisar valores previos)
+    for col in ["Range Salary (LLM)", "min_salary (LLM)", "max_salary (LLM)", "avg_salary (LLM)"]:
+        if col not in trabajos.columns:
+            trabajos[col] = None
     
     print("Salarios extraídos:")
     for idx, row in trabajos.iterrows():
@@ -352,17 +394,6 @@ def extraer_herramientas_desde_csv(archivo_info=None):
     trabajos.to_csv(seleccion["ruta"], index=False)
     print(f"\nCSV actualizado con herramientas: {seleccion['ruta']}")
 
-def extraer_empleados_desde_csv():
-    seleccion = listar_csv()
-    if not seleccion:
-        return
-
-    trabajos = pd.read_csv(seleccion["ruta"])
-    empleados = extraer_empleados(trabajos)
-    print("Empleados extraídos:")
-    for key, empleado in empleados.items():
-        print(f"Id: {key[0]}, Empresa: {key[1]}, Título: {key[2]}, Empleados: {empleado}")
-
 def extraer_beneficios_desde_csv(archivo_info=None):
     seleccion = archivo_info if archivo_info else listar_csv()
     if not seleccion:
@@ -373,7 +404,7 @@ def extraer_beneficios_desde_csv(archivo_info=None):
     
     # Columnas fijas de beneficios que queremos en JOBS.csv
     columnas_beneficios = [
-        "formacion", "flexible", "flexibilidad", "baja", "familia", 
+        "formacion", "flexibilidad", "familia", 
         "seguro", "medico", "guarderia", "transporte", "teletrabajo", 
         "curso", "vehiculo", "comedor"
     ]
@@ -497,7 +528,7 @@ def precarga_csv(archivo_info=None):
     
     # Columnas de beneficios fijas
     columnas_beneficios = [
-        "formacion", "flexible", "flexibilidad", "baja", "familia", 
+        "formacion", "flexibilidad", "familia", 
         "seguro", "medico", "guarderia", "transporte", "teletrabajo", 
         "curso", "vehiculo", "comedor"
     ]
@@ -705,7 +736,6 @@ def main():
     print("1. Ejecutar scrape_jobs")
     print("2. Extraer salarios desde un CSV")
     print("3. Extraer herramientas desde un CSV")
-    print("4. Extraer empleados desde un CSV DEPRECATED")
     print("5. Extraer beneficios desde un CSV")
     print("6. Precargar datos desde un CSV a JOBS.csv")
     print("7. PIPELINE COMPLETO - Procesar todos los CSVs automáticamente")
@@ -733,12 +763,6 @@ def main():
     elif opcion == "3":
         print("Ejecutando extracción de herramientas desde un CSV...")
         extraer_herramientas_desde_csv()
-
-    elif opcion == "4":
-        print("La extracción de empleados desde un CSV está actualmente deshabilitada debido a cambios en las páginas de empleo que dificultan la extracción de esta información. Estamos trabajando en una solución alternativa para recuperar estos datos en el futuro. Lamentamos las molestias y agradecemos tu comprensión.")
-        sys.exit(0)
-        """ print("Ejecutando extracción de empleados desde un CSV...")
-        extraer_empleados_desde_csv() """
 
     elif opcion == "5":
         print("Ejecutando extracción de beneficios desde un CSV...")

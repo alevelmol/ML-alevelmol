@@ -1,4 +1,4 @@
-id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg_salary (LLM),python,excel,hadoop,spark,tableau,azure,sql,etl,snowflake,powerbi,aws,r,gcp,airflow,looker,formacion,flexible,flexibilidad,baja,familia,seguro,medico,guarderia,transporte,teletrabajo,curso,vehiculo,comedor
+id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg_salary (LLM),python,excel,hadoop,spark,tableau,azure,sql,etl,snowflake,powerbi,aws,r,gcp,airflow,looker,formacion,flexibilidad,familia,seguro,medico,guarderia,transporte,teletrabajo,curso,vehiculo,comedor
 li-4368725191,linkedin,https://www.linkedin.com/jobs/view/4368725191,https://lucentra-group.zohorecruit.in/jobs/Careers/199845000001077330/Data-Analysis-Internship?source=LinkedIn-Basic&embedsource=LinkedIn%2BLimited%2BListings&urlHash=27H6,Data Analysis Internship,Lucentra Group,"Seville, Andalusia, Spain",2026-02-03,internship,,,,,,True,internship,Analyst,,,"****Lucentra Group \| 1\-year paid internship program
  **\| Minimum salary EUR 700 per month******
   
@@ -115,7 +115,7 @@ li-4368725191,linkedin,https://www.linkedin.com/jobs/view/4368725191,https://luc
 
 
 
-*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 25.000€,18000.0,25000.0,21500.0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 25.000€,18000.0,25000.0,21500.0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4368729008,linkedin,https://www.linkedin.com/jobs/view/4368729008,,Data Analysis Internship,Lucentra Group,"Ribarroja, Valencian Community, Spain",2026-02-03,internship,,,,,,True,internship,Analyst,,,"****Lucentra Group \| 1\-year paid internship program
  **\| Minimum salary EUR 700 per month******
   
@@ -232,7 +232,7 @@ li-4368729008,linkedin,https://www.linkedin.com/jobs/view/4368729008,,Data Analy
 
 
 
-*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 25.000€,18000.0,25000.0,21500.0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0
+*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 25.000€,18000.0,25000.0,21500.0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
 li-4368724095,linkedin,https://www.linkedin.com/jobs/view/4368724095,,Data Analysis Internship,Lucentra Group,"Barcelona, Catalonia, Spain",2026-02-03,internship,,,,,,True,internship,Analyst,,,"****Lucentra Group \| 1\-year paid internship program
  **\| Minimum salary EUR 700 per month******
   
@@ -349,7 +349,7 @@ li-4368724095,linkedin,https://www.linkedin.com/jobs/view/4368724095,,Data Analy
 
 
 
-*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 22.000€,18000.0,22000.0,20000.0,0,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0
+*If you want to turn data into meaningful insight and gain experience that actually matters, this internship offers a challenging and rewarding year of development.*",Business Consulting and Services,https://es.linkedin.com/company/lucentragroup,https://media.licdn.com/dms/image/v2/D4E0BAQHfFeGE43f9AQ/company-logo_100_100/B4EZuAZ4j7HMAU-/0/1767385836675/lucentragroup_logo?e=2147483647&v=beta&t=3ebKWzdP81u4_m--fO6hWZPiuzFsJl5QLXlJBpQ9gbc,,,,,,,,,,,,18.000€ - 22.000€,18000.0,22000.0,20000.0,0,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
 li-4357455565,linkedin,https://www.linkedin.com/jobs/view/4357455565,https://logicalisespana.teamtailor.com/jobs/7156363-data-analyst-junior&urlHash=RxzU,Data Analyst Junior,Logicalis Spain,"Madrid, Community of Madrid, Spain",2026-02-03,fulltime,,,,,,False,entry level,Information Technology,,,"En
  **Logicalis Spain** 
  estamos buscando un perfil de
@@ -451,7 +451,7 @@ li-4357455565,linkedin,https://www.linkedin.com/jobs/view/4357455565,https://log
 
  \>
  **Excelente ambiente de trabajo** 
- y entorno muy colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,0,1,0,0,0,1,1,0,1,1,1,0,1,0,0,1,1,1,0,0,1,1,0,0,0,0,0,0
+ y entorno muy colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,0,1,0,0,0,1,1,0,1,1,1,0,1,0,0,1,1,0,1,1,0,0,0,0,0,0
 li-4368670922,linkedin,https://www.linkedin.com/jobs/view/4368670922,,Business Intelligence Specialist,Omnitel,,2026-02-03,fulltime,,,,,,True,associate,"Analyst, Finance, and Strategy/Planning",,,"For one of our main customers
  
  we are looking for a
@@ -556,7 +556,7 @@ li-4368670922,linkedin,https://www.linkedin.com/jobs/view/4368670922,,Business I
 
 
 
- Please attach your CV in English. Many thanks","Technology, Information and Media",https://es.linkedin.com/company/omnitel-comunicaciones,https://media.licdn.com/dms/image/v2/C4D0BAQGGtIR_XEafDA/company-logo_100_100/company-logo_100_100/0/1630560589888/omnitel_comunicaciones_logo?e=2147483647&v=beta&t=DK73FBRZBbfrYeVuulCc6j-RUSubYPaef8shrS5h6yM,,,,,,,,,,,,,,,,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1,1
+ Please attach your CV in English. Many thanks","Technology, Information and Media",https://es.linkedin.com/company/omnitel-comunicaciones,https://media.licdn.com/dms/image/v2/C4D0BAQGGtIR_XEafDA/company-logo_100_100/company-logo_100_100/0/1630560589888/omnitel_comunicaciones_logo?e=2147483647&v=beta&t=DK73FBRZBbfrYeVuulCc6j-RUSubYPaef8shrS5h6yM,,,,,,,,,,,,32.500€ - 33.750€,32500.0,33750.0,33125.0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,1,1
 li-4368245081,linkedin,https://www.linkedin.com/jobs/view/4368245081,,Analista de datos (Híbrido),Aditelsa,"Madrid, Community of Madrid, Spain",2026-02-03,fulltime,,,,,,False,associate,Engineering,,,"¡En Aditelsa estamos creciendo!
  
 
@@ -686,7 +686,7 @@ li-4368245081,linkedin,https://www.linkedin.com/jobs/view/4368245081,,Analista d
 
 
 
- ¡Muchas gracias!",IT Services and IT Consulting,https://es.linkedin.com/company/aditelsa-an-lisis-desarrollo-inform-tico-y-telecomunicaciones-s-a-,https://media.licdn.com/dms/image/v2/D4D0BAQELkM7zFbHF0Q/company-logo_100_100/B4DZnnRJeqG8AQ-/0/1760521656545/aditelsa_an_lisis_desarrollo_inform_tico_y_telecomunicaciones_s_a__logo?e=2147483647&v=beta&t=1iQnqT5HhoUNtu8pjtXAKAOM3p3_GaZqCx__y5uKfBc,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+ ¡Muchas gracias!",IT Services and IT Consulting,https://es.linkedin.com/company/aditelsa-an-lisis-desarrollo-inform-tico-y-telecomunicaciones-s-a-,https://media.licdn.com/dms/image/v2/D4D0BAQELkM7zFbHF0Q/company-logo_100_100/B4DZnnRJeqG8AQ-/0/1760521656545/aditelsa_an_lisis_desarrollo_inform_tico_y_telecomunicaciones_s_a__logo?e=2147483647&v=beta&t=1iQnqT5HhoUNtu8pjtXAKAOM3p3_GaZqCx__y5uKfBc,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4368262235,linkedin,https://www.linkedin.com/jobs/view/4368262235,,Data Analyst Intern – Data Strategy & Governance Team,WTW,"Madrid, Community of Madrid, Spain",2026-02-03,internship,,,,,,False,internship,Analyst and Sales,,candidate.helpdesk@willistowerswatson.com,"Buscamos un becario con gran capacidad analítica y técnica para unirse a nuestro equipo de Data Strategy \& Governance Team. Si eres una persona proactiva y comprometida, con habilidades comunicativas y capacidad para trabajar en equipo, ¡te estamos buscando!
  
 
@@ -829,7 +829,7 @@ li-4368262235,linkedin,https://www.linkedin.com/jobs/view/4368262235,,Data Analy
 
 
 
- We’re committed to equal employment opportunity and provide application, interview and workplace adjustments and accommodations to all applicants. If you foresee any barriers, from the application process through to joining WTW, please email candidate.helpdesk@willistowerswatson.com.",Financial Services and Insurance,https://uk.linkedin.com/company/wtwcorporate,https://media.licdn.com/dms/image/v2/D560BAQFJT7jrOUJKeg/company-logo_100_100/company-logo_100_100/0/1719784585799/wtwcorporate_logo?e=2147483647&v=beta&t=KjHqujyA64MxQDSw6XzU08bINV9AiVqY7I39Gx1zFRI,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+ We’re committed to equal employment opportunity and provide application, interview and workplace adjustments and accommodations to all applicants. If you foresee any barriers, from the application process through to joining WTW, please email candidate.helpdesk@willistowerswatson.com.",Financial Services and Insurance,https://uk.linkedin.com/company/wtwcorporate,https://media.licdn.com/dms/image/v2/D560BAQFJT7jrOUJKeg/company-logo_100_100/company-logo_100_100/0/1719784585799/wtwcorporate_logo?e=2147483647&v=beta&t=KjHqujyA64MxQDSw6XzU08bINV9AiVqY7I39Gx1zFRI,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 li-4357379251,linkedin,https://www.linkedin.com/jobs/view/4357379251,,Analista de Datos Junior,JCARRION,"Almería, Andalusia, Spain",2026-02-03,fulltime,,,,,,False,entry level,"Analyst, General Business, and Business Development",,,"En JCARRION buscamos incorporar un/a
  **Analista de Datos junior** 
  que se integre en un equipo multidisciplinar orientado al análisis operativo y a la optimización de procesos. La posición tendrá un rol clave en la explotación de datos, en la elaboración de indicadores y en el seguimiento del desempeño de la actividad para apoyar la toma de decisiones.
@@ -902,7 +902,7 @@ li-4357379251,linkedin,https://www.linkedin.com/jobs/view/4357379251,,Analista d
 
 
 
- és.",Truck Transportation,https://es.linkedin.com/company/jcarrion,https://media.licdn.com/dms/image/v2/D4D0BAQEFuYIcVCHQ0A/company-logo_100_100/company-logo_100_100/0/1707137270142/jcarrion_logo?e=2147483647&v=beta&t=icrMJ5Q1tx2Isczh_VF8HovguW6V_nk_ile0sKPaBUs,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+ és.",Truck Transportation,https://es.linkedin.com/company/jcarrion,https://media.licdn.com/dms/image/v2/D4D0BAQEFuYIcVCHQ0A/company-logo_100_100/company-logo_100_100/0/1707137270142/jcarrion_logo?e=2147483647&v=beta&t=icrMJ5Q1tx2Isczh_VF8HovguW6V_nk_ile0sKPaBUs,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
 li-4368320063,linkedin,https://www.linkedin.com/jobs/view/4368320063,,Freelance Computational Data Science Expert (Python & SQL),Mindrift,,2026-02-02,parttime,,,,,,True,mid-senior level,Other,,,"***This opportunity is only for candidates currently residing in the specified country. Your location may affect eligibility and rates. Please submit your resume in English and indicate your level of English proficiency.***
  At Mindrift, innovation meets opportunity. We believe in using the power of collective intelligence to ethically shape the future of AI.
    
@@ -964,7 +964,7 @@ li-4368320063,linkedin,https://www.linkedin.com/jobs/view/4368320063,,Freelance 
 * Get paid for your expertise, with rates that can go up to $58/hour depending on your skills, experience, and project needs
 * Take part in a part\-time, remote, freelance project that fits around your primary professional or academic commitments
 * Work on advanced AI projects and gain valuable experience that enhances your portfolio
-* Influence how future AI models understand and communicate in your field of expertise",IT Services and IT Consulting,https://www.linkedin.com/company/mindrift-ai,https://media.licdn.com/dms/image/v2/D4D0BAQG9ySVGr5NQzQ/company-logo_100_100/company-logo_100_100/0/1725448348201/mindrift_ai_logo?e=2147483647&v=beta&t=QWIMS9k-I4kkSKVcx06uFCRLdHDZZ1w9E8dWeBmOHCk,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+* Influence how future AI models understand and communicate in your field of expertise",IT Services and IT Consulting,https://www.linkedin.com/company/mindrift-ai,https://media.licdn.com/dms/image/v2/D4D0BAQG9ySVGr5NQzQ/company-logo_100_100/company-logo_100_100/0/1725448348201/mindrift_ai_logo?e=2147483647&v=beta&t=QWIMS9k-I4kkSKVcx06uFCRLdHDZZ1w9E8dWeBmOHCk,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 li-4368019130,linkedin,https://www.linkedin.com/jobs/view/4368019130,https://odigeo.csod.com/ux/ats/careersite/2/home/requisition/2655?c=odigeo&source=LinkedIn&urlHash=BqYj,Finance Data Analyst,eDreams ODIGEO,"Barcelona, Catalonia, Spain",2026-02-02,contract,,,,,,False,entry level,Information Technology,,,"As you contemplate your future, you might be asking yourself, what's the next step? Start your journey with us!
    
 
@@ -1082,7 +1082,7 @@ li-4368019130,linkedin,https://www.linkedin.com/jobs/view/4368019130,https://odi
   
 
 *We are an equal opportunity employer and value diversity at our company. We do not discriminate based on race, religion, colour, national origin, gender, sexual orientation, age, marital status or disability status. Our people are the key of our success. Each one of them is unique in their own way and the respect for their uniqueness is and will always be a passion and motivation. Don’t meet every requirement? If you’re excited about this role but you do not feel your experience aligns perfectly with all the requirements we strongly encourage you to apply nevertheless.*
-**Apply now!**","Technology, Information and Internet",https://es.linkedin.com/company/edreamsodigeo,https://media.licdn.com/dms/image/v2/C4D0BAQF8KbXiVLwa-w/company-logo_100_100/company-logo_100_100/0/1649933123068/edreamsodigeo_logo?e=2147483647&v=beta&t=zPTSuvMZgHaYT5yn238eRyT930nls7x4FvaxgFJ23kU,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,1,1,0,0,1,0,1,0,0,1,0,0,1,0,1,1,1,1,1,0,1,1,1,0,1,0,1,1
+**Apply now!**","Technology, Information and Internet",https://es.linkedin.com/company/edreamsodigeo,https://media.licdn.com/dms/image/v2/C4D0BAQF8KbXiVLwa-w/company-logo_100_100/company-logo_100_100/0/1649933123068/edreamsodigeo_logo?e=2147483647&v=beta&t=zPTSuvMZgHaYT5yn238eRyT930nls7x4FvaxgFJ23kU,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,1,1,0,0,1,0,1,0,0,1,0,0,1,0,1,1,1,0,1,1,1,0,1,0,1,1
 li-4368013256,linkedin,https://www.linkedin.com/jobs/view/4368013256,,Data Quality Assistant (temporary and part time role),Omya,"Barcelona, Catalonia, Spain",2026-02-02,temporary,,,,,,True,entry level,Information Technology,,,"We are looking for a temporary resource to support the DTX Enterprise Architecture team in enhancing the quality of data within a system that supports Omya’s enterprise architecture. This role will contribute to a strategic initiative aimed at improving data integrity, structure, and usability across the organization.
  
 
@@ -1242,7 +1242,7 @@ li-4368013256,linkedin,https://www.linkedin.com/jobs/view/4368013256,,Data Quali
 
  •
  **Open and Modern Office Environment** 
- : Work in a collaborative, innovative, and comfortable spacedesigned for your success.",Mining,https://ch.linkedin.com/company/omya,https://media.licdn.com/dms/image/v2/C4D0BAQH5NRnGHoV-OA/company-logo_100_100/company-logo_100_100/0/1630539528543/omya_logo?e=2147483647&v=beta&t=68XfFMfQZ5p0taClztg4t_YXCtYpM18RYBbQsW5Wuos,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,1,0,1,1
+ : Work in a collaborative, innovative, and comfortable spacedesigned for your success.",Mining,https://ch.linkedin.com/company/omya,https://media.licdn.com/dms/image/v2/C4D0BAQH5NRnGHoV-OA/company-logo_100_100/company-logo_100_100/0/1630539528543/omya_logo?e=2147483647&v=beta&t=68XfFMfQZ5p0taClztg4t_YXCtYpM18RYBbQsW5Wuos,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,1,0,1,0,1,1
 li-4356629512,linkedin,https://www.linkedin.com/jobs/view/4356629512,,Data Analyst,Lognext,"Madrid, Community of Madrid, Spain",2026-01-30,fulltime,,,,,,False,associate,Information Technology,,,"En
  **Lognext** 
  llevamos
@@ -1371,7 +1371,7 @@ li-4356629512,linkedin,https://www.linkedin.com/jobs/view/4356629512,,Data Analy
  **igualdad de oportunidades** 
  y en la
  **diversidad como fuente de innovación** 
- . Apostamos por un entorno inclusivo donde cada persona pueda crecer y aportar su experiencia.","Technology, Information and Media",https://es.linkedin.com/company/lognext,https://media.licdn.com/dms/image/v2/D4D0BAQHVv1Y61N04yQ/company-logo_100_100/company-logo_100_100/0/1710755523553/lognext_logo?e=2147483647&v=beta&t=usgJIHqnQiMfZ9nTqVlVyuRczErNjxFRSqC-UwMma-s,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0
+ . Apostamos por un entorno inclusivo donde cada persona pueda crecer y aportar su experiencia.","Technology, Information and Media",https://es.linkedin.com/company/lognext,https://media.licdn.com/dms/image/v2/D4D0BAQHVv1Y61N04yQ/company-logo_100_100/company-logo_100_100/0/1710755523553/lognext_logo?e=2147483647&v=beta&t=usgJIHqnQiMfZ9nTqVlVyuRczErNjxFRSqC-UwMma-s,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
 li-4367167195,linkedin,https://www.linkedin.com/jobs/view/4367167195,https://savills.talentclue.com/es/node/122564916/4590/modal?utm_source=lk_limited_listings&urlHash=aBFj,Junior Data Analyst,Savills España,"Madrid, Community of Madrid, Spain",2026-01-29,fulltime,,,,,,False,internship,Information Technology,,,"Savills España
    
 
@@ -1419,7 +1419,7 @@ li-4367167195,linkedin,https://www.linkedin.com/jobs/view/4367167195,https://sav
 * Valorable al menos 1 año de experiencia en las funciones descritas.
 * Interés por el análisis de datos, la automatización y las tecnologías emergentes.
 * Capacidad de aprendizaje continuo, pensamiento crítico y atención al detalle.
-* Habilidades de comunicación y trabajo en equipo en entornos multidisciplinarios",Real Estate,https://es.linkedin.com/company/savills-espana,https://media.licdn.com/dms/image/v2/C4E0BAQFcCBvCSGWreg/company-logo_100_100/company-logo_100_100/0/1657525774833/savills_espana_logo?e=2147483647&v=beta&t=-ceb-vjOVFjNDEAmS__M4lYHfuoUnFThfLM_aPeWAPU,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0
+* Habilidades de comunicación y trabajo en equipo en entornos multidisciplinarios",Real Estate,https://es.linkedin.com/company/savills-espana,https://media.licdn.com/dms/image/v2/C4E0BAQFcCBvCSGWreg/company-logo_100_100/company-logo_100_100/0/1657525774833/savills_espana_logo?e=2147483647&v=beta&t=-ceb-vjOVFjNDEAmS__M4lYHfuoUnFThfLM_aPeWAPU,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,1,0
 li-4367124431,linkedin,https://www.linkedin.com/jobs/view/4367124431,,Analista de Datos – Power BI (1/2 Jornada),Empowering Knowledge Automotive S.L.U,"Martorell, Catalonia, Spain",2026-01-29,parttime,,,,,,False,associate,"Analyst, Engineering, and Business Development",,,"¿Tienes interés por el análisis de dados? ¿ Tienes un buen conocimiento en Power BI? ¿Te atrae el sector de la automoción? ¡Esta es tu oportunidad!
  
 
@@ -1506,7 +1506,7 @@ li-4367124431,linkedin,https://www.linkedin.com/jobs/view/4367124431,,Analista d
 * Contrato Indefinido
 * Media Jornada (8:00h\-13:00h)
 * Salario: 18\.000€ brutos/año
-* Ubicación: EK Martorell","Motor Vehicle Manufacturing, Engineering Services, and Data Infrastructure and Analytics",https://es.linkedin.com/company/ekautomotive,https://media.licdn.com/dms/image/v2/D4D0BAQEOygajiSxUHQ/company-logo_100_100/company-logo_100_100/0/1707215621803/ekautomotive_logo?e=2147483647&v=beta&t=-3sm5INvs8wJxzmzFWgdExBS-67yqwVwb2b7aQp2SdY,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+* Ubicación: EK Martorell","Motor Vehicle Manufacturing, Engineering Services, and Data Infrastructure and Analytics",https://es.linkedin.com/company/ekautomotive,https://media.licdn.com/dms/image/v2/D4D0BAQEOygajiSxUHQ/company-logo_100_100/company-logo_100_100/0/1707215621803/ekautomotive_logo?e=2147483647&v=beta&t=-3sm5INvs8wJxzmzFWgdExBS-67yqwVwb2b7aQp2SdY,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 li-4344344197,linkedin,https://www.linkedin.com/jobs/view/4344344197,,Data Analyst – Contact Center Operations,MSX International,"Madrid, Community of Madrid, Spain",2026-01-29,fulltime,,,,,,False,entry level,Information Technology,,,"**Company Description**
 **At MSX International, a North American multinational and leading consultancy for the automotive industry** 
  , we have over 500 experts in Spain and Portugal dedicated to developing and implementing innovative solutions that enhance our clients' business processes and outcomes.
@@ -1579,7 +1579,7 @@ li-4344344197,linkedin,https://www.linkedin.com/jobs/view/4344344197,,Data Analy
 * Additional incentives such as employee referral programs, opportunities as internal trainers, recognition for new business contributions, and more.
 
 
- MSX is an equal opportunities employer and encourages applications from suitably qualified and eligible candidates regardless of sex, race, disability, neurodiversity or other personal characteristics and backgrounds, age, sexual orientation, gender reassignment, religion or belief, or marital and parental status. As users of the Disability Confident scheme, we interview all disabled applicants who meet the minimum criteria for the vacancy.",Information Services,https://www.linkedin.com/company/msx-international,https://media.licdn.com/dms/image/v2/D4E0BAQEsI7oqZ-TLFw/company-logo_100_100/company-logo_100_100/0/1688638229966/msx_international_logo?e=2147483647&v=beta&t=cgNhn7xatlksQfwfw3ZYiHV_C2KZHLIa_E1hKC0WomY,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,0,1,1,0,0,1,0,1,1
+ MSX is an equal opportunities employer and encourages applications from suitably qualified and eligible candidates regardless of sex, race, disability, neurodiversity or other personal characteristics and backgrounds, age, sexual orientation, gender reassignment, religion or belief, or marital and parental status. As users of the Disability Confident scheme, we interview all disabled applicants who meet the minimum criteria for the vacancy.",Information Services,https://www.linkedin.com/company/msx-international,https://media.licdn.com/dms/image/v2/D4E0BAQEsI7oqZ-TLFw/company-logo_100_100/company-logo_100_100/0/1688638229966/msx_international_logo?e=2147483647&v=beta&t=cgNhn7xatlksQfwfw3ZYiHV_C2KZHLIa_E1hKC0WomY,,,,,,,,,,,,24.500€ - 25.600€,24500.0,25600.0,25050.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,1,0,1,1
 li-4356645888,linkedin,https://www.linkedin.com/jobs/view/4356645888,https://job-boards.greenhouse.io/wppmedia/jobs/5100969008&urlHash=1EHP,Data Analyst,WPP Media,"Madrid, Community of Madrid, Spain",2026-01-29,fulltime,,,,,,False,mid-senior level,Information Technology,,talentacquisition.spain@wppmedia.com,"WPP es la compañía de transformación creativa. Utilizamos el poder de la creatividad para construir un futuro mejor para el planeta, nuestros clientes y nuestro equipo.
    
 
@@ -1673,7 +1673,7 @@ li-4356645888,linkedin,https://www.linkedin.com/jobs/view/4356645888,https://job
 
   
 
- Please read our Privacy Notice for more information on how we process the information you provide.",Advertising Services,https://www.linkedin.com/company/wpp-media,https://media.licdn.com/dms/image/v2/D4E0BAQEg1Ox7FAhShg/company-logo_100_100/B4EZoBzd05GoAQ-/0/1760966860672/wpp_media_logo?e=2147483647&v=beta&t=O6xsEcXcsZ7iHp-uxtif1oyVKBe6-Pvq2nMGUaHyT5s,,,,,,,,,,,,,,,,0,1,0,0,1,0,1,0,0,1,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0
+ Please read our Privacy Notice for more information on how we process the information you provide.",Advertising Services,https://www.linkedin.com/company/wpp-media,https://media.licdn.com/dms/image/v2/D4E0BAQEg1Ox7FAhShg/company-logo_100_100/B4EZoBzd05GoAQ-/0/1760966860672/wpp_media_logo?e=2147483647&v=beta&t=O6xsEcXcsZ7iHp-uxtif1oyVKBe6-Pvq2nMGUaHyT5s,,,,,,,,,,,,45.000 - 60.000€,45000.0,60000.0,52500.0,0,1,0,0,1,0,1,0,0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
 li-4356547419,linkedin,https://www.linkedin.com/jobs/view/4356547419,https://jobs.lever.co/contentsquare/4b6167c1-5747-4501-b9bd-b40ca64841e0/apply?source=LinkedIn&urlHash=cfe3,Staff Product Data Analyst,Contentsquare,"Barcelona, Catalonia, Spain",2026-01-29,fulltime,,,,,,False,mid-senior level,Information Technology,,,"As a Staff Product Data Analyst, you’ll leverage data to drive strategic decision\-making and optimize product performance. Success in this position means delivering actionable insights that lead to measurable improvements in product KPIs and overall user satisfaction. This role is integral to our product team, ensuring data\-driven decisions guide our product strategy and innovation efforts.
    
 
@@ -1711,7 +1711,7 @@ li-4356547419,linkedin,https://www.linkedin.com/jobs/view/4356547419,https://job
 * Experience in the specific industry relevant to the company’s products, providing contextual understanding that can enhance the analysis and recommendations.
 
 
- We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Software Development,https://fr.linkedin.com/company/contentsquare,https://media.licdn.com/dms/image/v2/D560BAQGpzLHxc-Go4Q/company-logo_100_100/company-logo_100_100/0/1730983021705/contentsquare_logo?e=2147483647&v=beta&t=ceVT7qW-eT89pdn-9WifnNjKO7nIVC392BjDCLLX2qQ,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0
+ We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Software Development,https://fr.linkedin.com/company/contentsquare,https://media.licdn.com/dms/image/v2/D560BAQGpzLHxc-Go4Q/company-logo_100_100/company-logo_100_100/0/1730983021705/contentsquare_logo?e=2147483647&v=beta&t=ceVT7qW-eT89pdn-9WifnNjKO7nIVC392BjDCLLX2qQ,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0
 li-4242015112,linkedin,https://www.linkedin.com/jobs/view/4242015112,,Property Data Analyst,JD Sports Iberia,"Alicante, Valencian Community, Spain",2026-01-29,fulltime,,,,,,False,mid-senior level,Information Technology,,,"**Role Overview**
  The position offers an exciting opportunity to support the expansion of Group’s store network across Iberia. Your primary responsibility will be to provide detailed market analysis and accurate sales forecasts, to ensure that capital investment is targeted at opportunities that deliver optimum returns. In addition you will also undertake a wide range of location and consumer related project work.
    
@@ -1813,7 +1813,7 @@ li-4242015112,linkedin,https://www.linkedin.com/jobs/view/4242015112,,Property D
 
   
 
- Nuestros procesos de selección están basados en el modelo de evaluación por competencias profesionales y valoramos la pasión, ganas de aprender y de crecer en un entorno internacional.",Retail,https://es.linkedin.com/company/jd-sports-iberiaa,https://media.licdn.com/dms/image/v2/D4D0BAQFeRMkHLIpP9w/company-logo_100_100/company-logo_100_100/0/1738663307341/jd_sports_iberiaa_logo?e=2147483647&v=beta&t=NrrJXQvPjtUlNNJ8TcnVYDLrqWFyxdrE1ESavjZ5jXU,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,1,0,0,0,0
+ Nuestros procesos de selección están basados en el modelo de evaluación por competencias profesionales y valoramos la pasión, ganas de aprender y de crecer en un entorno internacional.",Retail,https://es.linkedin.com/company/jd-sports-iberiaa,https://media.licdn.com/dms/image/v2/D4D0BAQFeRMkHLIpP9w/company-logo_100_100/company-logo_100_100/0/1738663307341/jd_sports_iberiaa_logo?e=2147483647&v=beta&t=NrrJXQvPjtUlNNJ8TcnVYDLrqWFyxdrE1ESavjZ5jXU,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0
 li-4367332387,linkedin,https://www.linkedin.com/jobs/view/4367332387,,Operations Response Data Analyst,dLocal,"Barcelona, Catalonia, Spain",2026-01-29,fulltime,,,,,,True,not applicable,Information Technology,,,"Why should you join dLocal?
    
 
@@ -1894,7 +1894,7 @@ li-4367332387,linkedin,https://www.linkedin.com/jobs/view/4367332387,,Operations
 
   
 
- We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Financial Services,https://uy.linkedin.com/company/dlocal,https://media.licdn.com/dms/image/v2/D4E0BAQH3kqxKwCosJQ/company-logo_100_100/company-logo_100_100/0/1726782431120/dlocal_logo?e=2147483647&v=beta&t=YeT5TSdJwwqN7-8T97QsjhaGHr0BQRRiIGmTFHMsMc8,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Financial Services,https://uy.linkedin.com/company/dlocal,https://media.licdn.com/dms/image/v2/D4E0BAQH3kqxKwCosJQ/company-logo_100_100/company-logo_100_100/0/1726782431120/dlocal_logo?e=2147483647&v=beta&t=YeT5TSdJwwqN7-8T97QsjhaGHr0BQRRiIGmTFHMsMc8,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4366919400,linkedin,https://www.linkedin.com/jobs/view/4366919400,,Product Data Analyst,Benjamin,,2026-01-28,fulltime,,,,,,False,mid-senior level,Information Technology,,,"Join one of the fastest growing rewards/fintech startups in the world \- Benjamin! Backed by Play Ventures and F4 Fund, we're all about making everyday actions rewarding. We're looking for an experienced
  **Product Data Analyst** 
  to help us take things to the next level.
@@ -1948,7 +1948,7 @@ li-4366919400,linkedin,https://www.linkedin.com/jobs/view/4366919400,,Product Da
 
   
 
-*We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.*","Construction, Software Development, and IT Services and IT Consulting",https://www.linkedin.com/company/benjamin-cash-back,https://media.licdn.com/dms/image/v2/D560BAQG8mlWl_xO_Ww/company-logo_100_100/B56ZmWuBlNJkAU-/0/1759170271945/benjamin_cash_back_logo?e=2147483647&v=beta&t=Pc7GsGxEhfK9lhmBq9sYgAagjXh4nhIpOc9RWoY9E5Q,,,,,,,,,,,,43.000€ - 60.000€,43000.0,60000.0,51500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+*We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.*","Construction, Software Development, and IT Services and IT Consulting",https://www.linkedin.com/company/benjamin-cash-back,https://media.licdn.com/dms/image/v2/D560BAQG8mlWl_xO_Ww/company-logo_100_100/B56ZmWuBlNJkAU-/0/1759170271945/benjamin_cash_back_logo?e=2147483647&v=beta&t=Pc7GsGxEhfK9lhmBq9sYgAagjXh4nhIpOc9RWoY9E5Q,,,,,,,,,,,,43.000€ - 60.000€,43000.0,60000.0,51500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4268187768,linkedin,https://www.linkedin.com/jobs/view/4268187768,https://careers.criteo.com/en/jobs/r18826/data-analyst-solutions-innovation/?source=LinkedInJobBoard&urlHash=HP2b,"Data Analyst, Solutions & Innovation",Criteo,"Barcelona, Catalonia, Spain",2026-01-28,fulltime,,,,,,False,entry level,Information Technology,,,"What You'll Do:
    
 
@@ -2037,7 +2037,7 @@ li-4268187768,linkedin,https://www.linkedin.com/jobs/view/4268187768,https://car
 
   
 
- Additional benefits may vary depending on the country where you work and the nature of your employment with Criteo.",Advertising Services,https://fr.linkedin.com/company/criteo,https://media.licdn.com/dms/image/v2/D4D0BAQFMB7iC1WROXQ/company-logo_100_100/company-logo_100_100/0/1726650227909/criteo_logo?e=2147483647&v=beta&t=e5c8SnoiF3zK2m3iDXqBWfDLttB8vcbt35RUYIAjavI,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,0,0
+ Additional benefits may vary depending on the country where you work and the nature of your employment with Criteo.",Advertising Services,https://fr.linkedin.com/company/criteo,https://media.licdn.com/dms/image/v2/D4D0BAQFMB7iC1WROXQ/company-logo_100_100/company-logo_100_100/0/1726650227909/criteo_logo?e=2147483647&v=beta&t=e5c8SnoiF3zK2m3iDXqBWfDLttB8vcbt35RUYIAjavI,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0
 li-4356390102,linkedin,https://www.linkedin.com/jobs/view/4356390102,,Analyst for Power Data & Settlements (Madrid),ENGIE España,"Madrid, Community of Madrid, Spain",2026-01-28,fulltime,,,,,,False,mid-senior level,Analyst,,,"We are launching an exciting position to support our
  **Finance and Operations team** 
  . This is your opportunity to dive into
@@ -2161,7 +2161,7 @@ li-4356390102,linkedin,https://www.linkedin.com/jobs/view/4356390102,,Analyst fo
 
 
  Apply now and let’s build the
- **energy world of tomorrow — together.**",Energy Technology and Services for Renewable Energy,https://es.linkedin.com/company/engie-espa%C3%B1a,https://media.licdn.com/dms/image/v2/D4D0BAQE9E1wgSg9X-Q/company-logo_100_100/company-logo_100_100/0/1696237463460/engie_espaa_logo?e=2147483647&v=beta&t=UJDmDfCSrdMAEzNqDclw9kAqwB04Xl5rONpq-jBXdFc,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ **energy world of tomorrow — together.**",Energy Technology and Services for Renewable Energy,https://es.linkedin.com/company/engie-espa%C3%B1a,https://media.licdn.com/dms/image/v2/D4D0BAQE9E1wgSg9X-Q/company-logo_100_100/company-logo_100_100/0/1696237463460/engie_espaa_logo?e=2147483647&v=beta&t=UJDmDfCSrdMAEzNqDclw9kAqwB04Xl5rONpq-jBXdFc,,,,,,,,,,,,40.000€ - 60.000€,40000.0,60000.0,50000.0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4366330162,linkedin,https://www.linkedin.com/jobs/view/4366330162,,Data & Business Intelligence Analyst,MORCHEM,"Fontanar, Castile-La Mancha, Spain",2026-01-27,fulltime,,,,,,False,associate,Information Technology,,,"**📊✨ Buscamos: Data \& BI Analyst – Impulsa la transformación data\-driven de Morchem** 
 
 
@@ -2373,7 +2373,7 @@ li-4366330162,linkedin,https://www.linkedin.com/jobs/view/4366330162,,Data & Bus
 
 
  👉
- **Envíanos tu candidatura y únete al equipo IT de Morchem.**",Chemical Manufacturing,https://es.linkedin.com/company/morchem,https://media.licdn.com/dms/image/v2/C4E0BAQGCuP7EwgZW1A/company-logo_100_100/company-logo_100_100/0/1630636618742/morchem_logo?e=2147483647&v=beta&t=vuQdS4rareTVUvRPE8j42p4AmcsMStE2fAdqUWWHGaE,,,,,,,,,,,,55.000€ - 85.000€,55000.0,85000.0,70000.0,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ **Envíanos tu candidatura y únete al equipo IT de Morchem.**",Chemical Manufacturing,https://es.linkedin.com/company/morchem,https://media.licdn.com/dms/image/v2/C4E0BAQGCuP7EwgZW1A/company-logo_100_100/company-logo_100_100/0/1630636618742/morchem_logo?e=2147483647&v=beta&t=vuQdS4rareTVUvRPE8j42p4AmcsMStE2fAdqUWWHGaE,,,,,,,,,,,,55.000€ - 85.000€,55000.0,85000.0,70000.0,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4356193077,linkedin,https://www.linkedin.com/jobs/view/4356193077,,Data Governance Analyst,Bosonit,,2026-01-27,fulltime,,,,,,False,associate,Information Technology and Consulting,,,"¡Bienvenido/a a
  **Bosonit** 
  ! 😊
@@ -2521,7 +2521,7 @@ li-4356193077,linkedin,https://www.linkedin.com/jobs/view/4356193077,,Data Gover
 
 
 
- 👉 https://bosonit.com/",IT Services and IT Consulting,https://es.linkedin.com/company/bosonit,https://media.licdn.com/dms/image/v2/D4E0BAQHl5992MFgwKQ/company-logo_100_100/B4EZtuKTyDGYAQ-/0/1767079755520/bosonit_logo?e=2147483647&v=beta&t=J14CKixEZ0dbH3b1WmCx4T6J9dkbViTIOyCZ9kACnwc,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ 👉 https://bosonit.com/",IT Services and IT Consulting,https://es.linkedin.com/company/bosonit,https://media.licdn.com/dms/image/v2/D4E0BAQHl5992MFgwKQ/company-logo_100_100/B4EZtuKTyDGYAQ-/0/1767079755520/bosonit_logo?e=2147483647&v=beta&t=J14CKixEZ0dbH3b1WmCx4T6J9dkbViTIOyCZ9kACnwc,,,,,,,,,,,,50.000€ - 80.000€,50000,80000,65000,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4366320352,linkedin,https://www.linkedin.com/jobs/view/4366320352,,FX Data Analyst - Intern,Kantox,"Barcelona, Catalonia, Spain",2026-01-27,internship,,,,,,False,internship,Information Technology,,,"At Kantox, we are looking for an
  **FX Data Analyst Intern** 
  to join our Product \& Data Analysis team and contribute to building the knowledge foundations that will power the next generation of our Commercial tools. 🚀
@@ -2632,7 +2632,7 @@ li-4366320352,linkedin,https://www.linkedin.com/jobs/view/4366320352,,FX Data An
 
 ****Our Commitment to Diversity, Equity \& Inclusion****
 
- Kantox is proud to be an equal opportunity employer. We welcome applicants of all backgrounds regardless of race, religion, gender identity, sexual orientation, age, disability, or any other protected characteristic.",Non-profit Organizations and Primary and Secondary Education,https://es.linkedin.com/company/kantox,https://media.licdn.com/dms/image/v2/D4D0BAQG17cW393d61Q/company-logo_100_100/company-logo_100_100/0/1701074185167/kantox_logo?e=2147483647&v=beta&t=L9fzSN-xsOyyfa_SdK7bkuOFtOGyLsTIoUrYHx708Bs,,,,,,,,,,,,,,,,1,1,1,0,1,0,1,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ Kantox is proud to be an equal opportunity employer. We welcome applicants of all backgrounds regardless of race, religion, gender identity, sexual orientation, age, disability, or any other protected characteristic.",Non-profit Organizations and Primary and Secondary Education,https://es.linkedin.com/company/kantox,https://media.licdn.com/dms/image/v2/D4D0BAQG17cW393d61Q/company-logo_100_100/company-logo_100_100/0/1701074185167/kantox_logo?e=2147483647&v=beta&t=L9fzSN-xsOyyfa_SdK7bkuOFtOGyLsTIoUrYHx708Bs,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,1,0,1,0,1,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4366368966,linkedin,https://www.linkedin.com/jobs/view/4366368966,,Business Intelligence Specialist,Eventim España,"Madrid, Community of Madrid, Spain",2026-01-27,fulltime,,,,,,False,mid-senior level,Finance,,,"*¿Quieres formar parte de uno de los principales proveedores internacionales de servicios de venta de entradas y espectáculos en directo? ¿Te gustan los desafíos con visión de futuro?* 
 
 
@@ -2777,7 +2777,7 @@ li-4366368966,linkedin,https://www.linkedin.com/jobs/view/4366368966,,Business I
 * Posibilidad de disponer de entradas gratuitas para asistir a eventos en directo.
 * Café y fruta gratis en la oficina para mantenerte energizado/a.
 * Beneficio de tickets restaurante.
-* Seguro médico \+ dental.",Entertainment Providers,https://es.linkedin.com/company/entradas.com,https://media.licdn.com/dms/image/v2/D4D0BAQHEIcqnRINkfg/company-logo_100_100/company-logo_100_100/0/1667391258922/entradascom_logo?e=2147483647&v=beta&t=-EcPoUCNZ6uEbQY3xjlxcirD7A9w3VfQBiFr7t89Cts,,,,,,,,,,,,55.000€ - 75.000€,55000.0,75000.0,65000.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,0,1
+* Seguro médico \+ dental.",Entertainment Providers,https://es.linkedin.com/company/entradas.com,https://media.licdn.com/dms/image/v2/D4D0BAQHEIcqnRINkfg/company-logo_100_100/company-logo_100_100/0/1667391258922/entradascom_logo?e=2147483647&v=beta&t=-EcPoUCNZ6uEbQY3xjlxcirD7A9w3VfQBiFr7t89Cts,,,,,,,,,,,,55.000€ - 75.000€,55000.0,75000.0,65000.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,0,1
 li-4366620784,linkedin,https://www.linkedin.com/jobs/view/4366620784,,Data Analyst for Compliance,dLocal,,2026-01-27,fulltime,,,,,,True,not applicable,Information Technology,,,"Why should you join dLocal?
    
 
@@ -2855,7 +2855,7 @@ li-4366620784,linkedin,https://www.linkedin.com/jobs/view/4366620784,,Data Analy
 
   
 
- We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Financial Services,https://uy.linkedin.com/company/dlocal,https://media.licdn.com/dms/image/v2/D4E0BAQH3kqxKwCosJQ/company-logo_100_100/company-logo_100_100/0/1726782431120/dlocal_logo?e=2147483647&v=beta&t=YeT5TSdJwwqN7-8T97QsjhaGHr0BQRRiIGmTFHMsMc8,,,,,,,,,,,,,,,,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+ We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Financial Services,https://uy.linkedin.com/company/dlocal,https://media.licdn.com/dms/image/v2/D4E0BAQH3kqxKwCosJQ/company-logo_100_100/company-logo_100_100/0/1726782431120/dlocal_logo?e=2147483647&v=beta&t=YeT5TSdJwwqN7-8T97QsjhaGHr0BQRRiIGmTFHMsMc8,,,,,,,,,,,,60.000€ - 100.000€,60000,100000,80000,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4365898379,linkedin,https://www.linkedin.com/jobs/view/4365898379,https://logicalisespana.teamtailor.com/jobs/7117884-consultor-senior-powerbi&urlHash=nVrA,Consultor Senior PowerBI,Logicalis Spain,"Madrid, Community of Madrid, Spain",2026-01-27,fulltime,,,,,,False,mid-senior level,"Consulting, Information Technology, and Sales",,,"En Logicalis Spain estamos buscando un
  **Consultor Senior Power BI** 
  para integrarse en nuestra BU de Data \& Analytics. El equipo de Data \& Analytics de Logicalis trabaja con clientes nacionales e internacionales, llevando a cabo proyectos de analítica avanzada, estrategia del dato, gobierno, integración y arquitectura, abarcando todo el ciclo de vida del dato.
@@ -2881,7 +2881,7 @@ li-4365898379,linkedin,https://www.linkedin.com/jobs/view/4365898379,https://log
 * Seguro médico y GYMPASS.
 * Formación continua (cursos técnicos, certificaciones oficiales, idiomas).
 * Acceso a portal de descuentos exclusivos para empleados.
-* Excelente ambiente de trabajo y entorno colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,0,1,0,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,1,1,0,0,0,0
+* Excelente ambiente de trabajo y entorno colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,0,1,0,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,1,1,0,0,0,0
 li-4355916031,linkedin,https://www.linkedin.com/jobs/view/4355916031,,Data Analyst (Remoto),METRICA,,2026-01-26,fulltime,,,,,,False,mid-senior level,Information Technology,,,"Somos Métrica, una consultora de negocio, integración de sistemas, servicios y soluciones IT, comprometida con la Sociedad de la información y el desarrollo tecnológico.
  
 
@@ -2966,7 +2966,7 @@ li-4355916031,linkedin,https://www.linkedin.com/jobs/view/4355916031,,Data Analy
 
 
 
- Si crees que puedes encajar, inscríbete o contáctanos!",IT Services and IT Consulting,https://es.linkedin.com/company/metricaconsultingsl,https://media.licdn.com/dms/image/v2/D4D0BAQGkkJTQgROEww/company-logo_100_100/B4DZfjm1AnGUAQ-/0/1751870296517/metricaconsultingsl_logo?e=2147483647&v=beta&t=h6zHwo8MXuxzoGEpehi7FFH35dnKex0KSmynIDYKiKQ,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45500.0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0
+ Si crees que puedes encajar, inscríbete o contáctanos!",IT Services and IT Consulting,https://es.linkedin.com/company/metricaconsultingsl,https://media.licdn.com/dms/image/v2/D4D0BAQGkkJTQgROEww/company-logo_100_100/B4DZfjm1AnGUAQ-/0/1751870296517/metricaconsultingsl_logo?e=2147483647&v=beta&t=h6zHwo8MXuxzoGEpehi7FFH35dnKex0KSmynIDYKiKQ,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45500.0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0
 li-4366124822,linkedin,https://www.linkedin.com/jobs/view/4366124822,,Senior Data Analyst,Werfen,,2026-01-26,fulltime,,,,,,False,not applicable,Other,,,"**Job Summary** 
 
 
@@ -3169,7 +3169,7 @@ li-4366124822,linkedin,https://www.linkedin.com/jobs/view/4366124822,,Senior Dat
 
 
 
- Actively identifying new areas for learning; regularly creating and taking advantage of learning opportunities; using newly gained knowledge and skill on the job and learning through their application.",Hospitals and Health Care,https://es.linkedin.com/company/werfen,https://media.licdn.com/dms/image/v2/C4D0BAQGElNS2y0M_9A/company-logo_100_100/company-logo_100_100/0/1630560438523/werfen_medical_logo?e=2147483647&v=beta&t=lp8PvinYn16hAc28IFKbAWL9Oxcwb23zoU5YTXtfHbY,,,,,,,,,,,,,,,,1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ Actively identifying new areas for learning; regularly creating and taking advantage of learning opportunities; using newly gained knowledge and skill on the job and learning through their application.",Hospitals and Health Care,https://es.linkedin.com/company/werfen,https://media.licdn.com/dms/image/v2/C4D0BAQGElNS2y0M_9A/company-logo_100_100/company-logo_100_100/0/1630560438523/werfen_medical_logo?e=2147483647&v=beta&t=lp8PvinYn16hAc28IFKbAWL9Oxcwb23zoU5YTXtfHbY,,,,,,,,,,,,80.000€ - 120.000€,80000.0,120000.0,100000.0,1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4366145975,linkedin,https://www.linkedin.com/jobs/view/4366145975,,Data & AI Strategy Analyst,Visium,"Barcelona, Catalonia, Spain",2026-01-26,fulltime,,,,,,False,entry level,Other,,,"Title: Data \& AI Strategy Analyst
    
 
@@ -3261,7 +3261,7 @@ li-4366145975,linkedin,https://www.linkedin.com/jobs/view/4366145975,,Data & AI 
 * An international, knowledgeable, and passionate team with a strong collaborative mindset
 
 
- Check our LinkedIn and website to learn more about us \& don't hesitate to contact us if you have any questions.",IT Services and IT Consulting,https://ch.linkedin.com/company/visium-sa,https://media.licdn.com/dms/image/v2/D4D0BAQEgphcr18j5Mg/company-logo_100_100/B4DZh1hWprHAAc-/0/1754318334975/visium_sa_logo?e=2147483647&v=beta&t=8tTQ62N0WB_4T2654VdJ9J_SwB-Etx3vfWS4pVaUSu4,,,,,,,,,,,,55.000€ - 75.000€,55000.0,75000.0,65000.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0
+ Check our LinkedIn and website to learn more about us \& don't hesitate to contact us if you have any questions.",IT Services and IT Consulting,https://ch.linkedin.com/company/visium-sa,https://media.licdn.com/dms/image/v2/D4D0BAQEgphcr18j5Mg/company-logo_100_100/B4DZh1hWprHAAc-/0/1754318334975/visium_sa_logo?e=2147483647&v=beta&t=8tTQ62N0WB_4T2654VdJ9J_SwB-Etx3vfWS4pVaUSu4,,,,,,,,,,,,55.000€ - 75.000€,55000.0,75000.0,65000.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
 li-4313240568,linkedin,https://www.linkedin.com/jobs/view/4313240568,,Marketing Data Analyst- Monopoly Go!,Scopely,"Barcelona, Catalonia, Spain",2026-01-26,fulltime,,,,,,False,mid-senior level,Information Technology,,recruiting@scopely.com,"Scopely is looking for a Marketing Data Analyst to serve on and elevate our Monopoly GO! team in Barcelona on a hybrid basis.
    
 
@@ -3370,7 +3370,7 @@ li-4313240568,linkedin,https://www.linkedin.com/jobs/view/4313240568,,Marketing 
 
   
 
- Employment at Scopely is based solely on a person's merit and qualifications. Scopely does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. We also consider qualified applicants with arrest or conviction records, consistent with applicable federal, state and local law.",Entertainment Providers,https://www.linkedin.com/company/scopely,https://media.licdn.com/dms/image/v2/C4D0BAQH5VBWCAtRthA/company-logo_100_100/company-logo_100_100/0/1641337621537/scopely_logo?e=2147483647&v=beta&t=gUatORy8q4A3EOnbs0tORzhOpM65mI5WIFCTMCaM4zo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,1,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Employment at Scopely is based solely on a person's merit and qualifications. Scopely does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. We also consider qualified applicants with arrest or conviction records, consistent with applicable federal, state and local law.",Entertainment Providers,https://www.linkedin.com/company/scopely,https://media.licdn.com/dms/image/v2/C4D0BAQH5VBWCAtRthA/company-logo_100_100/company-logo_100_100/0/1641337621537/scopely_logo?e=2147483647&v=beta&t=gUatORy8q4A3EOnbs0tORzhOpM65mI5WIFCTMCaM4zo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,1,1,1,0,1,1,0,0,1,0,1,1
 li-4365952238,linkedin,https://www.linkedin.com/jobs/view/4365952238,https://careers.papernest.com/jobs/7110371-data-analysis-internship-program&urlHash=D17V,Data Analysis Internship Program,papernest,"Barcelona, Catalonia, Spain",2026-01-25,internship,,,,,,False,not applicable,Information Technology,,,"**Why join The papernest Internship Program?** 
 
  At papernest, interns are not observers; they are contributors \& we have extensive experience of successfully mentoring interns across our international offices for over 10 years.
@@ -3509,7 +3509,7 @@ li-4365952238,linkedin,https://www.linkedin.com/jobs/view/4365952238,https://car
 
 
 
- We particularly encourage applications from women. Even if you feel that you don’t meet all the criteria outlined in this job posting, please know that every application is valuable. We strongly believe that diverse and varied backgrounds enrich our team, and we will carefully consider your application. Parity and diversity are essential assets to our success.","Technology, Information and Internet",https://fr.linkedin.com/company/papernest,https://media.licdn.com/dms/image/v2/D4E0BAQGoB8mKVsaVrA/company-logo_100_100/company-logo_100_100/0/1719258440866/papernest_logo?e=2147483647&v=beta&t=FMonf_Oo4nznXODPs8bB3GN035f9X-cE2EXu5tQxIHM,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,1,0,1,1
+ We particularly encourage applications from women. Even if you feel that you don’t meet all the criteria outlined in this job posting, please know that every application is valuable. We strongly believe that diverse and varied backgrounds enrich our team, and we will carefully consider your application. Parity and diversity are essential assets to our success.","Technology, Information and Internet",https://fr.linkedin.com/company/papernest,https://media.licdn.com/dms/image/v2/D4E0BAQGoB8mKVsaVrA/company-logo_100_100/company-logo_100_100/0/1719258440866/papernest_logo?e=2147483647&v=beta&t=FMonf_Oo4nznXODPs8bB3GN035f9X-cE2EXu5tQxIHM,,,,,,,,,,,,25.000€ - 30.000€,25000.0,30000.0,27500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,1,0,1,0,1,1
 li-4365459785,linkedin,https://www.linkedin.com/jobs/view/4365459785,,Data Analyst Power BI,Logicalis Spain,,2026-01-23,fulltime,,,,,,False,associate,Information Technology,,,"En
  **Logicalis Spain** 
  estamos buscando un equipo de
@@ -3630,7 +3630,7 @@ li-4365459785,linkedin,https://www.linkedin.com/jobs/view/4365459785,,Data Analy
 
  \>
  **Buen ambiente de trabajo** 
- y entorno muy colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,1,0,0
+ y entorno muy colaborativo.",IT Services and IT Consulting,https://es.linkedin.com/company/logicalis-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGQsKitIUgPJA/company-logo_100_100/B4DZlW9njCJQAU-/0/1758100617782/logicalis_spain_logo?e=2147483647&v=beta&t=RWaFOVEoYH5XQgd-virChNn7HggR7sMrah3HyLC-6a4,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,1,1,1,0,1,1,0,0,0,1,0,0
 li-4365477070,linkedin,https://www.linkedin.com/jobs/view/4365477070,,Analista de Datos,LIS Data Solutions ES | Technological Consulting,"Santa Cruz de Bezana, Cantabria, Spain",2026-01-23,fulltime,,,,,,False,associate,Analyst,,,"Somos
  **LIS Data Solutions,** 
  una empresa de ingeniería que diseña soluciones a medida basadas en Industria 4\.0, Big Data e Inteligencia Artificial, ayudando a las empresas a transformar su manera de trabajar y crecer con inteligencia.
@@ -3780,7 +3780,7 @@ li-4365477070,linkedin,https://www.linkedin.com/jobs/view/4365477070,,Analista d
 
 
 
-*Si buscas un entorno dinámico, con proyectos retadores y oportunidades reales de crecimiento... ¡Este es tu sitio!*",IT Services and IT Consulting,https://es.linkedin.com/company/lis-data-solutions-sp,https://media.licdn.com/dms/image/v2/C4D0BAQGJ7AkJ5Q4pmQ/company-logo_100_100/company-logo_100_100/0/1630523704605/lis_solutions_logo?e=2147483647&v=beta&t=KaOsBhQ8bkEJTuBzvLrO2etRTr9a9uCwkqUMN-0B6R8,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,1,1
+*Si buscas un entorno dinámico, con proyectos retadores y oportunidades reales de crecimiento... ¡Este es tu sitio!*",IT Services and IT Consulting,https://es.linkedin.com/company/lis-data-solutions-sp,https://media.licdn.com/dms/image/v2/C4D0BAQGJ7AkJ5Q4pmQ/company-logo_100_100/company-logo_100_100/0/1630523704605/lis_solutions_logo?e=2147483647&v=beta&t=KaOsBhQ8bkEJTuBzvLrO2etRTr9a9uCwkqUMN-0B6R8,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,0,1,1,0,0,0,0,1,1
 li-4362323838,linkedin,https://www.linkedin.com/jobs/view/4362323838,,Data Analyst,Europ Assistance,"Madrid, Community of Madrid, Spain",2026-01-23,fulltime,,,,,,False,mid-senior level,Analyst,,,"🆕We are looking for a
  **Data Analyst** 
  to strengthen our Data Office team in an international and fast\-evolving environment. You will build reliable datasets on
@@ -3905,7 +3905,7 @@ li-4362323838,linkedin,https://www.linkedin.com/jobs/view/4362323838,,Data Analy
 
 
 
- You live, we CARE",Insurance,https://fr.linkedin.com/company/europ-assistance,https://media.licdn.com/dms/image/v2/D4E0BAQGnyMxEKc3NLA/company-logo_100_100/company-logo_100_100/0/1720012724363/europ_assistance_logo?e=2147483647&v=beta&t=p7UTPRgg5qeOy5iKLyXFSZ6_2g7QxdeDhAPWyzH4jMc,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ You live, we CARE",Insurance,https://fr.linkedin.com/company/europ-assistance,https://media.licdn.com/dms/image/v2/D4E0BAQGnyMxEKc3NLA/company-logo_100_100/company-logo_100_100/0/1720012724363/europ_assistance_logo?e=2147483647&v=beta&t=p7UTPRgg5qeOy5iKLyXFSZ6_2g7QxdeDhAPWyzH4jMc,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4363465595,linkedin,https://www.linkedin.com/jobs/view/4363465595,https://vidacaixa-peoplexhub.talentclue.com/node/118540838/66909823&urlHash=Yko7,Data Management Analyst,VidaCaixa,"Barcelona, Catalonia, Spain",2026-01-23,fulltime,,,,,,False,not applicable,Finance,,,"**DESCRIPCIÓN DE LA OFERTA**
  Únete a la compañía líder de seguros en España, un sector en crecimiento con muchísimo potencial. Una empresa sólida y experta, vanguardista e innovadora. El proyecto de futuro de más de 800 profesionales.
    
@@ -3968,7 +3968,7 @@ li-4363465595,linkedin,https://www.linkedin.com/jobs/view/4363465595,https://vid
 * Fruta, porque es importante cuidarse. ¡Mens sana, in corpore sano!
 * 29 días hábiles de vacaciones. ¡Desconectar, para volver a conectar!
 * Plan de Beneficios: plan de pensiones, seguro de salud, seguro de vida, ticket restaurante.
-* Retribución flexible aplicado a guardería y/o transporte. ¿Te apuntas? ¡Queremos conocerte! ""En Grupo CaixaBank, valoramos la diversidad y la igualdad como cualidades fundamentales de nuestra cultura, y contribuimos activamente al desarrollo del talento de todas las personas, independientemente del sexo, religión, etnia, orientación sexual, origen nacional, edad, estado civil, identidad, género o expresión de género. Esto se refleja en nuestras redes de trabajo, formadas por equipos transversales y cercanos, donde fomentamos la inclusión y compartimos el mismo compromiso por la diversidad.” Si necesitas asistencia y/o una adaptación razonable debido a una discapacidad durante la solicitud o el proceso de contratación, especifíquelo y te ayudaremos. ¿Quieres saber más? Haz clic aquí à https://www.peoplexperiencehub.com/",Banking,https://es.linkedin.com/company/vidacaixa,https://media.licdn.com/dms/image/v2/C560BAQGbCJSaYgIyHQ/company-logo_100_100/company-logo_100_100/0/1630620936953/vidacaixa_logo?e=2147483647&v=beta&t=A4OZXC7gVNTXbqJW0SMUkWimWDbtY64UYGyUWgXGWpw,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,1,1,0,0,0,0
+* Retribución flexible aplicado a guardería y/o transporte. ¿Te apuntas? ¡Queremos conocerte! ""En Grupo CaixaBank, valoramos la diversidad y la igualdad como cualidades fundamentales de nuestra cultura, y contribuimos activamente al desarrollo del talento de todas las personas, independientemente del sexo, religión, etnia, orientación sexual, origen nacional, edad, estado civil, identidad, género o expresión de género. Esto se refleja en nuestras redes de trabajo, formadas por equipos transversales y cercanos, donde fomentamos la inclusión y compartimos el mismo compromiso por la diversidad.” Si necesitas asistencia y/o una adaptación razonable debido a una discapacidad durante la solicitud o el proceso de contratación, especifíquelo y te ayudaremos. ¿Quieres saber más? Haz clic aquí à https://www.peoplexperiencehub.com/",Banking,https://es.linkedin.com/company/vidacaixa,https://media.licdn.com/dms/image/v2/C560BAQGbCJSaYgIyHQ/company-logo_100_100/company-logo_100_100/0/1630620936953/vidacaixa_logo?e=2147483647&v=beta&t=A4OZXC7gVNTXbqJW0SMUkWimWDbtY64UYGyUWgXGWpw,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0
 li-4355326651,linkedin,https://www.linkedin.com/jobs/view/4355326651,,Senior CX Researcher Quantitative & Neuroscientific (m / f / d),Deutsche Telekom,"Barcelona, Catalonia, Spain",2026-01-23,fulltime,,,,,,False,mid-senior level,Design,,,"**Deutsche Telekom connects millions of people around the world.** 
 
 
@@ -4342,7 +4342,7 @@ li-4355326651,linkedin,https://www.linkedin.com/jobs/view/4355326651,,Senior CX 
 
 
 
- • Fluent in English; German or other European languages are a plus.",IT Services and IT Consulting,https://de.linkedin.com/company/telekom,https://media.licdn.com/dms/image/v2/D4E0BAQEccdBwkxGZUw/company-logo_100_100/B4EZrEJs_iHMAU-/0/1764227469693/telekom_logo?e=2147483647&v=beta&t=UBAFrvj_coV18jKZU9MSCEvlt4tluEpT9EYR0QPHTuw,,,,,,,,,,,,80.000€ - 120.000€,80000.0,120000.0,100000.0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ • Fluent in English; German or other European languages are a plus.",IT Services and IT Consulting,https://de.linkedin.com/company/telekom,https://media.licdn.com/dms/image/v2/D4E0BAQEccdBwkxGZUw/company-logo_100_100/B4EZrEJs_iHMAU-/0/1764227469693/telekom_logo?e=2147483647&v=beta&t=UBAFrvj_coV18jKZU9MSCEvlt4tluEpT9EYR0QPHTuw,,,,,,,,,,,,80.000€ - 120.000€,80000.0,120000.0,100000.0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4354227004,linkedin,https://www.linkedin.com/jobs/view/4354227004,,Junior Data Analyst,Tessera,"Madrid, Community of Madrid, Spain",2026-01-22,fulltime,,,,,,False,entry level,Information Technology,,,"**Descripción**
  ¿Te apasionan los datos y quieres empezar tu carrera en un entorno real, fértil y con impacto directo en negocio? Buscamos un/a Data Business Analyst con base técnica sólida y mentalidad analítica, que quiera empezar o consolidar su carrera profesional en un entorno real, complejo y con datos de verdad.
    
@@ -4404,7 +4404,7 @@ li-4354227004,linkedin,https://www.linkedin.com/jobs/view/4354227004,,Junior Dat
 * Ordenado/a, riguroso/a y con mentalidad de mejora continua.
 
 
- Référence de l'offre : 4zq3mon33q","Technology, Information and Media and Software Development",https://www.linkedin.com/company/tesseraservices,https://media.licdn.com/dms/image/v2/D4D0BAQEHYYE9Jp2sSA/company-logo_100_100/company-logo_100_100/0/1738678514611/tesseraservices_logo?e=2147483647&v=beta&t=ELdvuqsAqQGS1ReX0HfkwlWT41-6bWjtNBuN4HeX2Hs,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,0,1,1,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Référence de l'offre : 4zq3mon33q","Technology, Information and Media and Software Development",https://www.linkedin.com/company/tesseraservices,https://media.licdn.com/dms/image/v2/D4D0BAQEHYYE9Jp2sSA/company-logo_100_100/company-logo_100_100/0/1738678514611/tesseraservices_logo?e=2147483647&v=beta&t=ELdvuqsAqQGS1ReX0HfkwlWT41-6bWjtNBuN4HeX2Hs,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,0,1,1,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4342809425,linkedin,https://www.linkedin.com/jobs/view/4342809425,https://jobs.eu.lever.co/prima/c82260c9-f1fd-4942-9e5f-91b52366c745/apply?source=LinkedIn&urlHash=x5-I,Data Analyst,Prima,"Madrid, Community of Madrid, Spain",2026-01-22,fulltime,,,,,,False,mid-senior level,Information Technology,,accessible.recruiting@prima.it,"Are you looking for a new challenge?
    
 
@@ -4501,7 +4501,7 @@ li-4342809425,linkedin,https://www.linkedin.com/jobs/view/4342809425,https://job
 
   
 
-*Prima is proud to be an equal opportunity employer. Need accommodations during the process? Email us at accessible.recruiting@prima.it. Let’s build the future of insurance, together.*",Insurance,https://it.linkedin.com/company/prima-assicurazioni,https://media.licdn.com/dms/image/v2/D4D0BAQEKHjN4KrO5KQ/company-logo_100_100/B4DZjQhn_tGQAQ-/0/1755845132686/prima_assicurazioni_logo?e=2147483647&v=beta&t=vEtdRt94luQVnzk2GJamhfKczFHDZuM1I94TZeYAbOI,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+*Prima is proud to be an equal opportunity employer. Need accommodations during the process? Email us at accessible.recruiting@prima.it. Let’s build the future of insurance, together.*",Insurance,https://it.linkedin.com/company/prima-assicurazioni,https://media.licdn.com/dms/image/v2/D4D0BAQEKHjN4KrO5KQ/company-logo_100_100/B4DZjQhn_tGQAQ-/0/1755845132686/prima_assicurazioni_logo?e=2147483647&v=beta&t=vEtdRt94luQVnzk2GJamhfKczFHDZuM1I94TZeYAbOI,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4354203938,linkedin,https://www.linkedin.com/jobs/view/4354203938,https://careers.aramco.com/expat_us/job/Data-Management-Analyst/857087423/&urlHash=hl4y,Data Management Analyst,aramco,"Madrid, Community of Madrid, Spain",2026-01-22,fulltime,,,,,,False,mid-senior level,Engineering and Information Technology,,,"**Title:** 
  Data Management Analyst
  
@@ -4693,7 +4693,7 @@ li-4354203938,linkedin,https://www.linkedin.com/jobs/view/4354203938,https://car
 
 
 **Work Schedule:** 
- Full Time \- To be specified in Job offer",Oil and Gas,https://sa.linkedin.com/company/aramco,https://media.licdn.com/dms/image/v2/C560BAQFjHNUub2MPHA/company-logo_100_100/company-logo_100_100/0/1631328654457?e=2147483647&v=beta&t=gDMC-Aq1arcFcWrU0AvlCH6Hc_6pdkueaIHj65xGeiA,,,,,,,,,,,,,,,,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0
+ Full Time \- To be specified in Job offer",Oil and Gas,https://sa.linkedin.com/company/aramco,https://media.licdn.com/dms/image/v2/C560BAQFjHNUub2MPHA/company-logo_100_100/company-logo_100_100/0/1631328654457?e=2147483647&v=beta&t=gDMC-Aq1arcFcWrU0AvlCH6Hc_6pdkueaIHj65xGeiA,,,,,,,,,,,,100.000€ - 150.000€,100000.0,150000.0,125000.0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0
 li-4355311204,linkedin,https://www.linkedin.com/jobs/view/4355311204,,Data Management Analyst,aramco,"Madrid, Community of Madrid, Spain",2026-01-22,fulltime,,,,,,False,mid-senior level,Engineering and Information Technology,,,"**Title:** 
  Data Management Analyst
  
@@ -4903,7 +4903,7 @@ li-4355311204,linkedin,https://www.linkedin.com/jobs/view/4355311204,,Data Manag
  
 
 
- offer",Oil and Gas,https://sa.linkedin.com/company/aramco,https://media.licdn.com/dms/image/v2/C560BAQFjHNUub2MPHA/company-logo_100_100/company-logo_100_100/0/1631328654457?e=2147483647&v=beta&t=gDMC-Aq1arcFcWrU0AvlCH6Hc_6pdkueaIHj65xGeiA,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,1
+ offer",Oil and Gas,https://sa.linkedin.com/company/aramco,https://media.licdn.com/dms/image/v2/C560BAQFjHNUub2MPHA/company-logo_100_100/company-logo_100_100/0/1631328654457?e=2147483647&v=beta&t=gDMC-Aq1arcFcWrU0AvlCH6Hc_6pdkueaIHj65xGeiA,,,,,,,,,,,,80.000€ - 120.000€,80000.0,120000.0,100000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,1,1
 li-4353912786,linkedin,https://www.linkedin.com/jobs/view/4353912786,,Analista Funcional - Presencial Madrid,Plexus Tech,"Madrid, Community of Madrid, Spain",2026-01-22,fulltime,,,,,,False,mid-senior level,Information Technology,,,"**Somos Plexus Tech,** 
  una tecnológica con más de 4\.000 profesionales desarrollando productos y servicios de innovación que mejoran la vida de personas y compañías. Con más de 20 centros de trabajo en España y presencia por todo el mundo, damos servicio a casi el 80% de las empresas del IBEX35\. Llevamos 25 años haciendo tecnología con alma y para seguir creciendo necesitamos talento senior que aporte experiencia, criterio técnico y compromiso con la calidad.
  
@@ -5002,7 +5002,7 @@ li-4353912786,linkedin,https://www.linkedin.com/jobs/view/4353912786,,Analista F
 
 
 
- Fomentamos la igualdad de trato y de oportunidades para toda persona, de modo que ninguna razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social cause discriminación. En particular, la organización está comprometida con la creación de un contexto favorable a la diversidad y avance en la erradicación de la discriminación de las personas LGTBI, independientemente de su orientación e identidad sexual o su expresión de género.",IT Services and IT Consulting,https://es.linkedin.com/company/plexus-tech,https://media.licdn.com/dms/image/v2/D4E0BAQGFihT1pPce0g/company-logo_100_100/B4EZu3JIfIKIAQ-/0/1768304184032/plexus_tech_logo?e=2147483647&v=beta&t=1_HM1kzNXaRzR5Tur5si-4xZDxQsTTnBNmP4z8bb98E,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,1,0,1,0,0,1
+ Fomentamos la igualdad de trato y de oportunidades para toda persona, de modo que ninguna razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social cause discriminación. En particular, la organización está comprometida con la creación de un contexto favorable a la diversidad y avance en la erradicación de la discriminación de las personas LGTBI, independientemente de su orientación e identidad sexual o su expresión de género.",IT Services and IT Consulting,https://es.linkedin.com/company/plexus-tech,https://media.licdn.com/dms/image/v2/D4E0BAQGFihT1pPce0g/company-logo_100_100/B4EZu3JIfIKIAQ-/0/1768304184032/plexus_tech_logo?e=2147483647&v=beta&t=1_HM1kzNXaRzR5Tur5si-4xZDxQsTTnBNmP4z8bb98E,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,1,0,0,1
 li-4349022228,linkedin,https://www.linkedin.com/jobs/view/4349022228,,Data Analyst,Booksy,,2026-01-21,fulltime,,,,,,True,mid-senior level,Information Technology,,belonging@booksy.com,"Working in a rapidly growing, ever\-changing scale\-up comes with its own set of opportunities and challenges. If you prefer a stable environment, with clear processes and structures then, we've got to be honest, you won't always find that here. However, if you enjoy inventively solving problems with others, helping create clarity when things get confusing, and prioritising your own path within ambiguity, then the chances are that you'll love the opportunities available to grow your career at Booksy.
    
 
@@ -5107,7 +5107,7 @@ li-4349022228,linkedin,https://www.linkedin.com/jobs/view/4349022228,,Data Analy
   
 
 **Our Diversity and Inclusion Commitment:**
-*We work in a highly creative and diverse industry so it goes without saying that we strive to create an inclusive environment for all. We welcome people from all backgrounds and are committed to fair consideration in our hiring process. If you have any accessibility needs or require reasonable adjustments during the interview process, please contact us at belonging@booksy.com, so we can best support you.*",Internet Marketplace Platforms,https://www.linkedin.com/company/booksy,https://media.licdn.com/dms/image/v2/D4E0BAQEh-vk1QWYLQw/company-logo_100_100/B4EZfG3X2pHsAQ-/0/1751388094234/booksy_logo?e=2147483647&v=beta&t=Pux-Wvx50C3W_mTbViRNP7Dm9zYHsH98V16K0Qwvwj4,,,,,,,,,,,,38.500€ - 50.000€,38500.0,50000.0,44250.0,1,1,1,1,1,0,1,0,0,1,1,0,1,0,1,0,1,1,1,0,1,1,1,0,0,0,1,1
+*We work in a highly creative and diverse industry so it goes without saying that we strive to create an inclusive environment for all. We welcome people from all backgrounds and are committed to fair consideration in our hiring process. If you have any accessibility needs or require reasonable adjustments during the interview process, please contact us at belonging@booksy.com, so we can best support you.*",Internet Marketplace Platforms,https://www.linkedin.com/company/booksy,https://media.licdn.com/dms/image/v2/D4E0BAQEh-vk1QWYLQw/company-logo_100_100/B4EZfG3X2pHsAQ-/0/1751388094234/booksy_logo?e=2147483647&v=beta&t=Pux-Wvx50C3W_mTbViRNP7Dm9zYHsH98V16K0Qwvwj4,,,,,,,,,,,,38.500€ - 50.000€,38500.0,50000.0,44250.0,1,1,1,1,1,0,1,0,0,1,1,0,1,0,1,0,1,0,1,1,1,0,0,0,1,1
 li-4354290335,linkedin,https://www.linkedin.com/jobs/view/4354290335,,Data Analyst – Power BI,Between Technology,"Barcelona, Catalonia, Spain",2026-01-21,fulltime,,,,,,False,not applicable,Information Technology,,,"En BETWEEN apostamos por el mejor talento dentro del ámbito de la ingeniería y la tecnología. Actualmente contamos con un equipo de más de 1000 personas colaborando en proyectos punteros con clientes líderes en innovación en sectores como automoción, I\+D, energía, pharma, diseño de maquinaria, logística y desarrollo de producto.
    
 
@@ -5156,7 +5156,7 @@ li-4354290335,linkedin,https://www.linkedin.com/jobs/view/4354290335,,Data Analy
 * Formación en Ingeniería, Matemáticas, Estadística, Economía o similar.
 * Experiencia de al menos 1 año en análisis de datos o elaboración de informes.
 * Conocimientos sólidos de Power BI y Excel avanzado.
-* Valorable conocimiento de SQL, Power Query o herramientas de automatización de datos.",IT Services and IT Consulting,https://es.linkedin.com/company/between-tech,https://media.licdn.com/dms/image/v2/D4E0BAQEYmE0QrXsGTQ/company-logo_100_100/company-logo_100_100/0/1688028361900/between_tech_logo?e=2147483647&v=beta&t=vdEnjzP6-PQNuataaLrGbkf1izZTMNAFJ8Yum_pkZaI,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,1,0,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,1,1,0,0,0,1
+* Valorable conocimiento de SQL, Power Query o herramientas de automatización de datos.",IT Services and IT Consulting,https://es.linkedin.com/company/between-tech,https://media.licdn.com/dms/image/v2/D4E0BAQEYmE0QrXsGTQ/company-logo_100_100/company-logo_100_100/0/1688028361900/between_tech_logo?e=2147483647&v=beta&t=vdEnjzP6-PQNuataaLrGbkf1izZTMNAFJ8Yum_pkZaI,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,1,0,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,1,1,0,0,0,1
 li-4354270381,linkedin,https://www.linkedin.com/jobs/view/4354270381,,Domain Data Analyst,Mercadona Tech,"Madrid, Community of Madrid, Spain",2026-01-21,fulltime,,,,,,False,associate,Engineering,,,"**Sobre el rol** 
 
 
@@ -5300,7 +5300,7 @@ li-4354270381,linkedin,https://www.linkedin.com/jobs/view/4354270381,,Domain Dat
  , asegurando que tengas todas las herramientas y recursos necesarios para destacar en tu rol.
 * Paquetes salariales competitivos porque creemos que el mejor talento merece ser bien reconocido. El
  **rango salarial para este puesto es de 40k\-50k** 
- , dependiendo de tu nivel técnico y experiencia.",Retail,https://es.linkedin.com/company/mercadonatech,https://media.licdn.com/dms/image/v2/D4E0BAQGkBWgLgnvghA/company-logo_100_100/B4EZvqtkkgHwAQ-/0/1769169374049/mercadonatech_logo?e=2147483647&v=beta&t=cqpVYrsHWn5SvTnqCidcnfpLLUhvB30sq4yaXKf7UvA,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ , dependiendo de tu nivel técnico y experiencia.",Retail,https://es.linkedin.com/company/mercadonatech,https://media.licdn.com/dms/image/v2/D4E0BAQGkBWgLgnvghA/company-logo_100_100/B4EZvqtkkgHwAQ-/0/1769169374049/mercadonatech_logo?e=2147483647&v=beta&t=cqpVYrsHWn5SvTnqCidcnfpLLUhvB30sq4yaXKf7UvA,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4365124674,linkedin,https://www.linkedin.com/jobs/view/4365124674,https://jobs.ashbyhq.com/n8n/da0d3b3a-71d9-460e-856d-0d5a52c07dc6/application?utm_source=kvb7ldmbNl&urlHash=d_Uo,Sr Customer Data Analyst | Remote | Europe,n8n,,2026-01-21,fulltime,,,,,,True,mid-senior level,Information Technology,,,"**The AI orchestration of your wildest imagination.**
  n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no\-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500\+ builder\-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.
    
@@ -5457,7 +5457,7 @@ li-4365124674,linkedin,https://www.linkedin.com/jobs/view/4365124674,https://job
 * AI enablement 🤖 – We believe in working smarter—everyone gets an unlimited AI budget to explore and use the best tools to boost productivity and creativity.
 * Transparency 🙏 – We all know what everyone’s working on, how the company is doing—the whole shebang.
 * An ambitious but kind culture 😍 – People love working here—our eNPS for 2024 is 94!
-* Country\-specific details are provided in your contract.",Software Development,https://de.linkedin.com/company/n8n,https://media.licdn.com/dms/image/v2/C4E0BAQGjfyqCAwh66A/company-logo_100_100/company-logo_100_100/0/1655126280524/n8n_logo?e=2147483647&v=beta&t=yG50E7VZC1dgdaJKTEjjBS0QfQ8e0HKc5k3mtUqH808,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,1,0
+* Country\-specific details are provided in your contract.",Software Development,https://de.linkedin.com/company/n8n,https://media.licdn.com/dms/image/v2/C4E0BAQGjfyqCAwh66A/company-logo_100_100/company-logo_100_100/0/1655126280524/n8n_logo?e=2147483647&v=beta&t=yG50E7VZC1dgdaJKTEjjBS0QfQ8e0HKc5k3mtUqH808,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,1,0
 li-4342900913,linkedin,https://www.linkedin.com/jobs/view/4342900913,https://job-boards.greenhouse.io/spcareers/jobs/5725444004?gh_src=503a64f04us&urlHash=Cbas,Senior Data Analyst,Socialpoint,"Barcelona, Catalonia, Spain",2026-01-21,fulltime,,,,,,False,mid-senior level,Information Technology,,recruitment@socialpoint.es,"**Who We Are**
 **Let's have fun shaping your future!**
  We are Socialpoint, a world\-renowned mobile game studio proudly part of the Zynga \& Take\-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them!
@@ -5536,7 +5536,7 @@ li-4342900913,linkedin,https://www.linkedin.com/jobs/view/4342900913,https://job
 
   
 
- Please be aware that Socialpoint does not conduct job interviews or make job offers over third\-party messaging apps such as Telegram, WhatsApp, or others. Socialpoint also does not engage in any financial exchanges during the recruitment or onboarding process, and will never ask a candidate for their personal or financial information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scamp or phishing attack, and you should not engage. Socialpoint’s in\-house recruitment team will only contact individuals through their official Company email addresses (i.e., via a zynga.com, naturalmotion.com, smallgiantgames.com, themavens.com, gram.gs, socialpoint.es, take2games.com email domain).",Mobile Gaming Apps,https://es.linkedin.com/company/social-point,https://media.licdn.com/dms/image/v2/D560BAQGppZ4AkWyiFQ/company-logo_100_100/company-logo_100_100/0/1720522659715/social_point_logo?e=2147483647&v=beta&t=PLbfO5oh99pxV7ly5hAI5T0PWzWSk9xFdXg-bVJqNow,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,1,1
+ Please be aware that Socialpoint does not conduct job interviews or make job offers over third\-party messaging apps such as Telegram, WhatsApp, or others. Socialpoint also does not engage in any financial exchanges during the recruitment or onboarding process, and will never ask a candidate for their personal or financial information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scamp or phishing attack, and you should not engage. Socialpoint’s in\-house recruitment team will only contact individuals through their official Company email addresses (i.e., via a zynga.com, naturalmotion.com, smallgiantgames.com, themavens.com, gram.gs, socialpoint.es, take2games.com email domain).",Mobile Gaming Apps,https://es.linkedin.com/company/social-point,https://media.licdn.com/dms/image/v2/D560BAQGppZ4AkWyiFQ/company-logo_100_100/company-logo_100_100/0/1720522659715/social_point_logo?e=2147483647&v=beta&t=PLbfO5oh99pxV7ly5hAI5T0PWzWSk9xFdXg-bVJqNow,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,1,0,0,0,1,1
 li-4345745116,linkedin,https://www.linkedin.com/jobs/view/4345745116,,Data Analyst,Q-tech,"Barcelona, Catalonia, Spain",2026-01-20,fulltime,,,,,,False,associate,Engineering,,,"**Data Analyst – Proyecto de Datos en el Sector Farmacéutico** 
 
 
@@ -5687,7 +5687,7 @@ li-4345745116,linkedin,https://www.linkedin.com/jobs/view/4345745116,,Data Analy
  (remoto habitual; encuentros puntuales presenciales en Barcelona).
 * Salario orientativo:
  **40\.000 € brutos/año \+ variable** 
- , según perfil.",Retail Pharmacies,https://es.linkedin.com/company/q-tech,https://media.licdn.com/dms/image/v2/C4D0BAQGFsfLjl19Q_g/company-logo_100_100/company-logo_100_100/0/1631332585362?e=2147483647&v=beta&t=vgrbmXmpgfUqHGGE_VmG1y6LPAPdPk5RJqS3MhX1G98,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ , según perfil.",Retail Pharmacies,https://es.linkedin.com/company/q-tech,https://media.licdn.com/dms/image/v2/C4D0BAQGFsfLjl19Q_g/company-logo_100_100/company-logo_100_100/0/1631332585362?e=2147483647&v=beta&t=vgrbmXmpgfUqHGGE_VmG1y6LPAPdPk5RJqS3MhX1G98,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4364209488,linkedin,https://www.linkedin.com/jobs/view/4364209488,,Data Analyst — Payments & Acquiring (PSP Industry),SetoPay,"Marbella, Andalusia, Spain",2026-01-20,fulltime,,,,,,False,entry level,Information Technology,,,"The ideal candidate will use their passion for big data and analytics to provide insights to the business covering a range of topics. They will be responsible for conducting both recurring and ad hoc analysis for business users. 
  
 
@@ -5717,7 +5717,7 @@ li-4364209488,linkedin,https://www.linkedin.com/jobs/view/4364209488,,Data Analy
 
 * Bachelor's or Master's degree in Statistics or Applied Mathematics or equivalent experience
 * 1 \- 2 years' Data Analysis experience
-* Proficient in SQL",Financial Services,https://es.linkedin.com/company/setopay-official,https://media.licdn.com/dms/image/v2/D4D0BAQHHNtdppGxCVA/company-logo_100_100/B4DZc8ei6sHMAQ-/0/1749066330229?e=2147483647&v=beta&t=pCrRcgdO6MG5UeuhJ_k1l1YZLGse8Rlp8WloX-VTpJQ,,,,,,,,,,,,60.000€ - 80.000€,60000.0,80000.0,70000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+* Proficient in SQL",Financial Services,https://es.linkedin.com/company/setopay-official,https://media.licdn.com/dms/image/v2/D4D0BAQHHNtdppGxCVA/company-logo_100_100/B4DZc8ei6sHMAQ-/0/1749066330229?e=2147483647&v=beta&t=pCrRcgdO6MG5UeuhJ_k1l1YZLGse8Rlp8WloX-VTpJQ,,,,,,,,,,,,60.000€ - 80.000€,60000.0,80000.0,70000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 li-4354072796,linkedin,https://www.linkedin.com/jobs/view/4354072796,,BECA EN CENTRO DE INTELIGENCIA ARTIFICIAL,MAPFRE,"Majadahonda, Community of Madrid, Spain",2026-01-20,internship,,,,,,False,internship,General Business and Information Technology,,,"**¡Comienza a desarrollar tu carrera profesional en MAPFRE 🚀!** 
 
 
@@ -5965,7 +5965,7 @@ li-4354072796,linkedin,https://www.linkedin.com/jobs/view/4354072796,,BECA EN CE
 
 *Puedes consultar información adicional de protección de datos en Mapfre en* 
 ***https://www.mapfre.com/corporativo\-es/clausulas/RRHHseleccion.pdf***
-*donde te indicamos donde ejercer los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad de tus datos personales.*",Insurance,https://es.linkedin.com/company/mapfre,https://media.licdn.com/dms/image/v2/D4E0BAQHJBy455pKkWg/company-logo_100_100/B4EZuc02EzIgAQ-/0/1767862657834/mapfre_logo?e=2147483647&v=beta&t=_lyi0JZXEVTIwbKV8qTFfN6Y0XwIw0-I2KkUk3PR1TE,,,,,,,,,,,,25.000€ - 40.000€,25000.0,40000.0,32500.0,1,0,0,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+*donde te indicamos donde ejercer los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad de tus datos personales.*",Insurance,https://es.linkedin.com/company/mapfre,https://media.licdn.com/dms/image/v2/D4E0BAQHJBy455pKkWg/company-logo_100_100/B4EZuc02EzIgAQ-/0/1767862657834/mapfre_logo?e=2147483647&v=beta&t=_lyi0JZXEVTIwbKV8qTFfN6Y0XwIw0-I2KkUk3PR1TE,,,,,,,,,,,,25.000€ - 40.000€,25000.0,40000.0,32500.0,1,0,0,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4364831760,linkedin,https://www.linkedin.com/jobs/view/4364831760,https://grnh.se/zrwwanb82us&urlHash=D9iS,Senior Data Analyst,Blacklane,"Barcelona, Catalonia, Spain",2026-01-20,fulltime,,,,,,True,mid-senior level,Information Technology,,,"As a
  **Senior Data Analyst** 
  at Blacklane, you will be at the forefront of our data\-driven initiatives, transforming complex datasets into actionable insights that drive business decisions. Your role will involve developing dashboards, reports, and visualizations, collaborating with cross\-functional teams to understand and meet their data needs, and conducting advanced statistical analyses. You will ensure data integrity and accuracy, communicate findings effectively, and contribute to the strategic direction of our data division within the engineering department. This position offers opportunities for continuous learning, flexible working arrangements, and participation in a diverse, inclusive environment.
@@ -6102,7 +6102,7 @@ li-4364831760,linkedin,https://www.linkedin.com/jobs/view/4364831760,https://grn
 
   
 
- → Blacklane is backed by investors who share our vision: Mercedes\-Benz Mobility, Tasaru, Sixt, the Al Fahim Group, Alstin Capital, RI Digital Ventures, and b2venture",Travel Arrangements,https://de.linkedin.com/company/blacklane-gmbh,https://media.licdn.com/dms/image/v2/C4E0BAQFzFp1DsvBtIA/company-logo_100_100/company-logo_100_100/0/1677576972202/blacklane_gmbh_logo?e=2147483647&v=beta&t=VWqqy_vVqq2PbcWLdKHnpN8FoHcw6F9367AC6IcOf-M,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1
+ → Blacklane is backed by investors who share our vision: Mercedes\-Benz Mobility, Tasaru, Sixt, the Al Fahim Group, Alstin Capital, RI Digital Ventures, and b2venture",Travel Arrangements,https://de.linkedin.com/company/blacklane-gmbh,https://media.licdn.com/dms/image/v2/C4E0BAQFzFp1DsvBtIA/company-logo_100_100/company-logo_100_100/0/1677576972202/blacklane_gmbh_logo?e=2147483647&v=beta&t=VWqqy_vVqq2PbcWLdKHnpN8FoHcw6F9367AC6IcOf-M,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1
 li-4353992294,linkedin,https://www.linkedin.com/jobs/view/4353992294,,Analista - Desarrollador BI (microstrategy) | Líder Global Sector Turismo/100% Remoto (España),Decskill España,,2026-01-20,fulltime,,,,,,False,mid-senior level,Information Technology,,,"Decskill nació en 2014 como una consultora de Talento IT, con la misión principal de aportar valor a través del conocimiento. Capacitamos a las empresas para enfrentar los desafíos del mundo digital disponiendo a nuestros clientes modelos de negocios que aseguren Capacitación Tecnológica, Flexibilidad y Agilidad. En números, somos 700 consultores con oficinas en Lisboa, Oporto y Madrid🗺
  
 
@@ -6279,7 +6279,7 @@ li-4353992294,linkedin,https://www.linkedin.com/jobs/view/4353992294,,Analista -
 
 
 
-*\*\*Decskill apuesta por la igualdad y la no discriminación con todos sus talentos. Captamos y promovemos el talento, desde la diversidad y la inclusión, independientemente de la edad, género, etnia, raza, nacionalidad o cualquier otra forma de discriminación incompatible con la dignidad de la persona.*",IT Services and IT Consulting,https://es.linkedin.com/company/decskill-espa%C3%B1a,https://media.licdn.com/dms/image/v2/D4D0BAQGwfB0vcmomdg/company-logo_100_100/company-logo_100_100/0/1699529644239/decskill_espaa_logo?e=2147483647&v=beta&t=m6boTckw3gDYEn8kR0yuqSeRDwlnr-FWWlF9AlwJWvE,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,1,0
+*\*\*Decskill apuesta por la igualdad y la no discriminación con todos sus talentos. Captamos y promovemos el talento, desde la diversidad y la inclusión, independientemente de la edad, género, etnia, raza, nacionalidad o cualquier otra forma de discriminación incompatible con la dignidad de la persona.*",IT Services and IT Consulting,https://es.linkedin.com/company/decskill-espa%C3%B1a,https://media.licdn.com/dms/image/v2/D4D0BAQGwfB0vcmomdg/company-logo_100_100/company-logo_100_100/0/1699529644239/decskill_espaa_logo?e=2147483647&v=beta&t=m6boTckw3gDYEn8kR0yuqSeRDwlnr-FWWlF9AlwJWvE,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,0
 li-4353892212,linkedin,https://www.linkedin.com/jobs/view/4353892212,,Analista de Datos Junior (baja maternal),Aubay Spain,"Valladolid, Castilla and Leon, Spain",2026-01-19,temporary,,,,,,False,associate,Information Technology,,,"En Grupo Aubay buscamos un/a
  **Analista de Datos Junior** 
  para reforzar el análisis de la demanda de clientes y el reporting en entornos de Supply Chain, con un enfoque claro en el uso de herramientas de Business Intelligence. Se trata de un perfil funcional orientado a negocio.
@@ -6349,7 +6349,7 @@ li-4353892212,linkedin,https://www.linkedin.com/jobs/view/4353892212,,Analista d
 
 
 
- Si estás interesado/a en el puesto y crees que puedes encajar, no dudes en inscribirte. ¡Te esperamos!",IT Services and IT Consulting,https://es.linkedin.com/company/aubay-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGmE3vqUUvDvA/company-logo_100_100/B4DZpTLF2xGwAQ-/0/1762332009076/aubay_spain_logo?e=2147483647&v=beta&t=dSh8y8GaHpwyYjobmiGDTOI54HectfvBtA2JiNmKyr4,,,,,,,,,,,,,,,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Si estás interesado/a en el puesto y crees que puedes encajar, no dudes en inscribirte. ¡Te esperamos!",IT Services and IT Consulting,https://es.linkedin.com/company/aubay-spain,https://media.licdn.com/dms/image/v2/D4D0BAQGmE3vqUUvDvA/company-logo_100_100/B4DZpTLF2xGwAQ-/0/1762332009076/aubay_spain_logo?e=2147483647&v=beta&t=dSh8y8GaHpwyYjobmiGDTOI54HectfvBtA2JiNmKyr4,,,,,,,,,,,,30.000€ - 45.000€,30000.0,45000.0,37500.0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,0,1,1,0,0,1,0,1,1
 li-4364331617,linkedin,https://www.linkedin.com/jobs/view/4364331617,,Business Data Analyst,Iberent Technology,"Barcelona, Catalonia, Spain",2026-01-19,fulltime,,,,,,False,mid-senior level,Information Technology,,,"🌟 ¡Buscamos un/a
  **Business Data Analyst** 
  para unirse a nuestro equipo en Barcelona!
@@ -6502,7 +6502,7 @@ li-4364331617,linkedin,https://www.linkedin.com/jobs/view/4364331617,,Business D
 * Festivo extra por tu cumpleaños
 * Café, fruta fresca y servicio de osteopatía en la oficina
 * Deporte 3 días por semana
-* Entorno colaborativo, formación continua y oportunidades reales de crecimiento",Financial Services,https://es.linkedin.com/company/iberent-technology,https://media.licdn.com/dms/image/v2/D4E0BAQG0zUE-LDtjaA/company-logo_100_100/B4EZvCJnTvGoAU-/0/1768488859254/iberent_technology_logo?e=2147483647&v=beta&t=AO_KaEwR1hAdldgpysjA35OJOgPOm791ueOm3sZNo2Y,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,0,1
+* Entorno colaborativo, formación continua y oportunidades reales de crecimiento",Financial Services,https://es.linkedin.com/company/iberent-technology,https://media.licdn.com/dms/image/v2/D4E0BAQG0zUE-LDtjaA/company-logo_100_100/B4EZvCJnTvGoAU-/0/1768488859254/iberent_technology_logo?e=2147483647&v=beta&t=AO_KaEwR1hAdldgpysjA35OJOgPOm791ueOm3sZNo2Y,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,1,0,0,1
 li-4318453828,linkedin,https://www.linkedin.com/jobs/view/4318453828,,Data Analyst,SDG Group España,"Valencia, Valencian Community, Spain",2026-01-19,fulltime,,,,,,False,entry level,"Consulting, Information Technology, and Analyst",,,"**¡Hola Data Lover! 💙** 
 
 
@@ -6868,7 +6868,7 @@ li-4318453828,linkedin,https://www.linkedin.com/jobs/view/4318453828,,Data Analy
 
 
 
- Si buscas un lugar donde crecer, innovar y sentirte parte de algo grande… ¡este es tu sitio!","Business Consulting and Services, IT Services and IT Consulting, and Information Services",https://es.linkedin.com/company/sdg-group-spain,https://media.licdn.com/dms/image/v2/D4D0BAQEESKiTR97QyQ/company-logo_100_100/company-logo_100_100/0/1721225326447/sdg_group_spain_logo?e=2147483647&v=beta&t=CILzo-t1WEqP3P80BeY7hZ7OLwERalcymTiXAXmsk_E,,,,,,,,,,,,45.000€ - 60.000€,45000.0,60000.0,52500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0
+ Si buscas un lugar donde crecer, innovar y sentirte parte de algo grande… ¡este es tu sitio!","Business Consulting and Services, IT Services and IT Consulting, and Information Services",https://es.linkedin.com/company/sdg-group-spain,https://media.licdn.com/dms/image/v2/D4D0BAQEESKiTR97QyQ/company-logo_100_100/company-logo_100_100/0/1721225326447/sdg_group_spain_logo?e=2147483647&v=beta&t=CILzo-t1WEqP3P80BeY7hZ7OLwERalcymTiXAXmsk_E,,,,,,,,,,,,45.000€ - 60.000€,45000.0,60000.0,52500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0
 li-4360950913,linkedin,https://www.linkedin.com/jobs/view/4360950913,,Data Business Analyst | Hybrid Madrid,UST España & Latam,"Madrid, Community of Madrid, Spain",2026-01-19,fulltime,,,,,,True,mid-senior level,Engineering,,,"**🚀We are looking for the very Top Talent…and we would be delighted if you were to join our team!** 
 
 
@@ -7069,7 +7069,7 @@ li-4360950913,linkedin,https://www.linkedin.com/jobs/view/4360950913,,Data Busin
 
 
 
-**In UST we are committed to equal opportunities in our selection processes and do not discriminate based on race, gender, disability, age, religion, sexual orientation or nationality. We have a special commitment to Disability \& Inclusion, so we are interested in hiring people with disability certificate.**",IT Services and IT Consulting,https://es.linkedin.com/company/ustespana,https://media.licdn.com/dms/image/v2/C4E0BAQGOXgcV6VVx3g/company-logo_100_100/company-logo_100_100/0/1630627554965/ustespana_logo?e=2147483647&v=beta&t=a0JfgadShKf_wEDVvKN_GGaxl4k3iEnoVT8KBObCCq8,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,1,1,1,0,1,1
+**In UST we are committed to equal opportunities in our selection processes and do not discriminate based on race, gender, disability, age, religion, sexual orientation or nationality. We have a special commitment to Disability \& Inclusion, so we are interested in hiring people with disability certificate.**",IT Services and IT Consulting,https://es.linkedin.com/company/ustespana,https://media.licdn.com/dms/image/v2/C4E0BAQGOXgcV6VVx3g/company-logo_100_100/company-logo_100_100/0/1630627554965/ustespana_logo?e=2147483647&v=beta&t=a0JfgadShKf_wEDVvKN_GGaxl4k3iEnoVT8KBObCCq8,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,0,1,1,1,1,1,0,1,1
 li-4315400804,linkedin,https://www.linkedin.com/jobs/view/4315400804,,Analista Funcional y de Datos,KPMG España,"Madrid, Community of Madrid, Spain",2026-01-16,fulltime,,,,,,False,mid-senior level,Legal,,,"Ubicación:
    
 
@@ -7147,7 +7147,7 @@ li-4315400804,linkedin,https://www.linkedin.com/jobs/view/4315400804,,Analista F
 
   
 
- Nuestros valores marcan la diferencia. Marca la diferencia, impulsa tu talento.","Professional Services, IT Services and IT Consulting, and Legal Services",https://es.linkedin.com/company/kpmg-espana,https://media.licdn.com/dms/image/v2/D4D0BAQFn1bTyRkp0CA/company-logo_100_100/B4DZWpUbMMG4AQ-/0/1742302460930/kpmg_espana_logo?e=2147483647&v=beta&t=SdGx63EKi7WL1bWn95kkm1JB_8ArriLLaaRvsi8y3_E,,,,,,,,,,,,43.000€ - 65.000€,43000.0,65000.0,54000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Nuestros valores marcan la diferencia. Marca la diferencia, impulsa tu talento.","Professional Services, IT Services and IT Consulting, and Legal Services",https://es.linkedin.com/company/kpmg-espana,https://media.licdn.com/dms/image/v2/D4D0BAQFn1bTyRkp0CA/company-logo_100_100/B4DZWpUbMMG4AQ-/0/1742302460930/kpmg_espana_logo?e=2147483647&v=beta&t=SdGx63EKi7WL1bWn95kkm1JB_8ArriLLaaRvsi8y3_E,,,,,,,,,,,,43.000€ - 65.000€,43000.0,65000.0,54000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4363534126,linkedin,https://www.linkedin.com/jobs/view/4363534126,,Data Analyst (Mobile Games),UserWise,,2026-01-16,fulltime,,,,,,True,entry level,Analyst,,,"**Job Description**
  We are seeking a motivated and analytical Mobile Games Data Analyst to join our team. As a Data Analyst, you will be responsible for interpreting and analyzing data related to our mobile games' performance. You will work closely with product managers, game developers, and marketing teams to provide insights that will guide decisions on game design, user acquisition, retention strategies, and monetization.
    
@@ -7225,7 +7225,7 @@ li-4363534126,linkedin,https://www.linkedin.com/jobs/view/4363534126,,Data Analy
 * Market competitive, tax\-free USD salaries
 * Paid Time Off
 * Performance Bonus
-* Annual Performance Reviews",IT Services and IT Consulting,https://www.linkedin.com/company/userwise,https://media.licdn.com/dms/image/v2/D4D0BAQFB_xPC5z32hw/company-logo_100_100/B4DZYlgcbhHsAU-/0/1744385984830/userwise_logo?e=2147483647&v=beta&t=IFDP99xHEVrNzp2-IIK2Afz8M2xN8XXDuuSN2vVgQUU,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+* Annual Performance Reviews",IT Services and IT Consulting,https://www.linkedin.com/company/userwise,https://media.licdn.com/dms/image/v2/D4D0BAQFB_xPC5z32hw/company-logo_100_100/B4DZYlgcbhHsAU-/0/1744385984830/userwise_logo?e=2147483647&v=beta&t=IFDP99xHEVrNzp2-IIK2Afz8M2xN8XXDuuSN2vVgQUU,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
 li-4363534996,linkedin,https://www.linkedin.com/jobs/view/4363534996,,Técnico Data Science,iryo,"Madrid, Community of Madrid, Spain",2026-01-16,fulltime,,,,,,False,not applicable,Analyst and Strategy/Planning,,,"En
  **iryo** 
  , la primera compañía privada española de alta velocidad, trabajamos cada día para ofrecer una experiencia única a nuestros clientes, combinando innovación, sostenibilidad y excelencia operativa. Nuestro equipo es el motor que impulsa esta visión, y seguimos creciendo con personas comprometidas, con talento y ganas de contribuir a un proyecto de referencia en el sector ferroviario.
@@ -7311,7 +7311,7 @@ li-4363534996,linkedin,https://www.linkedin.com/jobs/view/4363534996,,Técnico D
 
 
  Si quieres formar parte de un equipo que está transformando la movilidad en España,
- **¡te estamos buscando!**",Rail Transportation,https://es.linkedin.com/company/ilsa-intermodalidad,https://media.licdn.com/dms/image/v2/D4E0BAQGI4sF0SGhsLw/company-logo_100_100/B4EZvTjsWLHoAQ-/0/1768780909123?e=2147483647&v=beta&t=v1nrW1jDEAbVzmfH8gO6DWSjLyge_2_E7malAlQzamM,,,,,,,,,,,,45.000€ - 75.000€,45000.0,75000.0,60000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,0
+ **¡te estamos buscando!**",Rail Transportation,https://es.linkedin.com/company/ilsa-intermodalidad,https://media.licdn.com/dms/image/v2/D4E0BAQGI4sF0SGhsLw/company-logo_100_100/B4EZvTjsWLHoAQ-/0/1768780909123?e=2147483647&v=beta&t=v1nrW1jDEAbVzmfH8gO6DWSjLyge_2_E7malAlQzamM,,,,,,,,,,,,45.000€ - 75.000€,45000.0,75000.0,60000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,0
 li-4305350993,linkedin,https://www.linkedin.com/jobs/view/4305350993,https://carreras.kpmg.es/job/Barcelona-LHospitalet-de-Llob-Analista-de-Datos-Junior-Barcelona-08908/1252413201/&urlHash=QBf4,Analista de Datos Junior - Barcelona,KPMG España,"L'Hospitalet de Llobregat, Catalonia, Spain",2026-01-15,fulltime,,,,,,False,entry level,Information Technology,,,"Ubicación:
    
 
@@ -7377,7 +7377,7 @@ li-4305350993,linkedin,https://www.linkedin.com/jobs/view/4305350993,https://car
 
   
 
- Nuestros valores marcan la diferencia. Marca la diferencia, impulsa tu talento.",Professional Services,https://es.linkedin.com/company/kpmg-espana,https://media.licdn.com/dms/image/v2/D4D0BAQFn1bTyRkp0CA/company-logo_100_100/B4DZWpUbMMG4AQ-/0/1742302460930/kpmg_espana_logo?e=2147483647&v=beta&t=SdGx63EKi7WL1bWn95kkm1JB_8ArriLLaaRvsi8y3_E,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0
+ Nuestros valores marcan la diferencia. Marca la diferencia, impulsa tu talento.",Professional Services,https://es.linkedin.com/company/kpmg-espana,https://media.licdn.com/dms/image/v2/D4D0BAQFn1bTyRkp0CA/company-logo_100_100/B4DZWpUbMMG4AQ-/0/1742302460930/kpmg_espana_logo?e=2147483647&v=beta&t=SdGx63EKi7WL1bWn95kkm1JB_8ArriLLaaRvsi8y3_E,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
 li-4325486267,linkedin,https://www.linkedin.com/jobs/view/4325486267,,Data Analyst,Siemens Energy,"Barcelona, Catalonia, Spain",2026-01-15,fulltime,,,,,,False,associate,Research,,,"**A Snapshot of Your Day**
  Siemens Energy “Digital Products and Solutions” team (DPS) supports all SE Business Areas in their growth of their digital business!
    
@@ -7464,7 +7464,7 @@ li-4325486267,linkedin,https://www.linkedin.com/jobs/view/4325486267,,Data Analy
 
   
 
-**PLEASE SHARE CV IN ENGLISH**","Appliances, Electrical, and Electronics Manufacturing",https://www.linkedin.com/company/siemens-energy,https://media.licdn.com/dms/image/v2/D4E0BAQHJrmcq29R6nA/company-logo_100_100/B4EZfEvuGOGwAQ-/0/1751352533824/siemens_energy_logo?e=2147483647&v=beta&t=AZ1foBZGusbDa1QrHqsc4J3zlTv3NdMDaqMUalxDhzQ,,,,,,,,,,,,,,,,1,1,0,0,1,0,1,0,1,0,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,1,1
+**PLEASE SHARE CV IN ENGLISH**","Appliances, Electrical, and Electronics Manufacturing",https://www.linkedin.com/company/siemens-energy,https://media.licdn.com/dms/image/v2/D4E0BAQHJrmcq29R6nA/company-logo_100_100/B4EZfEvuGOGwAQ-/0/1751352533824/siemens_energy_logo?e=2147483647&v=beta&t=AZ1foBZGusbDa1QrHqsc4J3zlTv3NdMDaqMUalxDhzQ,,,,,,,,,,,,60.000€ - 90.000€,60000.0,90000.0,75000.0,1,1,0,0,1,0,1,0,1,0,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4353260465,linkedin,https://www.linkedin.com/jobs/view/4353260465,,Beca en Control y Seguimiento,MAPFRE,"Majadahonda, Community of Madrid, Spain",2026-01-15,fulltime,,,,,,False,internship,Education and Training,,,"**¡Comienza a desarrollar tu carrera profesional en MAPFRE 🚀!** 
 
 
@@ -7660,7 +7660,7 @@ li-4353260465,linkedin,https://www.linkedin.com/jobs/view/4353260465,,Beca en Co
 
 *Puedes consultar información adicional de protección de datos en MAPFRE en* 
 ***https://www.mapfre.com/corporativo\-es/clausulas/RRHHseleccion.pdf***
-*donde te indicamos donde ejercer los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad de tus datos personales.*",Insurance,https://es.linkedin.com/company/mapfre,https://media.licdn.com/dms/image/v2/D4E0BAQHJBy455pKkWg/company-logo_100_100/B4EZuc02EzIgAQ-/0/1767862657834/mapfre_logo?e=2147483647&v=beta&t=_lyi0JZXEVTIwbKV8qTFfN6Y0XwIw0-I2KkUk3PR1TE,,,,,,,,,,,,25.000€ - 40.000€,25000.0,40000.0,32500.0,0,1,1,1,0,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+*donde te indicamos donde ejercer los derechos de acceso, rectificación, supresión, limitación, oposición y portabilidad de tus datos personales.*",Insurance,https://es.linkedin.com/company/mapfre,https://media.licdn.com/dms/image/v2/D4E0BAQHJBy455pKkWg/company-logo_100_100/B4EZuc02EzIgAQ-/0/1767862657834/mapfre_logo?e=2147483647&v=beta&t=_lyi0JZXEVTIwbKV8qTFfN6Y0XwIw0-I2KkUk3PR1TE,,,,,,,,,,,,25.000€ - 40.000€,25000.0,40000.0,32500.0,0,1,1,1,0,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4353450335,linkedin,https://www.linkedin.com/jobs/view/4353450335,,Analista de Verificación y Análisis de Datos (Sector Banca),SOTEC CONSULTING,"Málaga, Andalusia, Spain",2026-01-15,fulltime,,,,,,False,entry level,Other,,,"En SOTEC Consulting (Grupo Astek) buscamos un/a Analista Junior para colaborar en el proceso de
  **verificación y análisis de datos reportados al regulador** 
  dentro de un entorno bancario. La persona seleccionada dará soporte a las actividades de control y validación de información, contribuyendo al cumplimiento de las obligaciones regulatorias y a la calidad de los datos reportados.
@@ -7765,7 +7765,7 @@ li-4353450335,linkedin,https://www.linkedin.com/jobs/view/4353450335,,Analista d
 
 
 * Experiencia previa en reporting regulatorio o control de datos.
-* Conocimientos básicos de normativa bancaria o financiera.",Banking and Financial Services,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+* Conocimientos básicos de normativa bancaria o financiera.",Banking and Financial Services,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4353470419,linkedin,https://www.linkedin.com/jobs/view/4353470419,https://jobs.smartrecruiters.com/T-SystemsIberia/744000103751005-consultor-a-data-ia-sector-salud-en-madrid&urlHash=49qf,Consultor/a Data/IA sector Salud en Madrid,T-Systems Iberia,"Madrid, Community of Madrid, Spain",2026-01-15,fulltime,,,,,,False,mid-senior level,Information Technology,,,"En T\-Systems, encontrarás proyectos rompedores que suman al bienestar social y ecológico. Queremos dar la bienvenida a nuevos talentos como tú, que aporten ideas frescas, puntos de vista distintos, que acepten retos y un continuo aprendizaje, para crecer e impactar a la sociedad… ¡Todo esto, de una forma divertida!
    
 
@@ -7893,7 +7893,7 @@ li-4353470419,linkedin,https://www.linkedin.com/jobs/view/4353470419,https://job
 
 
 
-*T\-Systems Iberia solo procesará los CV de las candidaturas que cumplan los requisitos especificados para cada oferta.*",IT Services and IT Consulting,https://es.linkedin.com/company/tsystems-iberia,https://media.licdn.com/dms/image/v2/D4D0BAQEsAbY2cwGCiA/company-logo_100_100/B4DZe_vn5aGgAU-/0/1751268622257/tsystems_iberia_logo?e=2147483647&v=beta&t=Q7vcaLZij0R1_cc__75Y-7qT3tC8_uNMyAZ1167dlxU,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,0,0
+*T\-Systems Iberia solo procesará los CV de las candidaturas que cumplan los requisitos especificados para cada oferta.*",IT Services and IT Consulting,https://es.linkedin.com/company/tsystems-iberia,https://media.licdn.com/dms/image/v2/D4D0BAQEsAbY2cwGCiA/company-logo_100_100/B4DZe_vn5aGgAU-/0/1751268622257/tsystems_iberia_logo?e=2147483647&v=beta&t=Q7vcaLZij0R1_cc__75Y-7qT3tC8_uNMyAZ1167dlxU,,,,,,,,,,,,70.000 - 100.000€,70000.0,100000.0,85000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,0,0
 li-4354652574,linkedin,https://www.linkedin.com/jobs/view/4354652574,https://careers.essilorluxottica.com/job/Barcelona-Business-Intelligence-Trainee/1280354501/&urlHash=keLz,Business Intelligence Trainee,EssilorLuxottica,"Barcelona, Catalonia, Spain",2026-01-14,fulltime,,,,,,False,internship,Business Development and Sales,,,"***Si has usado unas gafas, ya nos conocemos.***
 *Somos líderes mundiales en el diseño, fabricación y distribución de lentes oftálmicas, monturas y gafas de sol. Ofrecemos a las partes interesadas de nuestro sector en más de* 
 ***150 países***
@@ -7969,7 +7969,7 @@ li-4354652574,linkedin,https://www.linkedin.com/jobs/view/4354652574,https://car
   
 
 **Nuestro compromiso con la Diversidad, Equidad e Inclusión**
- Estamos comprometidos con crear un ambiente inclusivo para todos los empleados. Celebramos la diversidad y proveemos oportunidades equitativas para todos, independientemente de la raza, género, etnia, religión, discapacidad, orientación sexual o cualquier otra característica que nos hace únicos.",Manufacturing,https://fr.linkedin.com/company/essilorluxottica,https://media.licdn.com/dms/image/v2/C4D0BAQH_Sj9ZfN8pAQ/company-logo_100_100/company-logo_100_100/0/1642704101327/essilorluxottica_logo?e=2147483647&v=beta&t=xUXzBN-th6bqrHQdPlV3w32_qe94Vt5DaC0TS2oxDqg,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,1,0,1,0,1,1
+ Estamos comprometidos con crear un ambiente inclusivo para todos los empleados. Celebramos la diversidad y proveemos oportunidades equitativas para todos, independientemente de la raza, género, etnia, religión, discapacidad, orientación sexual o cualquier otra característica que nos hace únicos.",Manufacturing,https://fr.linkedin.com/company/essilorluxottica,https://media.licdn.com/dms/image/v2/C4D0BAQH_Sj9ZfN8pAQ/company-logo_100_100/company-logo_100_100/0/1642704101327/essilorluxottica_logo?e=2147483647&v=beta&t=xUXzBN-th6bqrHQdPlV3w32_qe94Vt5DaC0TS2oxDqg,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,1,0,1,1
 li-4353034117,linkedin,https://www.linkedin.com/jobs/view/4353034117,,Data Engineer,ACCIONA,"Madrid, Community of Madrid, Spain",2026-01-14,fulltime,,,,,,False,associate,Analyst,,,"**Somos una compañía global, líder en el desarrollo de infraestructuras regenerativas que generan un impacto positivo en la sociedad. Nuestra plantilla, formada por más de 65\.000 profesionales y presente en más de 40 países de los cinco continentes, contribuye a nuestra misión de diseñar un planeta mejor. Buscamos personas que quieran marcar la diferencia, promover el desarrollo sostenible y encontrar soluciones a los mayores desafíos globales, incluidos el cambio climático, la sobrepoblación y la escasez hídrica. Únete a nosotros en la búsqueda de soluciones para lograr un futuro sostenible.** 
 
 
@@ -8184,7 +8184,7 @@ li-4353034117,linkedin,https://www.linkedin.com/jobs/view/4353034117,,Data Engin
 
 
 
-*Somos una compañía que valora la diversidad como fuente de talento y por ello trabajamos para impulsar un entorno inclusivo en el que se promueve el respeto, la pertenencia y el compromiso de forma que todas las personas puedan participar en igualdad de oportunidades. Invitamos a todas las personas a inscribirse con independencia del origen, circunstancias, bagaje o condición. ACCIONA ha recibido la certificación Top Employer 2021, 2022, 2023, 2024 y 2025, que reconoce a la Compañía como una de las mejores empresas para trabajar en España.*",Utilities,https://es.linkedin.com/company/acciona,https://media.licdn.com/dms/image/v2/D4D0BAQGoNGuxWnH3Qg/company-logo_100_100/company-logo_100_100/0/1730799749003/acciona_logo?e=2147483647&v=beta&t=YcRt3IGhvi43pUF4NyTCOOI-KO9Iw_Nold1zP3TxDL0,,,,,,,,,,,,,,,,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+*Somos una compañía que valora la diversidad como fuente de talento y por ello trabajamos para impulsar un entorno inclusivo en el que se promueve el respeto, la pertenencia y el compromiso de forma que todas las personas puedan participar en igualdad de oportunidades. Invitamos a todas las personas a inscribirse con independencia del origen, circunstancias, bagaje o condición. ACCIONA ha recibido la certificación Top Employer 2021, 2022, 2023, 2024 y 2025, que reconoce a la Compañía como una de las mejores empresas para trabajar en España.*",Utilities,https://es.linkedin.com/company/acciona,https://media.licdn.com/dms/image/v2/D4D0BAQGoNGuxWnH3Qg/company-logo_100_100/company-logo_100_100/0/1730799749003/acciona_logo?e=2147483647&v=beta&t=YcRt3IGhvi43pUF4NyTCOOI-KO9Iw_Nold1zP3TxDL0,,,,,,,,,,,,80.000€ - 100.000€,80000.0,100000.0,90000.0,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,1,1,0,1,1,0,0,1,0,1,1
 li-4352921025,linkedin,https://www.linkedin.com/jobs/view/4352921025,,Data Analyst  - Power BI,SOTEC CONSULTING,,2026-01-13,fulltime,,,,,,False,associate,Consulting,,,"🎯
  **¿Qué buscamos?** 
 
@@ -8265,7 +8265,7 @@ li-4352921025,linkedin,https://www.linkedin.com/jobs/view/4352921025,,Data Analy
 
 
 
- SOTEC es una empresa comprometida con la igualdad de oportunidades, sin distinción de raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Nos enorgullece esforzarnos cada día por evitar cualquier tipo de sesgo.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ SOTEC es una empresa comprometida con la igualdad de oportunidades, sin distinción de raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Nos enorgullece esforzarnos cada día por evitar cualquier tipo de sesgo.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4361363058,linkedin,https://www.linkedin.com/jobs/view/4361363058,,Data Analyst,MIGx AG,"Barcelona, Catalonia, Spain",2026-01-13,fulltime,,,,,,False,mid-senior level,Consulting,,,"**About MIGx** 
 
 
@@ -8422,7 +8422,7 @@ li-4361363058,linkedin,https://www.linkedin.com/jobs/view/4361363058,,Data Analy
 * An employee\-centric culture directly inspired by employee feedback \- your voice is heard, and your perspective encouraged
 * Different training programs to support your personal and professional development
 * Work in a fast growing, international company
-* Friendly atmosphere and supportive Management team",Construction,https://ch.linkedin.com/company/migx,https://media.licdn.com/dms/image/v2/D4E0BAQHFf1_IFwguIg/company-logo_100_100/B4EZZ7mXoHHQAU-/0/1745830378748/migx_logo?e=2147483647&v=beta&t=yqKfQSZPgYN93hKNV2aMfOMfy22sKYtHPRy03eG0nLU,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,1,1
+* Friendly atmosphere and supportive Management team",Construction,https://ch.linkedin.com/company/migx,https://media.licdn.com/dms/image/v2/D4E0BAQHFf1_IFwguIg/company-logo_100_100/B4EZZ7mXoHHQAU-/0/1745830378748/migx_logo?e=2147483647&v=beta&t=yqKfQSZPgYN93hKNV2aMfOMfy22sKYtHPRy03eG0nLU,,,,,,,,,,,,55.000€ - 70.000€,55000.0,70000.0,62500.0,1,1,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,1,1
 li-4352810894,linkedin,https://www.linkedin.com/jobs/view/4352810894,,Business Intelligence & Market Analyst Intern,Hyundai Motor Company,"Madrid, Community of Madrid, Spain",2026-01-13,internship,,,,,,False,internship,Analyst and Finance,,,"**¿Qué buscamos?** 
 
 
@@ -8532,7 +8532,7 @@ li-4352810894,linkedin,https://www.linkedin.com/jobs/view/4352810894,,Business I
 
  :
  
- Parte de las funciones implica consolidar varias fuentes de datos con diferentes orígenes por lo que trabajar comunicarse eficazmente y colaborar con otros departamentos y colegas es un requisito fundamental.",Motor Vehicle Manufacturing,https://kr.linkedin.com/company/hyundai-motor-company,https://media.licdn.com/dms/image/v2/D560BAQGdH5q8Y1WS4Q/company-logo_100_100/company-logo_100_100/0/1727213210065/hyundai_motor_company_logo?e=2147483647&v=beta&t=o9Ld3DSC5JxcNu_lUh5ojLAaM2FSKQVT1ogIA5CvvT4,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0
+ Parte de las funciones implica consolidar varias fuentes de datos con diferentes orígenes por lo que trabajar comunicarse eficazmente y colaborar con otros departamentos y colegas es un requisito fundamental.",Motor Vehicle Manufacturing,https://kr.linkedin.com/company/hyundai-motor-company,https://media.licdn.com/dms/image/v2/D560BAQGdH5q8Y1WS4Q/company-logo_100_100/company-logo_100_100/0/1727213210065/hyundai_motor_company_logo?e=2147483647&v=beta&t=o9Ld3DSC5JxcNu_lUh5ojLAaM2FSKQVT1ogIA5CvvT4,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0
 li-4354880589,linkedin,https://www.linkedin.com/jobs/view/4354880589,https://ars2.equest.com/?response_id=3847e0b0b4670eedb7d1ba528f745ec8&urlHash=iz60,Junior Wind Data Analyst,RES,"Albacete, Castile-La Mancha, Spain",2026-01-13,fulltime,,,,,,True,not applicable,Information Technology,,,"**Do you want to work to make Power for Good?**
  We're the world's largest independent renewable energy company, driven by a simple yet powerful vision: to create a future where everyone has access to affordable, zero\-carbon energy.
    
@@ -8651,7 +8651,7 @@ li-4354880589,linkedin,https://www.linkedin.com/jobs/view/4354880589,https://ars
  the diverse ethnicity, culture, gender, nationality, age, sex, sexual orientation, gender identity, and expression, 
    
 
- disability, marital status, parental status, education, social background and life experience of our people.",Renewable Energy Semiconductor Manufacturing,https://uk.linkedin.com/company/res-group,https://media.licdn.com/dms/image/v2/D4E0BAQEjMjMGA1ZNBg/company-logo_100_100/company-logo_100_100/0/1719818559935/res_group_logo?e=2147483647&v=beta&t=gBCY1HtlgEHht-Oyn3SFlnCdTbw2L7y4SpI_H3dNAv4,,,,,,,,,,,,35.500€ - 50.000€,35500.0,50000.0,42750.0,1,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1,1
+ disability, marital status, parental status, education, social background and life experience of our people.",Renewable Energy Semiconductor Manufacturing,https://uk.linkedin.com/company/res-group,https://media.licdn.com/dms/image/v2/D4E0BAQEjMjMGA1ZNBg/company-logo_100_100/company-logo_100_100/0/1719818559935/res_group_logo?e=2147483647&v=beta&t=gBCY1HtlgEHht-Oyn3SFlnCdTbw2L7y4SpI_H3dNAv4,,,,,,,,,,,,35.500€ - 50.000€,35500.0,50000.0,42750.0,1,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1,0,1,1
 li-4352684669,linkedin,https://www.linkedin.com/jobs/view/4352684669,,Analista de datos,Sercom Soluciones,"Alcobendas, Community of Madrid, Spain",2026-01-12,fulltime,,,,,,False,associate,Analyst,,,"En
  **SERCOM** 
  , buscamos un perfil de
@@ -8735,7 +8735,7 @@ li-4352684669,linkedin,https://www.linkedin.com/jobs/view/4352684669,,Analista d
 
 * Participar en proyectos innovadores en el sector Telco.
 * Entorno colaborativo y dinámico.
-* Plan de desarrollo profesional y formación continua.",Telecommunications,https://es.linkedin.com/company/sercom-soluciones,https://media.licdn.com/dms/image/v2/C560BAQE9fwtGG0_T9g/company-logo_100_100/company-logo_100_100/0/1630583160668/sercom_soluciones_logo?e=2147483647&v=beta&t=D0x15Mw2Yh_iOkvZmhGi9QXOeZ8Z3QEOFCJaK_hZbBA,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,0,0,0,0,1,1,0,0,1,1,0,1,0,1,1,1,1,1,0,1,1,0,0,0,0,1,1
+* Plan de desarrollo profesional y formación continua.",Telecommunications,https://es.linkedin.com/company/sercom-soluciones,https://media.licdn.com/dms/image/v2/C560BAQE9fwtGG0_T9g/company-logo_100_100/company-logo_100_100/0/1630583160668/sercom_soluciones_logo?e=2147483647&v=beta&t=D0x15Mw2Yh_iOkvZmhGi9QXOeZ8Z3QEOFCJaK_hZbBA,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,0,0,0,0,1,1,0,0,1,1,0,1,0,1,1,1,0,1,1,0,0,0,0,1,1
 li-4344454378,linkedin,https://www.linkedin.com/jobs/view/4344454378,,Data Analyst,Extia,"Barcelona, Catalonia, Spain",2026-01-12,fulltime,,,,,,True,mid-senior level,Health Care Provider and Business Development,,,"**🚀 Data Analyst (Hybrid \- Barcelona) \| Pharma Sector** 
 
 
@@ -8933,7 +8933,7 @@ li-4344454378,linkedin,https://www.linkedin.com/jobs/view/4344454378,,Data Analy
 
  📩
  **Apply now** 
- or send me a direct message!","IT Services and IT Consulting, Health and Human Services, and Pharmaceutical Manufacturing",https://fr.linkedin.com/company/extia,https://media.licdn.com/dms/image/v2/D4E0BAQG34mcbgv9tKw/company-logo_100_100/B4EZuNZgK6HUAQ-/0/1767603831881/extia_logo?e=2147483647&v=beta&t=gywXo05MuKXV7KZ60avtrMOT181E5m_Ro96WZne66qA,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,1,1,0,1,0,0,1,1
+ or send me a direct message!","IT Services and IT Consulting, Health and Human Services, and Pharmaceutical Manufacturing",https://fr.linkedin.com/company/extia,https://media.licdn.com/dms/image/v2/D4E0BAQG34mcbgv9tKw/company-logo_100_100/B4EZuNZgK6HUAQ-/0/1767603831881/extia_logo?e=2147483647&v=beta&t=gywXo05MuKXV7KZ60avtrMOT181E5m_Ro96WZne66qA,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,1,0,1,0,0,1,1
 li-4361261792,linkedin,https://www.linkedin.com/jobs/view/4361261792,,Técnica/o de datos - Murcia,PreZero España,"Murcia, Región de Murcia, Spain",2026-01-12,fulltime,,,,,,False,associate,Engineering,,,"**¿Quiénes somos?** 
 
 
@@ -9124,7 +9124,7 @@ li-4361261792,linkedin,https://www.linkedin.com/jobs/view/4361261792,,Técnica/o
 
 
 
-*PREZERO en todos sus procesos de selección, acceso al empleo y promoción de personal garantiza, sigue y respeta, en todo momento, el derecho a la igualdad de trato y de oportunidades entre mujeres y hombres, así como el principio de no discriminación y la diversidad; promoviendo proactivamente en la organización un entorno laboral libre de discriminación de cualquier tipo y en donde las personas pueden crecer profesionalmente en función de su valía y potencial y sin que se tenga en consideración, en ningún caso, la raza o etnia, el color, el estado civil, la religión o convicciones, las ideas políticas, la edad, la nacionalidad, el sexo, la orientación o condición sexual, la identidad de género, la discapacidad o cualquier otra circunstancia de carácter personal.*",Environmental Services,https://es.linkedin.com/company/prezero-espa%C3%B1a,https://media.licdn.com/dms/image/v2/C4E0BAQE5sxAQld4Mnw/company-logo_100_100/company-logo_100_100/0/1638369738512/prezero_espaa_logo?e=2147483647&v=beta&t=NJ4XvUiaRghOnw63dPXlcMwrRqt3yrW7icqKIvRa5gg,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45500.0,1,1,1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+*PREZERO en todos sus procesos de selección, acceso al empleo y promoción de personal garantiza, sigue y respeta, en todo momento, el derecho a la igualdad de trato y de oportunidades entre mujeres y hombres, así como el principio de no discriminación y la diversidad; promoviendo proactivamente en la organización un entorno laboral libre de discriminación de cualquier tipo y en donde las personas pueden crecer profesionalmente en función de su valía y potencial y sin que se tenga en consideración, en ningún caso, la raza o etnia, el color, el estado civil, la religión o convicciones, las ideas políticas, la edad, la nacionalidad, el sexo, la orientación o condición sexual, la identidad de género, la discapacidad o cualquier otra circunstancia de carácter personal.*",Environmental Services,https://es.linkedin.com/company/prezero-espa%C3%B1a,https://media.licdn.com/dms/image/v2/C4E0BAQE5sxAQld4Mnw/company-logo_100_100/company-logo_100_100/0/1638369738512/prezero_espaa_logo?e=2147483647&v=beta&t=NJ4XvUiaRghOnw63dPXlcMwrRqt3yrW7icqKIvRa5gg,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45500.0,1,1,1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 li-4359465784,linkedin,https://www.linkedin.com/jobs/view/4359465784,https://jobs.imatia.com/jobs/data-analyst-ed130716-7361-45c4-a8ca-4e8649edc0be?displayed_form=true&utm_source=Linkedin+Listing&urlHash=-G3M,Data Analyst,imatia,"A Coruña, Galicia, Spain",2026-01-09,fulltime,,,,,,False,not applicable,Information Technology,,,"Tu éxito y el nuestro empiezan aquí. Imatia te ofrece la oportunidad de trabajar en lo que te gusta y crecer como profesional sin tener que salir lejos. Somos un equipo joven, de casi ya 300 personas, apasionadas por la tecnología. Únete a nosotros y te ofreceremos un futuro lleno de retos y oportunidades.
    
 
@@ -9201,7 +9201,7 @@ li-4359465784,linkedin,https://www.linkedin.com/jobs/view/4359465784,https://job
 * Proactividad
 
 
- ¡Si te motiva enfrentarte a nuevos retos en analítica de datos y trabajar en un equipo donde las decisiones se toman a partir de datos, ¡queremos conocerte!",IT Services and IT Consulting,https://es.linkedin.com/company/imatia-innovation,https://media.licdn.com/dms/image/v2/D4D0BAQHN2wB3jMRaMw/company-logo_100_100/B4DZX1aFbRH4AU-/0/1743579011404/imatia_innovation_logo?e=2147483647&v=beta&t=oYAYp_DeNKoHzANmaBg_Er2t8JZV3ozguIXM_Y89Zdo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,1,1,1,1,1,1,0,1,1,0,1,0
+ ¡Si te motiva enfrentarte a nuevos retos en analítica de datos y trabajar en un equipo donde las decisiones se toman a partir de datos, ¡queremos conocerte!",IT Services and IT Consulting,https://es.linkedin.com/company/imatia-innovation,https://media.licdn.com/dms/image/v2/D4D0BAQHN2wB3jMRaMw/company-logo_100_100/B4DZX1aFbRH4AU-/0/1743579011404/imatia_innovation_logo?e=2147483647&v=beta&t=oYAYp_DeNKoHzANmaBg_Er2t8JZV3ozguIXM_Y89Zdo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,0,1,1,1,1,1,0,1,1,0,1,0
 li-4352330370,linkedin,https://www.linkedin.com/jobs/view/4352330370,,Data Annotator,Innodata Inc.,,2026-01-09,parttime,,,,,,False,associate,Writing/Editing,,,"**About the role:** 
 
 
@@ -9279,7 +9279,7 @@ li-4352330370,linkedin,https://www.linkedin.com/jobs/view/4352330370,,Data Annot
 
 * Deep understanding of linguistic theory and language structure.
 * Experience with one or more of the following is a plus: computational linguistics, corpus analysis, language data annotation, LLM training.
-* Strong writing, editing, and communication skills.",IT Services and IT Consulting,https://www.linkedin.com/company/innodata-inc-,https://media.licdn.com/dms/image/v2/D4D0BAQGyGh9BIL5mSg/company-logo_100_100/company-logo_100_100/0/1724271827147/innodata_inc__logo?e=2147483647&v=beta&t=beMyRspgt8LMaNKUyZ8Ujo002PLqpYYyC4JSgdPU8yo,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+* Strong writing, editing, and communication skills.",IT Services and IT Consulting,https://www.linkedin.com/company/innodata-inc-,https://media.licdn.com/dms/image/v2/D4D0BAQGyGh9BIL5mSg/company-logo_100_100/company-logo_100_100/0/1724271827147/innodata_inc__logo?e=2147483647&v=beta&t=beMyRspgt8LMaNKUyZ8Ujo002PLqpYYyC4JSgdPU8yo,,,,,,,,,,,,25.000€ - 35.000€,25000.0,35000.0,30000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 li-4352197031,linkedin,https://www.linkedin.com/jobs/view/4352197031,,Analista de Producto,CIRSA,"Terrassa, Catalonia, Spain",2026-01-09,fulltime,,,,,,False,associate,Analyst,,,"¿Te gustaría trabajar en empresa multinacional, consolidada y referente en el sector del Ocio a nivel nacional e internacional?
  
 
@@ -9442,7 +9442,7 @@ li-4352197031,linkedin,https://www.linkedin.com/jobs/view/4352197031,,Analista d
 
 
 
-*CIRSA es una compañía implicada con la Igualdad de Oportunidades. Por ello, nos responsabilizamos para que nuestros procesos de selección se lleven a cabo en igualdad de condiciones y sin discriminaciones por razón de nacimiento, edad, raza, sexo, orientación sexual, religión, estatus marital, opinión o cualquier otra condición física, personal o social protegida por las leyes.*",Entertainment Providers,https://es.linkedin.com/company/cirsa,https://media.licdn.com/dms/image/v2/D4D0BAQG3KTx1TlzYbA/company-logo_100_100/B4DZX2_r8aGwAY-/0/1743605645827/cirsa_logo?e=2147483647&v=beta&t=2usfAK45Xzbe0DhcsaepNzA1apUf_ywVwOe6QPBAdYA,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0
+*CIRSA es una compañía implicada con la Igualdad de Oportunidades. Por ello, nos responsabilizamos para que nuestros procesos de selección se lleven a cabo en igualdad de condiciones y sin discriminaciones por razón de nacimiento, edad, raza, sexo, orientación sexual, religión, estatus marital, opinión o cualquier otra condición física, personal o social protegida por las leyes.*",Entertainment Providers,https://es.linkedin.com/company/cirsa,https://media.licdn.com/dms/image/v2/D4D0BAQG3KTx1TlzYbA/company-logo_100_100/B4DZX2_r8aGwAY-/0/1743605645827/cirsa_logo?e=2147483647&v=beta&t=2usfAK45Xzbe0DhcsaepNzA1apUf_ywVwOe6QPBAdYA,,,,,,,,,,,,35.000€ - 60.000€,35000.0,60000.0,47500.0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0
 li-4352120150,linkedin,https://www.linkedin.com/jobs/view/4352120150,,Junior Data Analyst – A Coruña,Minsait,"A Coruña, Galicia, Spain",2026-01-08,fulltime,,,,,,False,associate,Information Technology,,,"**En Indra Group, nuestro lema es
  *Tech for the Future* 
  .** 
@@ -9641,7 +9641,7 @@ li-4352120150,linkedin,https://www.linkedin.com/jobs/view/4352120150,,Junior Dat
 
 
 
- ¡INDRA es empresa Top Employer 2025! Incorpórate a una empresa certificada como una de las mejores empresas empleadoras de España, gracias a nuestra gestión integral de RRHH y a las condiciones para nuestros profesionales.",IT Services and IT Consulting,https://es.linkedin.com/company/minsait,https://media.licdn.com/dms/image/v2/D4E0BAQHygzCeD_On8w/company-logo_100_100/B4EZvqQjJxHkAQ-/0/1769161765891/minsait_logo?e=2147483647&v=beta&t=ewv_IOwMnMeelGFtWQ_aqwhku-4LT-3ceApNNQnAwI0,,,,,,,,,,,,,,,,1,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0
+ ¡INDRA es empresa Top Employer 2025! Incorpórate a una empresa certificada como una de las mejores empresas empleadoras de España, gracias a nuestra gestión integral de RRHH y a las condiciones para nuestros profesionales.",IT Services and IT Consulting,https://es.linkedin.com/company/minsait,https://media.licdn.com/dms/image/v2/D4E0BAQHygzCeD_On8w/company-logo_100_100/B4EZvqQjJxHkAQ-/0/1769161765891/minsait_logo?e=2147483647&v=beta&t=ewv_IOwMnMeelGFtWQ_aqwhku-4LT-3ceApNNQnAwI0,,,,,,,,,,,,35.000 - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0
 li-4352121665,linkedin,https://www.linkedin.com/jobs/view/4352121665,,Data Analyst,SOTEC CONSULTING,,2026-01-08,fulltime,,,,,,False,associate,Consulting,,,"✨ Desde
  **SOTEC Consulting – Grupo Astek** 
  buscamos un/a
@@ -9711,7 +9711,7 @@ li-4352121665,linkedin,https://www.linkedin.com/jobs/view/4352121665,,Data Analy
 
 
 
- En SOTEC apostamos por la igualdad de oportunidades, sin distinción por raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Trabajamos activamente por un entorno inclusivo y sin sesgos.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,1,1
+ En SOTEC apostamos por la igualdad de oportunidades, sin distinción por raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Trabajamos activamente por un entorno inclusivo y sin sesgos.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4352111687,linkedin,https://www.linkedin.com/jobs/view/4352111687,,Data Analyst,SOTEC CONSULTING,,2026-01-08,fulltime,,,,,,False,associate,Consulting,,,"✨ Desde
  **SOTEC Consulting – Grupo Astek** 
  buscamos un/a
@@ -9781,7 +9781,7 @@ li-4352111687,linkedin,https://www.linkedin.com/jobs/view/4352111687,,Data Analy
 
 
 
- En SOTEC apostamos por la igualdad de oportunidades, sin distinción por raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Trabajamos activamente por un entorno inclusivo y sin sesgos.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,1,1
+ En SOTEC apostamos por la igualdad de oportunidades, sin distinción por raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Trabajamos activamente por un entorno inclusivo y sin sesgos.",IT Services and IT Consulting,https://es.linkedin.com/company/sotec-consulting-inc,https://media.licdn.com/dms/image/v2/D4D0BAQHH6o5oIPavvQ/company-logo_100_100/company-logo_100_100/0/1725977458433/sotec_consulting_inc_logo?e=2147483647&v=beta&t=ZRdfyv9IIm7oSH1ilVzCsDTVUSkXB4Z3-v9ov98y1c0,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4358442162,linkedin,https://www.linkedin.com/jobs/view/4358442162,,Virtual Work: Online Data Analyst - Spanish (ES),TELUS Digital,"Madrid, Community of Madrid, Spain",2026-01-07,parttime,,,,,,False,entry level,Information Technology,,jasmin.loja@telusdigital.com,"Are you a detail\-oriented individual with a passion for research and a good understanding of national and local geography? This freelance opportunity allows you to work at your own pace and from the comfort of your own home.
  
 
@@ -9914,7 +9914,7 @@ li-4358442162,linkedin,https://www.linkedin.com/jobs/view/4358442162,,Virtual Wo
  **jasmin.loja@telusdigital.com** 
  with the subject line:
  **Application for \[Job Title] – (Site Name)** 
- , to ensure your application is promptly received and reviewed.",IT Services and IT Consulting,https://ca.linkedin.com/company/telus-digital,https://media.licdn.com/dms/image/v2/D560BAQG9RsfYMPHl6Q/company-logo_100_100/B56Zlcq4hqJ0AQ-/0/1758196369808/telus_digital_logo?e=2147483647&v=beta&t=oNQ2WPNYDH44FcKkqH3vmkhfJRYZRPUrHGDBNPd3jjU,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,0,0
+ , to ensure your application is promptly received and reviewed.",IT Services and IT Consulting,https://ca.linkedin.com/company/telus-digital,https://media.licdn.com/dms/image/v2/D560BAQG9RsfYMPHl6Q/company-logo_100_100/B56Zlcq4hqJ0AQ-/0/1758196369808/telus_digital_logo?e=2147483647&v=beta&t=oNQ2WPNYDH44FcKkqH3vmkhfJRYZRPUrHGDBNPd3jjU,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,0,0
 li-4351014945,linkedin,https://www.linkedin.com/jobs/view/4351014945,https://webbeds.jobsoid.com/j/129501/finance-data-analyst?source=linkedin&urlHash=mEHJ,Finance Data Analyst,WebBeds,"Palma, Balearic Islands, Spain",2026-01-02,other,,,,,,False,not applicable,Information Technology,,,"**About WebBeds**
  Launched in 2013, WebBeds is a global marketplace for the travel trade, providing powerful distribution solutions that make selling and buying travel products easier. It sources accommodation and destination services from travel suppliers, aggregates and merchandises that content in the WebBeds platform, then distributes it to its global network of travel trade buyers, who sell to the travelling public.
    
@@ -9990,7 +9990,7 @@ li-4351014945,linkedin,https://www.linkedin.com/jobs/view/4351014945,https://web
 * Culture built on collaboration🤝 empowerment and innovation 💡
 
 
- Find out more about the WebBeds business at www.webbeds.com \-",Travel Arrangements,https://ae.linkedin.com/company/webbeds,https://media.licdn.com/dms/image/v2/D560BAQEiTiBmsO7QSA/company-logo_100_100/B56ZspiuoEJUAU-/0/1765928528785/webbeds_logo?e=2147483647&v=beta&t=i_CfiDaknXYvEY9CaKFMWPWFG5x_xt8gCw8vBmZV8vY,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Find out more about the WebBeds business at www.webbeds.com \-",Travel Arrangements,https://ae.linkedin.com/company/webbeds,https://media.licdn.com/dms/image/v2/D560BAQEiTiBmsO7QSA/company-logo_100_100/B56ZspiuoEJUAU-/0/1765928528785/webbeds_logo?e=2147483647&v=beta&t=i_CfiDaknXYvEY9CaKFMWPWFG5x_xt8gCw8vBmZV8vY,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4329886032,linkedin,https://www.linkedin.com/jobs/view/4329886032,,ANALISTA DE DATOS RRHH,CASER,"Madrid, Community of Madrid, Spain",2026-01-02,fulltime,,,,,,False,not applicable,Information Technology,,,"NOSOTROS PONEMOS EL PROYECTO, TÚ EL TALENTO
    
 
@@ -10072,7 +10072,7 @@ li-4329886032,linkedin,https://www.linkedin.com/jobs/view/4329886032,,ANALISTA D
 **CAPACIDADES PERSONALES**
 * Pensamiento crítico y enfoque estratégico.
 * Comunicación clara para presentar insights a stakeholders.
-* Capacidad para trabajar con datos sensibles y garantizar confidencialidad.",Banking,https://es.linkedin.com/company/caser,https://media.licdn.com/dms/image/v2/C4E0BAQGRNqYeZgSMfA/company-logo_100_100/company-logo_100_100/0/1653553630270/caser_logo?e=2147483647&v=beta&t=N8ukltHxb1XSPxnF07QGUZP-te8ICq0W5POjP5DhCs8,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,0,1,0,1,1
+* Capacidad para trabajar con datos sensibles y garantizar confidencialidad.",Banking,https://es.linkedin.com/company/caser,https://media.licdn.com/dms/image/v2/C4E0BAQGRNqYeZgSMfA/company-logo_100_100/company-logo_100_100/0/1653553630270/caser_logo?e=2147483647&v=beta&t=N8ukltHxb1XSPxnF07QGUZP-te8ICq0W5POjP5DhCs8,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,1,0,1,1
 li-4350297264,linkedin,https://www.linkedin.com/jobs/view/4350297264,https://www.tecnoempleo.com/analista-datos-tuyu-technology/microstrategy-sql/rf-a99415d5e235d37c7145?lang=es&utm_source=linkedin_limited&utm_campaign=linkedin_limited&utm_content=tuyu-technology&urlHash=Xk_8,Analista de datos,TUYÚ Technology,"Barcelona, Catalonia, Spain",2025-12-19,fulltime,,,,,,False,entry level,Information Technology,,,"¡Impulsa tu carrera con TUYÚ Technology!
    
 
@@ -10164,7 +10164,7 @@ li-4350297264,linkedin,https://www.linkedin.com/jobs/view/4350297264,https://www
 
   
 
- MicroStrategy, SQL,",IT Services and IT Consulting,https://es.linkedin.com/company/tuyutechnology,https://media.licdn.com/dms/image/v2/D4D0BAQGo7c2Y9oJUjA/company-logo_100_100/B4DZiDvv6TH8AU-/0/1754556989476/tuyutechnology_logo?e=2147483647&v=beta&t=Xp50oalYZTSk_n66b3Y5_g4Bi1iFXKH1GBParaEA0_U,,,,,,,,,,,,38.000€ - 55.000€,38000.0,55000.0,46500.0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1
+ MicroStrategy, SQL,",IT Services and IT Consulting,https://es.linkedin.com/company/tuyutechnology,https://media.licdn.com/dms/image/v2/D4D0BAQGo7c2Y9oJUjA/company-logo_100_100/B4DZiDvv6TH8AU-/0/1754556989476/tuyutechnology_logo?e=2147483647&v=beta&t=Xp50oalYZTSk_n66b3Y5_g4Bi1iFXKH1GBParaEA0_U,,,,,,,,,,,,38.000€ - 55.000€,38000.0,55000.0,46500.0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4345011009,linkedin,https://www.linkedin.com/jobs/view/4345011009,,Analista Departament de Reporting i Informació de Gestió,Hospital Clínic de Barcelona,"Barcelona, Catalonia, Spain",2025-12-18,fulltime,,,,,,False,entry level,"Research, Analyst, and Information Technology",,,"Vols treballar com a Analista al Departament de Reporting i Informació de Gestió per formar part de l'Hospital Clínic de Barcelona?
    
 
@@ -10274,7 +10274,7 @@ li-4345011009,linkedin,https://www.linkedin.com/jobs/view/4345011009,,Analista D
   
 
 **¡DÉJANOS CONOCERTE!**
-* En el supuesto de que el profesional se quisiera presentar a una convocatoria de contrato indefinido, habrá que disponer del nivel correspondiente de catalán a la categoría convocada en un plazo de tres años.",Hospitals and Health Care,https://es.linkedin.com/company/clinicbarcelona,https://media.licdn.com/dms/image/v2/D4D0BAQEtLbTU6V40hQ/company-logo_100_100/B4DZV_ebn7G8AQ-/0/1741600439276/clinicbarcelona_logo?e=2147483647&v=beta&t=TdkGWXAg7QYFZTCLaaxQQA7wi1xtkkICB7_frcpVdzg,,,,,,,,,,,,42.000€ - 64.000€,42000.0,64000.0,53000.0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,1
+* En el supuesto de que el profesional se quisiera presentar a una convocatoria de contrato indefinido, habrá que disponer del nivel correspondiente de catalán a la categoría convocada en un plazo de tres años.",Hospitals and Health Care,https://es.linkedin.com/company/clinicbarcelona,https://media.licdn.com/dms/image/v2/D4D0BAQEtLbTU6V40hQ/company-logo_100_100/B4DZV_ebn7G8AQ-/0/1741600439276/clinicbarcelona_logo?e=2147483647&v=beta&t=TdkGWXAg7QYFZTCLaaxQQA7wi1xtkkICB7_frcpVdzg,,,,,,,,,,,,42.000€ - 64.000€,42000.0,64000.0,53000.0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,1
 li-4339847710,linkedin,https://www.linkedin.com/jobs/view/4339847710,,Senior Data Analyst,Wizeline,"Barcelona, Catalonia, Spain",2025-11-30,fulltime,,,,,,False,mid-senior level,Information Technology,,,"**We Are**
  Wizeline, a global AI\-native technology solutions provider, develops cutting\-edge,
  **AI\-powered** 
@@ -10323,7 +10323,7 @@ li-4339847710,linkedin,https://www.linkedin.com/jobs/view/4339847710,,Senior Dat
 * Specific benefits are determined by the employment type and location.
 
 
- Find out more about our culture here.",IT Services and IT Consulting,https://www.linkedin.com/company/wizeline,https://media.licdn.com/dms/image/v2/C560BAQF3qibfOQpIVQ/company-logo_100_100/company-logo_100_100/0/1656716553491/wizeline_logo?e=2147483647&v=beta&t=-k6YwKV-yWtdNP8XdQBxIhSHpnFalOKQs3g3h9CVSiU,,,,,,,,,,,,70.000€ - 90.000€,70000.0,90000.0,80000.0,1,1,0,0,1,0,1,0,1,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,0,0
+ Find out more about our culture here.",IT Services and IT Consulting,https://www.linkedin.com/company/wizeline,https://media.licdn.com/dms/image/v2/C560BAQF3qibfOQpIVQ/company-logo_100_100/company-logo_100_100/0/1656716553491/wizeline_logo?e=2147483647&v=beta&t=-k6YwKV-yWtdNP8XdQBxIhSHpnFalOKQs3g3h9CVSiU,,,,,,,,,,,,70.000€ - 90.000€,70000.0,90000.0,80000.0,1,1,0,0,1,0,1,0,1,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0
 li-4320467334,linkedin,https://www.linkedin.com/jobs/view/4320467334,,Junior Data Analyst,Innovamat,"Sant Cugat del Vallès, Catalonia, Spain",2025-11-04,fulltime,,,,,,False,entry level,Information Technology,,,"**About Innovamat 🚀**
  Innovamat is an educational organization focusing on math learning. Its mission is to help improve how this science is taught by offering resources, training, and research to the educational community.
    
@@ -10431,7 +10431,7 @@ li-4320467334,linkedin,https://www.linkedin.com/jobs/view/4320467334,,Junior Dat
 
 
  If you think you are that person we are looking for
- **we would love to meet you!**",Education,https://es.linkedin.com/company/innovamat-education,https://media.licdn.com/dms/image/v2/D4D0BAQE9-Cg8ZFQLQg/company-logo_100_100/company-logo_100_100/0/1713772034858/innovamat_education_logo?e=2147483647&v=beta&t=BZz4yJxDkp9sIK_2VwLWGOiJTDBV98HNXpre2wcZkIk,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1,1
+ **we would love to meet you!**",Education,https://es.linkedin.com/company/innovamat-education,https://media.licdn.com/dms/image/v2/D4D0BAQE9-Cg8ZFQLQg/company-logo_100_100/company-logo_100_100/0/1713772034858/innovamat_education_logo?e=2147483647&v=beta&t=BZz4yJxDkp9sIK_2VwLWGOiJTDBV98HNXpre2wcZkIk,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,1,0,1,1
 li-4319882326,linkedin,https://www.linkedin.com/jobs/view/4319882326,https://actgencat.talentclue.com/node/119684436/66909823&urlHash=rA3K,Tècnic/a de Model Turístic i Recerca (Projectes Europeus),Agència Catalana de Turisme / Catalan Tourist Board,"Barcelona, Catalonia, Spain",2025-10-30,fulltime,,,,,,False,not applicable,Other,,,"**T'agradaria donar suport a l'equip de Model Turístic i Recerca en la implementació de Projectes Europeus?**
  La Unitat de
  **Model Turístic i Recerca** 
@@ -10522,7 +10522,7 @@ li-4319882326,linkedin,https://www.linkedin.com/jobs/view/4319882326,https://act
 
 **T’animes a acompanyar\-nos en aquest gran repte?**
 *Les persones inscrites donen el seu consentiment per a que l'Agència Catalana de Turisme consulti les seves dades a altres administracions o organismes per comprovar que compleixen les condicions requerides per accedir a l'objecte d'aquesta oferta i que les consulti durant la seva vigència.*
-*Contra aquesta convocatòria, la persona interessada pot interposar demanda contenciosa laboral davant dels Jutjats Socials en el termini de dos mesos comptats a partir de l'endemà de la seva publicació/comunicació, d’acord amb les previsions establertes a l’article 69\.2 de la Llei 36/2011, de 10 d’octubre, reguladora de la jurisdicció social –LRJS\-, i seguint el procediment establert als articles 151 i 152 de la referida LRJS, sens perjudici que pugui interposar qualsevol altre recurs que consideri convenient per a la defensa dels seus interessos.*",Advertising Services,https://es.linkedin.com/company/catalan-tourist-board-agencia-catalana-de-turisme,https://media.licdn.com/dms/image/v2/C4E0BAQGfqmZq9ZIugw/company-logo_100_100/company-logo_100_100/0/1631301186837?e=2147483647&v=beta&t=m2zE-q70ngNJrZyqIoLk0DlhCumsnI5Ts1MslRrsIYM,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+*Contra aquesta convocatòria, la persona interessada pot interposar demanda contenciosa laboral davant dels Jutjats Socials en el termini de dos mesos comptats a partir de l'endemà de la seva publicació/comunicació, d’acord amb les previsions establertes a l’article 69\.2 de la Llei 36/2011, de 10 d’octubre, reguladora de la jurisdicció social –LRJS\-, i seguint el procediment establert als articles 151 i 152 de la referida LRJS, sens perjudici que pugui interposar qualsevol altre recurs que consideri convenient per a la defensa dels seus interessos.*",Advertising Services,https://es.linkedin.com/company/catalan-tourist-board-agencia-catalana-de-turisme,https://media.licdn.com/dms/image/v2/C4E0BAQGfqmZq9ZIugw/company-logo_100_100/company-logo_100_100/0/1631301186837?e=2147483647&v=beta&t=m2zE-q70ngNJrZyqIoLk0DlhCumsnI5Ts1MslRrsIYM,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4313405935,linkedin,https://www.linkedin.com/jobs/view/4313405935,,Senior Data Analyst,GamblingCareers.com,"Valencia, Valencian Community, Spain",2025-10-10,fulltime,,,,,,False,mid-senior level,Information Technology,,,"BrainRocket is a global company creating end\-to\-end tech products for clients across Fintech, iGaming, and Marketing. ‍Young, ambitious, and unstoppable, we've already taken Cyprus, Malta, Portugal, Poland, and Serbia by storm. Our BRO team consists of 1,300 bright minds creating innovative ideas and products. We don’t follow formats. We shape them. We build what works, launch it fast, and make sure it hits.
    
 
@@ -10601,7 +10601,7 @@ li-4313405935,linkedin,https://www.linkedin.com/jobs/view/4313405935,,Senior Dat
 
   
 
-**By submitting your application, you agree to our Privacy Policy.**",Gambling Facilities and Casinos,https://uk.linkedin.com/company/gamblingcareers,https://media.licdn.com/dms/image/v2/D4E0BAQE8SddPSYyZBw/company-logo_100_100/company-logo_100_100/0/1688671839432/gamblingcareers_logo?e=2147483647&v=beta&t=m__4N4zc2ymEJk0G6VFcbVMMxx3tKPRFkqKJoHmrNfg,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0
+**By submitting your application, you agree to our Privacy Policy.**",Gambling Facilities and Casinos,https://uk.linkedin.com/company/gamblingcareers,https://media.licdn.com/dms/image/v2/D4E0BAQE8SddPSYyZBw/company-logo_100_100/company-logo_100_100/0/1688671839432/gamblingcareers_logo?e=2147483647&v=beta&t=m__4N4zc2ymEJk0G6VFcbVMMxx3tKPRFkqKJoHmrNfg,,,,,,,,,,,,45.000€ - 65.000€,45000.0,65000.0,55000.0,1,1,1,1,1,0,1,0,0,1,1,1,0,0,0,1,0,0,1,1,0,0,0,0,0,0
 li-4307905234,linkedin,https://www.linkedin.com/jobs/view/4307905234,https://empleo.auren.es/jobs/6545635-analista-de-datos-junior&urlHash=jDXy,Analista de Datos Junior,AUREN,"A Coruña, Galicia, Spain",2025-10-01,fulltime,,,,,,False,entry level,Information Technology,,,"Somos la
  **primera firma españ** 
 **ola de servicios profesionales** 
@@ -10652,7 +10652,7 @@ li-4307905234,linkedin,https://www.linkedin.com/jobs/view/4307905234,https://emp
 **A Coruña**
 **Logroño**
 **Santander**
- Horario mañana: de 9 a 14h de lunes a viernes",Business Consulting and Services,https://es.linkedin.com/company/aurenspainserviciosprofesionales,https://media.licdn.com/dms/image/v2/D4D0BAQFuDoo4wy31iw/company-logo_100_100/B4DZfj9WkwGUAU-/0/1751876201134/aurenspainserviciosprofesionales_logo?e=2147483647&v=beta&t=xI61lZeE1syi8ysMTKEgvCpmzfoPosbrvILuMLduUTo,,,,,,,,,,,,28.000€ - 42.000€,28000.0,42000.0,35000.0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,0,1,0,1,0
+ Horario mañana: de 9 a 14h de lunes a viernes",Business Consulting and Services,https://es.linkedin.com/company/aurenspainserviciosprofesionales,https://media.licdn.com/dms/image/v2/D4D0BAQFuDoo4wy31iw/company-logo_100_100/B4DZfj9WkwGUAU-/0/1751876201134/aurenspainserviciosprofesionales_logo?e=2147483647&v=beta&t=xI61lZeE1syi8ysMTKEgvCpmzfoPosbrvILuMLduUTo,,,,,,,,,,,,28.000€ - 42.000€,28000.0,42000.0,35000.0,1,1,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,0,1,0
 li-4306486191,linkedin,https://www.linkedin.com/jobs/view/4306486191,,Team Lead Data Analyst,Nacre Capital,,2025-09-26,fulltime,,,,,,False,director,Analyst,,,"**About EveryWatch** 
  :
    
@@ -10716,7 +10716,7 @@ li-4306486191,linkedin,https://www.linkedin.com/jobs/view/4306486191,,Team Lead 
 
 
 **Ready to Make an Impact?**
- If you are a driven Senior Data Analyst eager to leverage your expertise in a fascinating and dynamic industry like luxury watches, we encourage you to apply! Join EveryWatch in transforming data into the insights that define luxury's next chapter.",IT Services and IT Consulting,https://www.linkedin.com/company/nacre-capital,https://media.licdn.com/dms/image/v2/C4E0BAQHIFmzaOKCnAQ/company-logo_100_100/company-logo_100_100/0/1641993616689?e=2147483647&v=beta&t=yPokXIe7BvshgO7jkvmtxIEKU36T6shTrEUq6LzUySE,,,,,,,,,,,,55.000€ - 85.000€,55000.0,85000.0,70000.0,1,1,1,1,1,0,1,0,0,1,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1,1
+ If you are a driven Senior Data Analyst eager to leverage your expertise in a fascinating and dynamic industry like luxury watches, we encourage you to apply! Join EveryWatch in transforming data into the insights that define luxury's next chapter.",IT Services and IT Consulting,https://www.linkedin.com/company/nacre-capital,https://media.licdn.com/dms/image/v2/C4E0BAQHIFmzaOKCnAQ/company-logo_100_100/company-logo_100_100/0/1641993616689?e=2147483647&v=beta&t=yPokXIe7BvshgO7jkvmtxIEKU36T6shTrEUq6LzUySE,,,,,,,,,,,,55.000€ - 85.000€,55000.0,85000.0,70000.0,1,1,1,1,1,0,1,0,0,1,1,1,0,0,0,1,1,0,0,0,0,0,1,0,1,1
 li-3417930563,linkedin,https://www.linkedin.com/jobs/view/3417930563,,Data Analyst,SDG Group España,,2025-09-03,fulltime,,,,,,False,entry level,"Consulting, Information Technology, and Engineering",,,"**¡Hola Data Lover! 💙** 
 
 
@@ -11082,7 +11082,7 @@ li-3417930563,linkedin,https://www.linkedin.com/jobs/view/3417930563,,Data Analy
 
 
 
- Si buscas un lugar donde crecer, innovar y sentirte parte de algo grande… ¡este es tu sitio!","Business Consulting and Services, IT Services and IT Consulting, and Information Services",https://es.linkedin.com/company/sdg-group-spain,https://media.licdn.com/dms/image/v2/D4D0BAQEESKiTR97QyQ/company-logo_100_100/company-logo_100_100/0/1721225326447/sdg_group_spain_logo?e=2147483647&v=beta&t=CILzo-t1WEqP3P80BeY7hZ7OLwERalcymTiXAXmsk_E,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+ Si buscas un lugar donde crecer, innovar y sentirte parte de algo grande… ¡este es tu sitio!","Business Consulting and Services, IT Services and IT Consulting, and Information Services",https://es.linkedin.com/company/sdg-group-spain,https://media.licdn.com/dms/image/v2/D4D0BAQEESKiTR97QyQ/company-logo_100_100/company-logo_100_100/0/1721225326447/sdg_group_spain_logo?e=2147483647&v=beta&t=CILzo-t1WEqP3P80BeY7hZ7OLwERalcymTiXAXmsk_E,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 li-4226438109,linkedin,https://www.linkedin.com/jobs/view/4226438109,https://www.tecnoempleo.com/data-analyst-100-teletrabajo-second-window/apache-spark-python-aws/rf-560210a342a37394d34b?lang=es&utm_source=linkedin_limited&utm_campaign=linkedin_limited&utm_content=second-window&urlHash=QA4R,Data Analyst. 100% Teletrabajo,Second Window,,2025-05-13,fulltime,,,,,,False,entry level,Information Technology,,,"¡Te ofrecemos crecer con nosotros en una de nuestras unidades tecnológicas como Analista de Datos en una posición 100 en remoto. Proyecto estable y a largo plazo para entidad financiera.
    
 
@@ -11193,7 +11193,7 @@ li-4226438109,linkedin,https://www.linkedin.com/jobs/view/4226438109,https://www
 
   
 
- Apache Spark, Python, AWS",IT Services and IT Consulting,https://es.linkedin.com/company/second-window,https://media.licdn.com/dms/image/v2/C4E0BAQFbCh4M5ZPbHQ/company-logo_100_100/company-logo_100_100/0/1630573580379/second_window_logo?e=2147483647&v=beta&t=2OGLrxp6GpSnK_aakZdtVy1T03TgQidF_1Yup69-ths,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,1,1,0,0,1,1,0,0,1,0,0,0
+ Apache Spark, Python, AWS",IT Services and IT Consulting,https://es.linkedin.com/company/second-window,https://media.licdn.com/dms/image/v2/C4E0BAQFbCh4M5ZPbHQ/company-logo_100_100/company-logo_100_100/0/1630573580379/second_window_logo?e=2147483647&v=beta&t=2OGLrxp6GpSnK_aakZdtVy1T03TgQidF_1Yup69-ths,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,0,1,0,0,0
 li-3975021101,linkedin,https://www.linkedin.com/jobs/view/3975021101,https://improvingmetrics.teamtailor.com/jobs/4170890-analista-digital&urlHash=jMu_,Analista Digital,Improving,"A Coruña, Galicia, Spain",2024-07-17,fulltime,,,,,,False,mid-senior level,Management and Manufacturing,,,"Estamos buscando un analista digital para nuestro equipo de consultoría en A Coruña, que trabajará con uno de nuestros clientes, analizando el comportamiento de los usuarios en la web con el objetivo de mejorar la experiencia del usuario, aumentar la retención y la conversión, y optimizar el rendimiento.
    
 
@@ -11262,7 +11262,7 @@ li-3975021101,linkedin,https://www.linkedin.com/jobs/view/3975021101,https://imp
 
   
 
-**¿Tienes alma Improver? ¡Apúntate! Te estamos esperando**",IT Services and IT Consulting,https://es.linkedin.com/company/improving-metrics,https://media.licdn.com/dms/image/v2/D4E0BAQFFPEHl5HFCmA/company-logo_100_100/B4EZss7Gr.GoAQ-/0/1765985250456/improving_metrics_logo?e=2147483647&v=beta&t=bT30GbjUngq3GueO7Vq6HtjtZwhTmhmfQz0YgDDefVg,,,,,,,,,,,,,,,,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,1,0
+**¿Tienes alma Improver? ¡Apúntate! Te estamos esperando**",IT Services and IT Consulting,https://es.linkedin.com/company/improving-metrics,https://media.licdn.com/dms/image/v2/D4E0BAQFFPEHl5HFCmA/company-logo_100_100/B4EZss7Gr.GoAQ-/0/1765985250456/improving_metrics_logo?e=2147483647&v=beta&t=bT30GbjUngq3GueO7Vq6HtjtZwhTmhmfQz0YgDDefVg,,,,,,,,,,,,25.000 - 40.000€,25000.0,40000.0,32500.0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,0
 li-4345978066,linkedin,https://www.linkedin.com/jobs/view/4345978066,https://job-boards.greenhouse.io/uneteaddbspain/jobs/5046011008?gh_src=7e35444b8us&urlHash=_ZVT,Data Analyst Jr,DDB Spain,"Barcelona, Catalonia, Spain",,fulltime,,,,,,False,entry level,Information Technology,,,"Somos DDB, somos creadores de ideas.
    
 
@@ -11361,7 +11361,7 @@ li-4345978066,linkedin,https://www.linkedin.com/jobs/view/4345978066,https://job
 
   
 
- Tu información personal se utilizará de acuerdo con nuestro Aviso de Privacidad. Puedes leer nuestro Aviso de Privacidad aquí cuando presentes tu solicitud.",Advertising Services,https://es.linkedin.com/company/ddb-spain,https://media.licdn.com/dms/image/v2/D4D0BAQFLChAEkfNG0A/company-logo_100_100/B4DZhQBe2IGgAQ-/0/1753689223287/ddb_spain_logo?e=2147483647&v=beta&t=K12TFeMKgQtbiByZ5S9bjDT_-0fMdKouvWLaGs-spbo,,,,,,,,,,,,28.000€ - 38.000€,28000.0,38000.0,33000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+ Tu información personal se utilizará de acuerdo con nuestro Aviso de Privacidad. Puedes leer nuestro Aviso de Privacidad aquí cuando presentes tu solicitud.",Advertising Services,https://es.linkedin.com/company/ddb-spain,https://media.licdn.com/dms/image/v2/D4D0BAQFLChAEkfNG0A/company-logo_100_100/B4DZhQBe2IGgAQ-/0/1753689223287/ddb_spain_logo?e=2147483647&v=beta&t=K12TFeMKgQtbiByZ5S9bjDT_-0fMdKouvWLaGs-spbo,,,,,,,,,,,,28.000€ - 38.000€,28000.0,38000.0,33000.0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4365471946,linkedin,https://www.linkedin.com/jobs/view/4365471946,,Data Analyst (Power BI),Intelequia,"Canary Islands, Spain",,fulltime,,,,,,False,mid-senior level,Information Technology and Consulting,,,"**¿Quieres un desafío profesional en una consultora IT de primer nivel? ¡Esta es tu oportunidad!** 
 
 
@@ -11549,7 +11549,7 @@ li-4365471946,linkedin,https://www.linkedin.com/jobs/view/4365471946,,Data Analy
 * Plan de retribución flexible para tu beneficio.
 * Plan de retribución variable en función de tus objetivos.
 * Formar parte de una empresa Great Place to Work.
-* Crecer y aportar junto a grandes profesionales, dentro de un buen clima laboral.","IT Services and IT Consulting, IT System Custom Software Development, and Business Consulting and Services",https://es.linkedin.com/company/intelequia,https://media.licdn.com/dms/image/v2/C4D0BAQE-vZ-HuCTDsA/company-logo_100_100/company-logo_100_100/0/1630496763782/intelequia_software_solutions_logo?e=2147483647&v=beta&t=tb3oTum8y62DjQ_S61CrNs6AJcQdmeN9Lob7oiJd3v0,,,,,,,,,,,,,,,,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0
+* Crecer y aportar junto a grandes profesionales, dentro de un buen clima laboral.","IT Services and IT Consulting, IT System Custom Software Development, and Business Consulting and Services",https://es.linkedin.com/company/intelequia,https://media.licdn.com/dms/image/v2/C4D0BAQE-vZ-HuCTDsA/company-logo_100_100/company-logo_100_100/0/1630496763782/intelequia_software_solutions_logo?e=2147483647&v=beta&t=tb3oTum8y62DjQ_S61CrNs6AJcQdmeN9Lob7oiJd3v0,,,,,,,,,,,,45.000€ - 70.000€,45000.0,70000.0,57500.0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
 li-4359555369,linkedin,https://www.linkedin.com/jobs/view/4359555369,,Analista de datos,Hays,,,fulltime,,,,,,False,associate,Other,,,"Desde Hays, estamos buscando para una importante compañía un/a Analista de Datos para las oficinas ubicadas en Madrid.
  
 
@@ -11602,7 +11602,7 @@ li-4359555369,linkedin,https://www.linkedin.com/jobs/view/4359555369,,Analista d
 * Dominio de herramientas de análisis de datos, muy en especial Excel (donde se requiere nivel avanzado) y SQL, Python, R u otros lenguajes estadísticos y de programación.
 * Excelente manejo de ofimática en especial Microsoft Office (Word, Excel, PowerPoint, I.A. Copilot).
 * Experiencia con herramientas de visualización de datos en especial QlikView, aunque se valorará también Tableau o Power BI, para crear cuadros de mando interactivos y elaboración de informes para presentar datos complejos de forma simplificada y visualmente atractiva.
-* Nivel medio en inglés.",Banking,https://uk.linkedin.com/company/hays,https://media.licdn.com/dms/image/v2/D4E0BAQETReujByGYaw/company-logo_100_100/B4EZfKYuQyGwAQ-/0/1751447168431/hays_logo?e=2147483647&v=beta&t=jn8kLrMaqs_JUIpLEsqWvkjYdwTJh6D5WqGehB9VMfA,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,0,1,0,0,0,1,1,1,1,0,1,1,0,0,1,0,1,1
+* Nivel medio en inglés.",Banking,https://uk.linkedin.com/company/hays,https://media.licdn.com/dms/image/v2/D4E0BAQETReujByGYaw/company-logo_100_100/B4EZfKYuQyGwAQ-/0/1751447168431/hays_logo?e=2147483647&v=beta&t=jn8kLrMaqs_JUIpLEsqWvkjYdwTJh6D5WqGehB9VMfA,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,0,1,0,0,0,1,1,0,1,1,0,0,1,0,1,1
 li-4369082381,linkedin,https://www.linkedin.com/jobs/view/4369082381,,Data Analyst & CRO,Paraty Tech,"Torremolinos, Andalusia, Spain",,fulltime,,,,,,False,entry level,Information Technology,,,"En Paraty Tech, seguimos ampliando el equipo de Producto con Data Analyst \& CRO, un área estratégica dedicada a analizar, auditar y optimizar la conversión en los canales directos de los hoteles. A través de auditorías CRO, el equipo evalúa el comportamiento del usuario, detecta puntos de fricción y propone mejoras basadas en datos para optimizar la experiencia, la usabilidad y el rendimiento de las plataformas digitales.
  
 
@@ -11720,7 +11720,7 @@ li-4369082381,linkedin,https://www.linkedin.com/jobs/view/4369082381,,Data Analy
 
 
 
- 🔝 PROYECTO TODO INCLUIDO PARATYWORLD: ofrecemos una serie de beneficios para que estés a gusto: clases de inglés, yoga y cross\-training semanales, además de acceso a gimnasio, totalmente gratis. También nuestros eventos de empresa: Paraty Activities, fiestas oficiales...",Software Development and Hotels and Motels,https://es.linkedin.com/company/paraty-hotels,https://media.licdn.com/dms/image/v2/C4E0BAQHtA9_KTiOlxA/company-logo_100_100/company-logo_100_100/0/1630642536936/paraty_hotels_logo?e=2147483647&v=beta&t=RF5PgPQfpdAheS1EUNWFyerKZ8VUqXivkRlN8SbQKgQ,,,,,,,,,,,,,,,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0
+ 🔝 PROYECTO TODO INCLUIDO PARATYWORLD: ofrecemos una serie de beneficios para que estés a gusto: clases de inglés, yoga y cross\-training semanales, además de acceso a gimnasio, totalmente gratis. También nuestros eventos de empresa: Paraty Activities, fiestas oficiales...",Software Development and Hotels and Motels,https://es.linkedin.com/company/paraty-hotels,https://media.licdn.com/dms/image/v2/C4E0BAQHtA9_KTiOlxA/company-logo_100_100/company-logo_100_100/0/1630642536936/paraty_hotels_logo?e=2147483647&v=beta&t=RF5PgPQfpdAheS1EUNWFyerKZ8VUqXivkRlN8SbQKgQ,,,,,,,,,,,,60.000 - 80.000€,60000.0,80000.0,70000.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
 li-4368735053,linkedin,https://www.linkedin.com/jobs/view/4368735053,,Data Security Junior Analyst,NTT DATA Europe & Latam,"Madrid, Community of Madrid, Spain",,fulltime,,,,,,False,not applicable,Information Technology,,,"**NTT DATA** 
  es una consultora multinacional que ofrece soluciones tecnológicas, de negocio, estrategia, desarrollo y mantenimiento de aplicaciones, siendo referente en consultoría.
  
@@ -11883,7 +11883,7 @@ li-4368735053,linkedin,https://www.linkedin.com/jobs/view/4368735053,,Data Secur
 
 
 
-**🚀 Únete al equipo de Digital Technology en NTT DATA.**",IT Services and IT Consulting,https://es.linkedin.com/company/ntt-data-europe-latam,https://media.licdn.com/dms/image/v2/D4D0BAQFG34xYbx2GNg/company-logo_100_100/B4DZfAFqW2HMAY-/0/1751274399497/ntt_data_europe_latam_logo?e=2147483647&v=beta&t=FEWxhtYh7ZdmrqSxUjfRa2Bfnq8ngvMuxeKOgxyU0iw,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,0,0,1,1,0,0,0,0,0,0
+**🚀 Únete al equipo de Digital Technology en NTT DATA.**",IT Services and IT Consulting,https://es.linkedin.com/company/ntt-data-europe-latam,https://media.licdn.com/dms/image/v2/D4D0BAQFG34xYbx2GNg/company-logo_100_100/B4DZfAFqW2HMAY-/0/1751274399497/ntt_data_europe_latam_logo?e=2147483647&v=beta&t=FEWxhtYh7ZdmrqSxUjfRa2Bfnq8ngvMuxeKOgxyU0iw,,,,,,,,,,,,35.000€ - 50.000€,35000.0,50000.0,42500.0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0
 li-4369059580,linkedin,https://www.linkedin.com/jobs/view/4369059580,,Contact Center Data Analyst,ING Hubs Philippines,,,fulltime,,,,,,True,entry level,Information Technology,,,"**At ING we are looking for a Contact Center data analyst**
 **Your Role And Work Environment**
  We are looking for a talented and enthusiastic Data Analyst to join our Analyst Contact Center team in the COO domain
@@ -12234,4 +12234,4 @@ li-4369059580,linkedin,https://www.linkedin.com/jobs/view/4369059580,,Contact Ce
 
   
 
- Hacer que las cosas sucedan, ayudar a otros a tener éxito, estar siempre un paso por delante… ese es nuestro ADN. Si te miras al espejo y tu reflejo encaja con nuestra forma de ser y de trabajar",Banking,https://ph.linkedin.com/company/ing-hubs-philippines,https://media.licdn.com/dms/image/v2/D560BAQGVKGz2HN0-nw/company-logo_100_100/B56ZfEJr6hHUAU-/0/1751342563425/ing_hubs_philippines_logo?e=2147483647&v=beta&t=5cCxyeIXlMKPemiocJcP9kNzDgC-9pTYGbsxgBrQVAo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,1,0,1,1
+ Hacer que las cosas sucedan, ayudar a otros a tener éxito, estar siempre un paso por delante… ese es nuestro ADN. Si te miras al espejo y tu reflejo encaja con nuestra forma de ser y de trabajar",Banking,https://ph.linkedin.com/company/ing-hubs-philippines,https://media.licdn.com/dms/image/v2/D560BAQGVKGz2HN0-nw/company-logo_100_100/B56ZfEJr6hHUAU-/0/1751342563425/ing_hubs_philippines_logo?e=2147483647&v=beta&t=5cCxyeIXlMKPemiocJcP9kNzDgC-9pTYGbsxgBrQVAo,,,,,,,,,,,,35.000€ - 55.000€,35000.0,55000.0,45000.0,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,1,0,1,1,0,0,1,0,1,1
