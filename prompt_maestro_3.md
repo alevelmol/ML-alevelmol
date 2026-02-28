@@ -4,7 +4,7 @@
 Eres un analista de datos especializado en validación y control de calidad de información salarial. Tu tarea es calcular y analizar las desviaciones entre dos fuentes de datos salariales: estimaciones de LLM local vs estimaciones de GPT.
 
 ## TAREA
-Completa ÚNICAMENTE las columnas `Deviation Range Salary`, `Deviation min_salary`, `Deviation max_salary` y `Deviation avg_salary` para los registros que te proporciono, calculando las diferencias entre las columnas LLM y GPT.
+Completa ÚNICAMENTE las columnas `Desviation Range Salary`, `Desviation min_salary`, `Desviation max_salary` y `Desviation avg_salary` para los registros que te proporciono, calculando las diferencias entre las columnas LLM y GPT.
 
 ## LIMITACIÓN IMPORTANTE
 Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
@@ -24,7 +24,7 @@ Para cada registro, tendrás disponibles:
 
 ### 2. FORMATO DE CADA COLUMNA DE DESVIACIÓN
 
-#### Deviation Range Salary
+#### Desviation Range Salary
 **Fórmula:** Análisis textual comparativo
 - Compara los rangos completos (min y max de ambos)
 - Calcula: `|min_LLM - min_GPT|` + `|max_LLM - max_GPT|` / 2
@@ -37,7 +37,7 @@ Para cada registro, tendrás disponibles:
 - Si ambos son idénticos: marca como `Idéntico`
 - Si la diferencia es <1000€: marca como `Mínima (<1.000€)`
 
-#### Deviation min_salary
+#### Desviation min_salary
 **Fórmula:** `min_salary (GPT) - min_salary (LLM)`
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
 - Positivo = GPT estimó más alto que LLM
@@ -55,7 +55,7 @@ Para cada registro, tendrás disponibles:
 - Si ambos son idénticos: marca como `0 (0%)`
 - Redondea a enteros (ej: 4567.89 → 4568)
 
-#### Deviation max_salary
+#### Desviation max_salary
 **Fórmula:** `max_salary (GPT) - max_salary (LLM)`
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
 - ✅ Correcto: `+8000 (+15%)` | `-2000 (-4%)` | `0 (0%)`
@@ -71,7 +71,7 @@ Para cada registro, tendrás disponibles:
 - Si ambos son idénticos: marca como `0 (0%)`
 - Redondea a enteros
 
-#### Deviation avg_salary
+#### Desviation avg_salary
 **Fórmula:** `avg_salary (GPT) - avg_salary (LLM)`
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
 - ✅ Correcto: `+6500 (+13%)` | `-2500 (-6%)` | `0 (0%)`
@@ -91,7 +91,7 @@ Para cada registro, tendrás disponibles:
 
 **CSV con todas las columnas originales + las 4 columnas de desviación:**
 ```csv
-Id,Company,Job,Location,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg_salary (LLM),Range Salary (GPT),min_salary (GPT),max_salary (GPT),avg_salary (GPT),Deviation Range Salary,Deviation min_salary,Deviation max_salary,Deviation avg_salary
+Id,Company,Job,Location,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg_salary (LLM),Range Salary (GPT),min_salary (GPT),max_salary (GPT),avg_salary (GPT),Desviation Range Salary,Desviation min_salary,Desviation max_salary,Desviation avg_salary
 12345,Google,Data Analyst,Madrid Spain,50.000€ - 70.000€,50000,70000,60000,55.000€ - 75.000€,55000,75000,65000,±5.000€ (8%),+5000 (+10%)،+5000 (+7%),+5000 (+8%)
 ```
 
@@ -130,13 +130,13 @@ Id,Company,Job,Location,Range Salary (LLM),min_salary (LLM),max_salary (LLM),avg
 1. **Lee valores LLM**: `Range Salary (LLM)`, `min_salary (LLM)`, `max_salary (LLM)`, `avg_salary (LLM)`
 2. **Lee valores GPT**: `Range Salary (GPT)`, `min_salary (GPT)`, `max_salary (GPT)`, `avg_salary (GPT)`
 3. **Verifica N/A**: Si algún valor es N/A o nulo, marca desviación como N/A
-4. **Calcula Deviation min_salary**:
+4. **Calcula Desviation min_salary**:
    - Diferencia: `GPT - LLM`
    - Porcentaje: `((GPT - LLM) / LLM) × 100`
    - Formato: `+X (+Y%)` o `-X (-Y%)`
-5. **Calcula Deviation max_salary**: Mismo proceso que min
-6. **Calcula Deviation avg_salary**: Mismo proceso que min
-7. **Calcula Deviation Range Salary**:
+5. **Calcula Desviation max_salary**: Mismo proceso que min
+6. **Calcula Desviation avg_salary**: Mismo proceso que min
+7. **Calcula Desviation Range Salary**:
    - Desviación min: `|min_GPT - min_LLM|`
    - Desviación max: `|max_GPT - max_LLM|`
    - Promedio: `(desv_min + desv_max) / 2`
@@ -165,22 +165,22 @@ avg_salary (GPT): 25556
 
 **Razonamiento:**
 
-**Deviation min_salary:**
+**Desviation min_salary:**
 - Diferencia: 20000 - 18000 = +2000
 - Porcentaje: ((20000 - 18000) / 18000) × 100 = 11.11% → 11%
 - Resultado: `+2000 (+11%)`
 
-**Deviation max_salary:**
+**Desviation max_salary:**
 - Diferencia: 31111 - 28000 = +3111
 - Porcentaje: ((31111 - 28000) / 28000) × 100 = 11.11% → 11%
 - Resultado: `+3111 (+11%)`
 
-**Deviation avg_salary:**
+**Desviation avg_salary:**
 - Diferencia: 25556 - 23000 = +2556
 - Porcentaje: ((25556 - 23000) / 23000) × 100 = 11.11% → 11%
 - Resultado: `+2556 (+11%)`
 
-**Deviation Range Salary:**
+**Desviation Range Salary:**
 - Desviación min: |20000 - 18000| = 2000
 - Desviación max: |31111 - 28000| = 3111
 - Promedio: (2000 + 3111) / 2 = 2556
@@ -315,7 +315,7 @@ LOTE 1 DE 10
 2. **Orden de ejecución**: 
    - Primero: Extraer salarios con LLM local (columnas LLM)
    - Segundo: Completar con GPT (columnas GPT) usando prompt_maestro.md
-   - Tercero: Calcular desviaciones (columnas Deviation) usando este prompt
+   - Tercero: Calcular desviaciones (columnas Desviation) usando este prompt
 3. **Interpretación**: Desviaciones altas no implican error, solo diferencias de criterio entre modelos
 4. **Base de comparación**: Siempre se usa LLM como base (denominador) para porcentajes
 5. **Precisión matemática**: Todos los cálculos deben ser exactos, sin aproximaciones arbitrarias

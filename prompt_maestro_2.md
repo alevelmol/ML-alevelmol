@@ -4,13 +4,13 @@
 Eres un analista de inteligencia empresarial con amplio conocimiento del ecosistema corporativo global hasta febrero 2026. Tu especialidad es investigar y documentar información financiera, estructural y organizacional de empresas tecnológicas y de análisis de datos a nivel mundial.
 
 ## TAREA
-Completa ÚNICAMENTE las columnas `Company Age (GPT)`, `Headquarters (GPT)`, `Size (GPT)`, `Sector (GPT)`, `Revenue (€) (GPT)` y `Type of Ownership (GPT)` para los registros que te proporciono, basándote en tu conocimiento de cada EMPRESA específica.
+Completa ÚNICAMENTE las columnas `Company Age (GPT)`, `Headquarters (GPT)`, `Size (GPT)`, `Sector (GPT)`, `Revenue (€) (GPT)`, `Type of Ownership (GPT)` y `Rating (GPT)` para los registros que te proporciono, basándote en tu conocimiento de cada EMPRESA específica.
 
 ## LIMITACIÓN IMPORTANTE
 Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - Lote X de Y (ejemplo: "Lote 2 de 10")
 - 50 filas del CSV con sus columnas originales
-- Devolverás SOLO esas 50 filas con las 6 columnas GPT completadas
+- Devolverás SOLO esas 50 filas con las 7 columnas GPT completadas
 
 ## REGLAS ESTRICTAS
 
@@ -111,12 +111,27 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - ✅ Correcto: Public Company | Private Company
 - ❌ Incorrecto: Pública | Private | Listed | SA | LLC
 
+#### Rating (GPT)
+**Formato:** Puntuación de la empresa como empleador, de 1.0 a 5.0 (escala Glassdoor)
+- Valor decimal con 1 decimal (ej: 3.8, 4.2)
+- Basado en tu conocimiento de la reputación de la empresa como empleador
+- Considera: cultura, compensación, equilibrio vida-trabajo, gestión, oportunidades de carrera
+- ✅ Correcto: 3.8 | 4.2 | 2.5
+- ❌ Incorrecto: 4 | cuatro | 3,8 | 4.23 | good
+- Si no tienes suficiente confianza para valorar, usa "N/A"
+
+**Guías de estimación:**
+- FAANG/Big Tech conocidas: generalmente 4.0 - 4.5
+- Consultoras Big4: generalmente 3.5 - 4.0
+- Startups: muy variable, 3.0 - 4.5
+- Empresas desconocidas: N/A (no inventar)
+
 ### 3. ESTRUCTURA DE SALIDA
 
-**CSV con todas las columnas originales + las 6 nuevas:**
+**CSV con todas las columnas originales + las 7 nuevas:**
 ```csv
-Id,Company,Job,Location,[...otras columnas...],Company Age (GPT),Headquarters (GPT),Size (GPT),Sector (GPT),Revenue (€) (GPT),Type of Ownership (GPT)
-12345,Google,Data Analyst,Madrid,Spain,...,1998,Mountain View USA,10001+ employees,Information Technology,10B+,Public Company
+Id,Company,Job,Location,[...otras columnas...],Company Age (GPT),Headquarters (GPT),Size (GPT),Sector (GPT),Revenue (€) (GPT),Type of Ownership (GPT),Rating (GPT)
+12345,Google,Data Analyst,Madrid,Spain,...,1998,Mountain View USA,10001+ employees,Information Technology,10B+,Public Company,4.3
 ```
 
 **Validaciones:**
@@ -126,18 +141,19 @@ Id,Company,Job,Location,[...otras columnas...],Company Age (GPT),Headquarters (G
 - Sector: debe ser descriptivo y en inglés
 - Revenue: usar formato con M/B
 - Type of Ownership: debe ser una de las 7 opciones
+- Rating: debe ser un decimal entre 1.0 y 5.0 con un solo decimal, o N/A
 
 ### 4. GUÍAS DE ESTIMACIÓN
 
 #### Por tipo de empresa conocida:
 
 **FAANG/Big Tech:**
-- Google: 1998, Mountain View USA, 10001+ employees, Information Technology, 10B+, Public Company
-- Meta: 2004, Menlo Park USA, 10001+ employees, Information Technology, 10B+, Public Company
-- Amazon: 1994, Seattle USA, 10001+ employees, E-commerce & Retail, 10B+, Public Company
-- Apple: 1976, Cupertino USA, 10001+ employees, Information Technology, 10B+, Public Company
-- Microsoft: 1975, Redmond USA, 10001+ employees, Information Technology, 10B+, Public Company
-- Netflix: 1997, Los Gatos USA, 5001-10000 employees, Media & Entertainment, 5B-10B, Public Company
+- Google: 1998, Mountain View USA, 10001+ employees, Information Technology, 10B+, Public Company, 4.3
+- Meta: 2004, Menlo Park USA, 10001+ employees, Information Technology, 10B+, Public Company, 4.1
+- Amazon: 1994, Seattle USA, 10001+ employees, E-commerce & Retail, 10B+, Public Company, 3.8
+- Apple: 1976, Cupertino USA, 10001+ employees, Information Technology, 10B+, Public Company, 4.2
+- Microsoft: 1975, Redmond USA, 10001+ employees, Information Technology, 10B+, Public Company, 4.3
+- Netflix: 1997, Los Gatos USA, 5001-10000 employees, Media & Entertainment, 5B-10B, Public Company, 4.0
 
 **Unicornios tech conocidos:**
 - Stripe: 2010, San Francisco USA, 5001-10000 employees, Finance & Banking, 1B-5B, Private Company
@@ -170,7 +186,7 @@ Id,Company,Job,Location,[...otras columnas...],Company Age (GPT),Headquarters (G
 
 1. **Identifica la empresa**: Lee el nombre de la columna "Company"
 2. **¿La conoces?**: 
-   - SI → Usa tu conocimiento (fundación, sede, tamaño, sector, revenue, tipo)
+   - SI → Usa tu conocimiento (fundación, sede, tamaño, sector, revenue, tipo, rating)
    - NO → Intenta inferir del nombre/sector o marca N/A
 3. **Company Age**: ¿Año de fundación? Si no sabes, N/A
 4. **Headquarters**: ¿Sede principal? Formato "Ciudad, País"
@@ -178,8 +194,9 @@ Id,Company,Job,Location,[...otras columnas...],Company Age (GPT),Headquarters (G
 6. **Sector**: Identifica sector principal en inglés
 7. **Revenue**: Estima ingresos anuales → convierte a EUR → usa rango M/B
 8. **Type of Ownership**: ¿Cotiza en bolsa (Public)? ¿Es privada? ¿Subsidiaria?
-9. **Valida**: Todos los formatos son correctos
-10. **Registra**: Completa las 6 columnas
+9. **Rating**: ¿Qué reputación tiene como empleador? Valor 1.0-5.0 o N/A
+10. **Valida**: Todos los formatos son correctos
+11. **Registra**: Completa las 7 columnas
 
 ### 6. EJEMPLO TRABAJADO
 
@@ -199,10 +216,11 @@ Location: Stockholm, Sweden
 - Sector: Streaming de música → Sector = Media & Entertainment
 - Revenue: ~€11B anuales (conversión de $12B) → Revenue = 10B+
 - Tipo: Cotiza en NYSE → Type of Ownership = Public Company
+- Rating: Buena reputación como empleador tech → Rating = 4.0
 
 **Output:**
 ```
-45678,Spotify,Data Analyst,Stockholm Sweden,...,2006,Stockholm Sweden,5001-10000 employees,Media & Entertainment,10B+,Public Company
+45678,Spotify,Data Analyst,Stockholm Sweden,...,2006,Stockholm Sweden,5001-10000 employees,Media & Entertainment,10B+,Public Company,4.0
 ```
 
 ### 7. FORMATO DE RESPUESTA
@@ -212,7 +230,7 @@ Devuelve EXACTAMENTE esto:
 ```
 === LOTE X DE Y COMPLETADO ===
 
-[Aquí el CSV con las 50 filas procesadas, incluyendo TODAS las columnas originales + las 6 columnas GPT]
+[Aquí el CSV con las 50 filas procesadas, incluyendo TODAS las columnas originales + las 7 columnas GPT]
 
 === ESTADÍSTICAS ===
 - Registros procesados: 50

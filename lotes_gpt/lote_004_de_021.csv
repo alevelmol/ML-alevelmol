@@ -1,0 +1,5578 @@
+Id, Job, Description,Company,Location,Jornada,Remoto,Nivel,Funcion,Industria,Company Age (GPT),Headquarters (GPT),Size (GPT),Sector (GPT),Revenue (€) (GPT),Type of Ownership (GPT),Range Salary (LLM),Range Salary (GPT),Desviation Range Salary,Rating (GPT),min_salary (LLM),min_salary (GPT),Desviation min_salary,max_salary (LLM),max_salary (GPT),Desviation max_salary,avg_salary (LLM),avg_salary (GPT),Desviation avg_salary,python,excel,hadoop,spark,tableau,azure,sql,etl,snowflake,powerbi,aws,r,gcp,airflow,looker,formacion,familia,seguro,medico,guarderia,transporte,teletrabajo,curso,vehiculo,comedor
+li-4340394208,"Data Analyst Intern, Performance Media EMEA","What You'll Do:
+   
+
+  
+
+ As a member of our Performance Media Analytics team, you won't just analyse data; you'll be the cornerstone that connects groundbreaking ideas with real\-world business applications. Here, your expertise will not only shape solutions but also empower our clients and commercial teams to make impactful decisions:
+   
+
+  
+
+* Client insights: you will analyze complex data from multiple sources to understand the performance of our advertisers campaigns and generate innovative and impactful insights
+* Data\-Driven Innovation: Leverage cutting\-edge tech like Hadoop, Vertica, Tableau, Python, and SQL to transform complex business challenges into groundbreaking solutions.
+* Reporting tools and metrics: you will develop and scale reports and metrics that will present actionable insights to teams across the business and strategic leadership teams
+* Tech Playground: Immerse yourself in an environment where experimenting with advanced analytics tools isn't just encouraged, it's part of your daily work.
+* Collaborative projects: you will work on ad hoc projects with different teams to automate analyses globally, improve our internal processes and our way of working and scale knowledge across the company.
+
+
+ Who You Are:
+   
+
+  
+
+* A problem\-solver with a passion for analytics and a logical approach to challenges.
+* Interested in solving data problems using Python \& SQL, and enthusiastic about automating and scaling solutions.
+* Business\-minded with a goal to turn data insights into actionable strategies.
+* Team player who thrives in a collaborative, inclusive, and vibrant workspace.
+* Fluent in English and skilled at simplifying complex concepts for diverse audiences.
+
+
+ We acknowledge that many candidates may not meet every single role requirement listed above. If your experience looks a little different from our requirements but you believe that you can still bring value to the role, we’d love to see your application!
+   
+
+  
+
+ Who We Are:
+   
+
+  
+
+ Criteo is a leader in commerce media, helping brands, agencies, and publishers create meaningful consumer connections through AI\-powered advertising solutions. We’re shaping a more open and sustainable digital future for advertising.
+   
+
+  
+
+ At Criteo, our culture is as unique as it is diverse. From our offices across the globe or from the comfort of home, our 3,600 Criteos collaborate together to build an open, impactful, and forward\-thinking environment.
+   
+
+  
+
+ We foster a workplace where everyone is valued, and employment decisions are based solely on skills, qualifications, and business needs—never on non\-job\-related factors or legally protected characteristics.
+   
+
+  
+
+ What We Offer:
+   
+
+  
+
+ 🏢 Ways of working – Our hybrid model blends home with in\-office experiences, making space for both.
+   
+
+  
+
+ 📈 Grow with us – Learning, mentorship \& career development programs.
+   
+
+  
+
+ 💪 Your wellbeing matters – Health benefits, wellness perks \& mental health support.
+   
+
+  
+
+ 🤝 A team that cares – Diverse, inclusive, and globally connected.
+   
+
+  
+
+ 💸 Fair pay \& perks – Attractive salary, with performance\-based rewards and family\-friendly policies, plus the potential for equity depending on role and level.
+   
+
+  
+
+ Additional benefits may vary depending on the country where you work and the nature of your employment with Criteo.",Criteo,"Barcelona, Catalonia, Spain",internship,False,internship,Information Technology,Advertising Services,2005.0,"Paris, France",1001-5000 employees,Information Technology,1B-5B,Public Company,22.500€ - 28.000€,12.000€ - 18.000€,,3.9,22500.0,12000.0,,28000.0,18000.0,,25250.0,15000.0,,1,1,1,1,1,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,1,0
+li-4340344706,Data Engineer,"El futuro se construye con talento, pasión e innovación. 🚀 En Paradigma, sabemos que la tecnología es la clave para transformar el mundo, pero son las personas quienes hacen la diferencia.
+ 
+
+
+
+  
+
+
+
+
+
+ 🔎 Estamos buscando un perfi
+ **l Data Engineer** 
+ con experiencia en
+ **AWS** 
+ para incorporarse en el equipo de ingestas.
+ 
+
+
+
+  
+
+
+
+
+
+ 📌Requisitos necesarios:
+ 
+
+
+* Experiencia sólida en desarrollo y scripting con Python.
+* Dominio en el uso de PySpark y Spark para el procesamiento de datos.
+* Experiencia con Apache Airflow para la orquestación de flujos de trabajo.
+* Conocimiento avanzado en AWS, incluyendo servicios como S3, Redshift, EMR, y Lambda.
+* Gestión de datalake basado en Apache Iceberg.
+* Experiencia con Snowflake.
+* Conocimiento en el uso de SQL para consultas y optimización de bases de datos.
+* Conocimiento en Git para control de versiones y colaboración en proyectos.
+
+
+
+  
+
+
+
+
+
+ 📌Responsabilidades principales:
+ 
+
+
+* Diseñar, construir y mantener pipelines de datos escalables y eficientes.
+* Implementar y optimizar flujos de trabajo de datos utilizando Apache Airflow.
+* Desarrollar y gestionar scripts y aplicaciones de datos en Python y PySpark.
+* Colaborar con equipos multifuncionales para asegurar la calidad y disponibilidad de los datos.
+* Gestionar infraestructuras de datos en la nube utilizando AWS.
+* Realizar consultas y optimizaciones avanzadas en bases de datos SQL.
+
+
+
+  
+
+
+
+
+
+**💡 ¿Qué encontrarás en Paradigma?** 
+
+
+
+
+ ✅
+ **Flexibilidad real:** 
+ Conciliación entre vida personal y laboral con horarios adaptables.
+ 
+
+
+
+ ✅
+ **Innovación:** 
+ Proyectos retadores con tecnologías de vanguardia.
+ 
+
+
+
+ ✅
+ **El dominio técnico** 
+ son parte de nuestra identidad.
+ 
+
+
+
+ ✅
+ **Formación continua:** 
+ Cursos, meetups, clases de inglés, ayudas para formación y eventos.
+ 
+
+
+
+ ✅
+ **Beneficios sociales:** 
+ Seguro médico 100% cubierto.
+ 
+
+
+
+ 🔗 Conócenos mejor aquí: YouTube Paradigma Digital
+ 
+
+
+
+  
+
+
+
+
+
+**🌍 Nuestro compromiso con la diversidad e inclusión:** 
+
+
+
+
+ En Paradigma, la igualdad es clave. Creamos un entorno donde todas las personas son bienvenidas, independientemente de género, edad, religión, orientación sexual o cualquier otra condición. Trabajamos para garantizar la igualdad salarial y de oportunidades.
+ 
+
+
+
+ Se valorará certificado de discapacidad.
+ 
+
+
+
+  
+
+
+
+
+
+**En Paradigma, creamos el cambio. ¿Te sumas?**",Paradigma Digital,,fulltime,False,not applicable,Information Technology,IT Services and IT Consulting,2006.0,"Madrid, Spain",201-500 employees,Information Technology,10M-50M,Private Company,70.000€ - 110.000€,45.000€ - 65.000€,,3.5,70000.0,45000.0,,110000.0,65000.0,,90000.0,55000.0,,1,0,0,1,0,0,1,0,1,0,1,0,0,1,0,1,0,1,1,0,0,0,0,0,0
+li-4316500183,Junior Data Analyst,"En BETWEEN te ofrecemos las oportunidades que necesitas para alcanzar tus objetivos profesionales. Si quieres desarrollar tus capacidades en IT e Ingeniería ¡este es tu próximo destino!
+   
+
+  
+
+ Damos soporte en una gran variedad de áreas como Firmware, Software, BI, Diseño, Project Management y muchas más. Además, desarrollamos soluciones tecnológicas a medida desde nuestros BETWEEN Labs.
+   
+
+  
+
+ Estamos buscando un
+ **Junior Data Analyst** 
+ para ampliar uno de nuestros equipos en
+ **Barcelona.**
+****Funciones:****
+* Mantenimiento de bases de datos (SQL Server y Azure SQL, SSAS) garantizando su integridad, disponibilidad y seguridad.
+* Desarrollar, mantener reportes y dashboards interactivos en Power BI para la monitorización de KPIs y métricas de negocio.
+* Scripts con Python.
+* Procesos ETL
+* Diseño de informes.
+* Análisis de datos para identificar tendencias de mercado, diseño y despliegue de sistemas de información que faciliten la toma de decisiones en áreas clave del negocio (Revenue Management, Marketing, Operaciones, etc.).
+
+
+****Requisitos:****
+* Graduado universitario en campos tecnológicos y TI.
+* Cursos y/o formación complementaria en SQL y programación
+* Experiencia mínima de 1 año en posición similar.
+* Experiencia en Power BI y SQL.
+* Conocimientos sólidos en SQL Server y Azure SQL.
+* Conocimientos comprobables con herramientas del entorno Microsoft Fabric / Microsoft Power Platform.
+
+
+****Beneficios:****
+* Seguro médico con Sanitas.
+* Oportunidades de formación continua: Idiomas, Certificaciones, Bootcamps y mucho más.
+* Participación en multitud de eventos: BETWEEN Night, Torneo de Padel, Black Mamba Race y mucho más.
+* Retribución flexible (restaurant, transporte, guardería).
+
+
+**Requisitos:**
+**Requisitos:**
+* Graduado universitario en Ingeniería Informática
+* Experiencia mínima de 1 año en posición similar.
+* Experiencia en Power BI, SQL, Python
+* Conocimientos sólidos en SQL Server y Azure SQL.
+* Conocimientos comprobables con herramientas del entorno Microsoft Fabric / Microsoft Power Platform.
+
+
+****Se Valorará:****
+* Muy valorable aportar nivel avanzado de inglés
+* Experiencia con MS Fabric.",Between Technology,"Barcelona, Catalonia, Spain",fulltime,False,not applicable,Information Technology,IT Services and IT Consulting,2005.0,"Barcelona, Spain",501-1000 employees,Information Technology,10M-50M,Private Company,35.000€ - 45.000€,22.000€ - 28.000€,,3.3,35000.0,22000.0,,45000.0,28000.0,,40000.0,25000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+li-3895052192,Work with us!,"En CT estamos en búsqueda constante de nuevos talentos para incorporarlos a nuestros equipos. Si estás interesado en formar parte de CT, te apasiona la tecnología y disfrutas aprendiendo, permítenos conocerte.
+   
+
+  
+
+ En CT buscamos personas con vocación, iniciativa y proactividad. Favorecemos la autonomía y el aprendizaje porque somos ingenieros y no vigilantes de lo que haces, de cómo lo haces o de para qué lo haces.
+   
+
+  
+
+ Es importante que seas íntegro, honesto y transparente en el trato con clientes, proveedores y compañeros de trabajo. Valoramos los perfiles receptivos a nuevas experiencias, ideas y métodos que consideran el esfuerzo el principal motor de crecimiento personal.
+   
+
+  
+
+ Los perfiles que buscamos son ingenieros aeronáuticos, industriales, informáticos, de telecomunicaciones, navales o eléctricos con o sin experiencia previa (recuerda que valoramos la vocación y el aprendizaje). El inglés resulta imprescindible para participar en los proyectos. Conocimientos de francés y alemán también te abrirán las puertas para ser parte del equipo de CT. Trabajamos en proyectos nacionales e internacionales por lo que, a veces, se requiere viajar y trabajar en entornos multiculturales.
+   
+
+  
+
+ Talento \+ Ganas \+ Integridad son los vértices que encajan en nuestra filosofía de empresa. Si estás de acuerdo con nuestros valores, no lo dudes y envíanos tu CV inscribiéndote en esta oferta.
+   
+
+  
+
+* Deseable formación de Ingenieria en las ramas aeroespacial, aeronáutica, industrial, mecánica, electrónica, electricidad, diseño industrial o naval
+* Si no tienes formación en Ingeniería, también estamos interesados en conocerte, valoramos otros perfiles con formación FP.",THE CT ENGINEERING GROUP,"Madrid, Community of Madrid, Spain",fulltime,False,entry level,Other,IT Services and IT Consulting,2004.0,"Madrid, Spain",1001-5000 employees,Consulting & Professional Services,50M-100M,Private Company,45.000 - 65.000€,22.000€ - 30.000€,,3.3,45000.0,22000.0,,65000.0,30000.0,,55000.0,26000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,1,0
+li-4347853604,Data Analyst,"🚀
+ **Capitole sigue creciendo… y queremos hacerlo contigo!** 
+
+
+
+
+  
+
+
+
+
+
+ Si te apasiona el mundo del dato y te motiva trabajar en un entorno industrial con impacto real en las operaciones del día a día, esta oportunidad es para ti.
+ 
+
+
+
+  
+
+
+
+
+
+ 🔍
+ **Buscamos un/a Data Analyst con \+4 años de experiencia** 
+ para un proyecto estratégico en uno de nuestros clientes del sector industrial. Tu rol será clave para impulsar la digitalización y la toma de decisiones basadas en datos dentro de todas las plantas del cliente.
+ 
+
+
+
+  
+
+
+
+
+
+ 🧠
+ **¿Qué esperamos de ti?** 
+
+
+
+* Experiencia en proyectos de datos en sector industrial (ideal, no excluyente).
+* Capacidad para tratar con usuario final y entender necesidades del negocio.
+* Dominio de
+ **Python** 
+ y
+ **SQL** 
+ .
+* Inglés técnico (leer/escribir).
+* Autonomía, proactividad, organización y muy buenas habilidades comunicativas.
+
+
+
+  
+
+
+
+
+
+ 📌
+ **Semipresencial** 
+ – 2 días/semana en
+ **oficina de cliente a las afueras de Barcelona** 
+ y 3 días desde casa.
+ 
+
+
+
+  
+
+
+
+
+
+**Por qué CAPITOLE?** 
+
+
+
+
+  
+
+
+
+
+* **Presupuesto de** 
+**formación de €1\.200** 
+ para que lo gastes en lo que desees (eventos de tecnología, libros, cursos, certificaciones, ¡lo que quieras!). 📚
+* Reuniones mensuales con tu equipo para asegurar una retroalimentación continua. 🔄
+* **Seguro médico privado** 
+ cubierto en su totalidad por Capitole. 🏥
+* **Compensación flexible** 
+ (vales de restaurante, transporte y/o guardería). 🍽️🚇
+* Acceso a
+ **Wellhub.** 
+ 🏋️ ♀️
+
+
+
+  
+
+
+
+
+
+ Quiénes somos 👇
+ 
+
+
+
+
+ Capitole Consulting
+ 
+
+
+
+
+  
+
+
+
+
+
+ Mira lo que la gente dice de nosotros 👇
+ 
+
+
+
+
+ Glassdoor Reviews
+ 
+
+
+
+
+  
+
+
+
+
+
+*El empleado se adherirá a las políticas de seguridad de la información:* 
+
+
+
+
+*\- Tendrá acceso a información confidencial relacionada con Capitole y el proyecto en el que esté trabajando.* 
+
+
+
+
+*\- Tendrá que cumplir con las políticas de seguridad y políticas internas de la empresa y del cliente.* 
+
+
+
+
+*\- Tendrá que firmar un acuerdo de confidencialidad.*",Capitole,,fulltime,False,mid-senior level,Analyst,IT Services and IT Consulting,2011.0,"Madrid, Spain",201-500 employees,Information Technology,10M-50M,Private Company,35.000€ - 55.000€,35.000€ - 50.000€,,3.4,35000.0,35000.0,,55000.0,50000.0,,45000.0,42500.0,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+li-4339421152,Experto/a en Analítica & Datos (Clientes),"Más sobre esta oportunidad
+   
+
+  
+
+ ¡Dale un cambio a tu vida y sigue desarrollando tu carrera profesional en MAPFRE en nuestras Áreas Corporativas! Formarás parte de un entorno internacional y que se encuentra muy cerca de la estrategia de la compañía. Aquí podrás participar en el diseño e implantación de proyectos a nivel global, con un gran impacto en los países con los que colaboramos... ¿estás list@?
+   
+
+  
+
+  
+
+* Ubicación: Majadahonda , Madrid
+* Departamento: Área Corporativa de Negocio \- Dirección Corporativa de Clientes
+
+
+ ¿Qué realizarás en esta posición?
+   
+
+  
+
+  
+
+* Arquitectura de Clientes: contribuir a la implantación de la arquitectura de referencia, que sustenta la visión 360º, apoyando a los países en la personalización de la relación con los clientes.
+* Gobierno de Datos: supervisar la calidad y gobernanza de los datos de clientes, garantizando su uso efectivo para la toma de decisiones estratégicas e impacto en negocio.
+* Innovación Analítica: Favorecer el uso de los datos para la construcción de modelos analíticos avanzados aplicados al cliente final, así como su activación a través de Casos de Uso, incluyendo el desarrollo de técnicas de Inteligencia Artificial para la predicción de tendencias, segmentación y personalización de la relación con el cliente.
+* Monitoreo y Reporte: analizar indicadores clave de clientes, identificando oportunidades de mejora y contribuyendo a la evaluación del impacto de las estrategias implementadas, así como definir áreas de mejora.
+* Colaboración Global: proporcionar asesoramiento experto a equipos multidisciplinares en los países, apoyando la implementación de soluciones y planes de acción basados en necesidades específicas del negocio.
+* Conocimiento Estratégico: aportar experertise en iniciativas globales orientadas al conocimiento del cliente, asegurando la coherencia con las directrices corporativas y su cumplimiento en los países.
+
+
+ ¿Qué perfil estamos buscando?
+   
+
+  
+
+  
+
+* Formación: Universitaria Superior con formación complementaria certificada en Data, Analítica, soluciones BI, Inteligencia Artificial.
+* Inglés: C1 (requerimiento mínimo imprescindible).
+* Experiencia: al menos de 3 años trabajando en diversas tipologías de proyectos de gobierno de datos, modelos analíticos. Experiencia en gestión de proyectos transversales y coordinación de equipos multidisciplinares (países/unidades, corporativos, negocio, tecnología, …), así como experiencia demostrada en planificación y ejecución de estrategias en ámbito corporativo.
+
+
+* Conocimientos:
++ Conocimiento de arquitecturas de Datos.
++ Conocimiento de lenguajes de programación: Python, R, SQL, etc.
++ Conocimiento en uso de herramientas de visualización de información (p.e. PowerBI)
++ Conocimiento de metodologías de gestión y tratamiento de Datos, así como de su utilización práctica en ejecución de proyectos.
++ Conocimientos de metodologías de gestión de proyectos.
++ Conocimiento de estrategias de relación con clientes.
+
+
+* Habilidades:
++ Dotes de comunicación.
++ Perfil muy colaborativo, con capacidad para desarrollar relaciones de trabajo cooperativas y constructivas.
++ Disponer de iniciativa, con capacidad de actuar y proponer mejoras de forma ágil y autónoma.
++ Flexibilidad para desenvolverse en entornos de trabajo heterogéneos y dinámicos, ajustándose a cambios en prioridades y contextos.
++ Pensamiento crítico y capacidad para tomar decisiones basadas en datos.
+
+
+ ¿Qué te ofrecemos?
+   
+
+  
+
+  
+
+* Un horario flexible y 124 horas de teletrabajo por trimestre, para que lo adaptes a tus necesidades. Además, tenemos jornada intensiva de verano del 15 de junio al 15 de septiembre.
+* 25 días de vacaciones al año \+ 28 horas anuales para asuntos propios \+ 3 días recuperables en Semana Santa. Adicionalmente, no trabajamos el 24, 31 de diciembre y 05 de enero.
+* Un programa de retribución flexible muy completo en el que tendrás: seguro médico, un plan de pensiones atractivo, seguro de vida y de ahorro, compensación de comida, plan de acciones, cheques guardería, descuentos para empleados, entre otros.
+* Si vives en la ciudad de Madrid, tendrás disponible una ruta de autobuses para llegar a la oficina. Y si te mueves en coche, tenemos parking para ti.
+* Descuentos en los productos y servicios que nuestra entidad comercializa.
+* Serás el protagonista de tu ruta de aprendizaje, por lo que contarás con recursos para seguir impulsando tu conocimiento técnico. Además, contarás con 1\.100€ anuales para que puedas ampliar aún más tu expertise con formación propuesta por ti.
+* Gimnasio en la oficina, club de runners, así como clases de Pilates, Yoga y Zumba.
+* Podrás participar en nuestro programa de voluntariado, así como en toda la oferta cultural que tenemos.
+* ¡Un lugar increíble para trabajar! Somos una empresa certificada por Top Employer como una de las mejores empresas empleadoras en España.",MAPFRE,"Majadahonda, Community of Madrid, Spain",fulltime,False,mid-senior level,Other,Insurance,1933.0,"Madrid, Spain",10001+ employees,Finance & Banking,10B+,Public Company,50.000€ - 80.000€,42.000€ - 60.000€,,3.6,50000.0,42000.0,,80000.0,60000.0,,65000.0,51000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,1,1,1,0,1,1
+li-4260390152,Operations Analyst,"Hey there!
+   
+
+  
+
+ We’re Fever, the world’s leading tech platform for culture and live entertainment,
+   
+
+  
+
+ Our mission? To democratize access to culture and entertainment. With our proprietary cutting\-edge technology and data\-driven approach, we’re revolutionizing the way people engage with live entertainment.
+   
+
+  
+
+ Every month, our platform inspires over 300 million people in \+40 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences.
+   
+
+  
+
+ Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award\-winning experiences, and are backed by several leading global investors! Impressive, right?
+   
+
+  
+
+ To achieve our mission, we are looking for bar\-raisers with a hands\-on mindset who are eager to help shape the future of entertainment!
+   
+
+  
+
+ Ready to be part of the experience?
+   
+
+  
+
+ Now, let’s discuss this role and what you will do to help achieve Fever’s mission.
+   
+
+  
+
+**About the Team:**
+ Having many products and countries, we need to make sure everything runs smoothly. As the Operations team, our goal is to help Fever grow, increasing the efficiency in our ways of working and maintaining a best\-in\-class experience for all our stakeholders. We love testing, launching and executing new projects, and supervise all Operations related topics, from events execution, user and partner operations to all processes and tools.
+   
+
+  
+
+ We are looking for an Operations Analyst who loves to improve efficiency in everything and always finds the way to get things done!
+   
+
+  
+
+ This cross\-functional role will allow you to interact with numerous areas of the business, understanding their needs and ways of working and giving you the opportunity to learn about how Fever works!.
+   
+
+  
+
+**About the Role:**
+* Participate in different company\-wide projects focused on improving a specific area of the business.
+* Have the opportunity to lead a project with the support of senior members of your team, ensuring it reaches the defined goals, objectives, and timelines.
+* Lead the necessary analysis for the completion of multiple projects, identifying the best solutions in each scenario taking into account different factors such as client satisfaction, cost control and profitability
+* Lead projects that involve coordination with suppliers, carriers, and internal teams to ensure smooth operations
+* Identify areas of improvement and work on the continuous improvement strategy and processes across all areas of the business, specially in logistics and operations areas
+* Collaborate with key stakeholders to identify project requirements, scope, and deliverables
+
+
+**About You:**
+* You have 1–2 years of relevant experience (e.g., consulting, operations or tech related)
+* You have a Bachelor’s degree in Engineering, Business Administration, Data Analytics or related fields.
+* You are fluent in Spanish and English.
+* You have experience in Excel/Google Sheets, SQL, and data visualization.
+* Having previous experience in logistics, operations, or distribution is highly valued
+* Having previous experience in preparing operational reports and logistics KPIs is highly valued
+* Having experience with ERP systems or logistics management software is highly valued
+* You embrace change and you create it! We are a fast\-growing company and we want you to help us to adapt to these changes.
+* You have a strong analytical and problem\-solving skills, with the ability to make data\-driven decisions
+* You have excellent interpersonal and communication skills.
+
+
+**Benefits \& Perks:**
+* Attractive compensation package consisting of base salary and the potential to earn a significant bonus for top performance
+* Opportunity to have a real impact in a high\-growth global category leader
+* 40% discount on all Fever events and experiences
+* Work in a location in the heart of Madrid
+* Home\-office friendly
+* Health insurance
+* Gympass membership
+* English Lessons
+* Other benefits such as Flexible remuneration with a 100% tax exemption through Cobee and the possibility to receive in advance part of your salary by Payflow.
+* Responsibility from day one and professional and personal growth
+* Great work environment with a young, international team of talented people to work with!
+
+
+ Thank you for considering joining Fever. We cannot wait to learn more about you!
+   
+
+  
+
+ If you want to learn more about us: Fever's Blog \| Tech.Eu \|TechCrunch
+   
+
+  
+
+ Fever is committed to creating an inclusive and diverse workspace where everyone's background and ideas count. Our main goal is to find the best possible talent regardless of place of birth, racial or ethnic origin, gender, gender identity, religion, opinion, sexual orientation, disability, pregnancy, marital status, age or caring responsibilities. We encourage everyone to apply!
+   
+
+  
+
+ If you require any kind of accommodation during the selection process please contact our Talent team so we can help you by providing a welcoming and seamless journey.
+   
+
+  
+
+ If you want to know more about how Fever processes your personal data, click here Fever \- Candidate Privacy Notice",Fever,"Madrid, Community of Madrid, Spain",fulltime,False,entry level,Management and Manufacturing,Software Development,2014.0,"Madrid, Spain",1001-5000 employees,Media & Entertainment,100M-500M,Private Company,30.000 - 45.000€,25.000€ - 35.000€,,3.8,30000.0,25000.0,,45000.0,35000.0,,37500.0,30000.0,,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,1,1
+li-4339309427,Data Engineer,"**Data Engineer \| Matter**
+**About The Role**
+ We are seeking an experienced
+ **Senior Data Engineer** 
+ . You’ll work closely with our CTO, CPO, and product teams to architect, build, and deliver robust data pipelines and transformations for our always\-on AI platform. Success in this role will have a direct, measurable impact on business outcomes and future product velocity.
+   
+
+  
+
+**Key Responsibilities**
+* Architect, build, and optimize scalable end\-to\-end data pipelines using dbt and our stack (Python microservices, Postgres, BigQuery, and GCP).
+* Design, implement, and maintain ETL/ELT processes to ingest, clean, and transform large datasets from a variety of sources.
+* Collaborate with product and engineering to define data requirements for new product features and analytics initiatives.
+* Manage our data pipeline by onboarding new clients, loading their data, and applying all required formulas.
+* Maintain and troubleshoot workflows by fixing broken formulas, adding new services, and ensuring reliable, high\-throughput performance.
+* Ensure data reliability, integrity, and security at scale.
+* Troubleshoot, performance\-tune, and document all pipelines and data workflows for smooth handoff.
+
+
+**About You**
+* 5\+ years of hands\-on experience building production\-grade data pipelines, ETL/ELT workflows, and transformed datasets at scale.
+* Expert\-level Python; strong experience with dbt, Postgres, BigQuery, and core GCP data services (e.g., Dataflow, Pub/Sub, Storage, Composer).
+* Demonstrated experience architecting, optimizing, and troubleshooting cloud\-based data infrastructure.
+* Familiarity with analytics, BI tools, and data visualization platforms is a plus.
+* Startup or contract/consulting experience strongly preferred; you move quickly and commit to clear deliverables and deadlines.
+* Excellent communication skills: you read requirements carefully, keep stakeholders looped in, and document as you go. You can boil down complex tasks into plain english for non\-data engineers to understand.
+* Low\-ego, high\-ownership, and passionate about building product\-focused solutions.",Darkroom,"Madrid, Community of Madrid, Spain",fulltime,False,mid-senior level,Information Technology,Advertising Services,2020.0,"New York, USA",51-200 employees,Media & Entertainment,10M-50M,Private Company,95.000€ - 130.000€,55.000€ - 80.000€,,N/A,95000.0,55000.0,,130000.0,80000.0,,112500.0,67500.0,,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+li-4347952708,PL/SQL,"En OPTIMISSA tenemos claro que el éxito de nuestros proyectos se debe a las personas que forman nuestro equipo. Por eso, si tienes experiencia con
+ **PL/SQL** 
+ nos comprometemos a impulsar tu talento, satisfacer tus expectativas laborales y hacerte sentir como en casa. ¿Quieres construir hoy el mundo de mañana? ¡Sigue leyendo!
+ 
+
+
+
+  
+
+
+
+
+
+ ¿Qué buscamos?
+ 
+
+
+* Experiencia trabajando con PL/SQL de unos 5 años.
+* Conocimientos en Oracle y SQLServer
+* Desarrollo de consultas, funciones, procedimientos almacenados, paquetes y triggers en Oracle.
+* Capacidad para desarrollar las tablas y demás elementos necesarios para la creación de un proyecto desde 0\.
+* Conocimientos en Visual Studio, especialmente en integration services SSIS, para desarrollar paquetes de tipo ETL, donde se obtengan los datos de un origen y se vuelquen los mismos a Oracle.
+* Análisis de consultas de base de datos para detectar incidencias.
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ ¿Qué podemos ofrecerte?
+ 
+
+
+* Modalidad híbrida en Madrid.
+* Formar parte de una gran empresa competitiva y en continuo crecimiento.
+* Integración en un equipo de profesionales altamente cualificado, con un buen clima laboral, innovador y dinámico.
+* Formación especializada y desarrollo profesional continuo.
+* Beneficios sociales y plan de compensación flexible.
+* Retribución competitiva.
+
+
+
+  
+
+
+
+
+
+ ¿Quiénes somos?
+ 
+
+
+
+  
+
+
+
+
+
+ Somos un equipo. Formamos parte de ALTEN, una multinacional europea especializada en proporcionar servicios de consultoría, tecnología de la información y servicios de ingeniería a las principales compañías del mercado español.
+ 
+
+
+
+  
+
+
+
+
+
+ Si te gustan las cifras, te diremos que en España tenemos una facturación de 337 millones de euros, 10 sedes y un equipo formado por 5\.500 personas.
+ 
+
+
+
+  
+
+
+
+
+
+ Además, nos enorgullecemos de ofrecer igualdad de oportunidades con independencia de género, edad, diversidad de capacidades o país de origen. Nuestro compromiso está con el talento y con las personas que lo tienen.
+ 
+
+
+
+  
+
+
+
+
+
+ Si crees que eres talento, ¡apúntate!",Optimissa,"Madrid, Community of Madrid, Spain",fulltime,False,mid-senior level,Information Technology,IT Services and IT Consulting,N/A,"Madrid, Spain",201-500 employees,Information Technology,10M-50M,Private Company,40.000€ - 70.000€,35.000€ - 48.000€,,N/A,40000.0,35000.0,,70000.0,48000.0,,55000.0,41500.0,,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,1,0,0,1,0,1,1
+li-4347729257,Data Analyst - Analista de Datos,"**¿Quiénes somos?**
+ Somos una empresa Top Employer, con un equipo de más de 20\.000 personas que operamos en diversos países y compartimos un propósito común: construir una movilidad sostenible, multimodal y conectada.
+   
+
+  
+
+ Llevamos más de 100 años movilizando personas, implantando los más altos niveles de seguridad y excelencia en lo que hacemos. Respetamos el medio ambiente y cuidamos de las personas que forman parte de nuestra empresa.
+   
+
+  
+
+ Nos mueve la innovación, la sostenibilidad y la búsqueda de nuevas formas de hacer las cosas.
+   
+
+  
+
+ Actualmente, nos encontramos en una fase de expansión y de diversificación, habiendo incluido en nuestro portfolio de activos diferentes opciones de movilidad y/o afines a la misma: ambulancias, áreas de servicio, transporte de mercancías por ferrocarril, etc.
+   
+
+  
+
+ Creemos firmemente que contar con un equipo diverso e inclusivo es clave para lograr nuestro éxito y ofrecer un servicio de calidad. Si quieres unirte a una compañía que valora las diferencias, ¡te estamos buscando!
+   
+
+  
+
+**¿Cómo sería tu día a día?**
+* Diseñar, elaborar y mantener dashboards para las diferentes áreas de la compañía, atendiendo además las solicitudes de información y análisis.
+* Realizar el análisis y seguimiento diario de KPI’s de Customer Experience en todos los negocios y servicios.
+* Analizar tendencias, correlaciones y patrones a partir de las distintas fuentes de datos disponibles, relacionándolas con otras fuentes internas y aplicando diversas técnicas (correlaciones, regresión, análisis de escenarios, análisis de sentimiento, etc.).
+* Colaborar en el diseño, elaboración y difusión de estudios y análisis relacionados con la experiencia de cliente.
+* Definir requisitos técnicos para la implantación de nuevos sistemas de medición de experiencia de cliente y calidad del servicio.
+* Dar apoyo a proyectos de transformación digital relacionados con el almacenamiento, manejo, análisis y reporte de indicadores de experiencia de cliente, en colaboración con los equipos de BI, IT y CRM.
+* Interactuar con consultoras y proveedores externos para proyectos analíticos y de IA.
+* Participar en proyectos internos de mejora del servicio ofrecido al cliente.
+
+
+**¿Qué te ofrecemos?**
+* Contrato indefinido.
+* Horario de trabajo flexible y 1 día de teletrabajo \+ 1 extra al mes.
+* Descuentos de staff para viajar en ALSA y en compañías colaboradoras.
+* Programas de desarrollo profesional.
+* Movilidad geográfica internacional dentro del grupo.
+* Remuneración flexible: tickets restaurante, abono transporte, seguro de salud y cheques guardería.
+* Programa Alsalud y acceso a una amplia red de gimnasios.
+* Posibilidad de participar en nuestro programa de voluntariado.
+* Trabajar en nuestras oficinas de invocaicón en Gijon.
+* Y por último… ¡café y fruta gratis!
+
+
+**¿Qué necesitamos de ti?**
+ Mentalidad analítica y orientación al cliente, con pasión por entender el “por qué”. Curiosidad, creatividad e innovación, trabajando con precisión incluso en plazos ajustados. Proactividad, mejora continua y excelentes habilidades comunicativas y organizativas.
+   
+
+  
+
+* 2 años de experiencia previa como Data Analyst.
+* Titulación en Investigación de Mercados, ADE, Estadística, Marketing o similar, con formación o experiencia demostrable en análisis de datos.
+* Nivel de inglés mínimo B2\.
+* Manejo de herramientas de visualización (Tableau, Power BI), Python, SQL y alto dominio de Excel.
+* Nivel de inglés mínimo B2\.
+* Valorable experiencia con APIs y webscraping.
+* Valorable conocimiento en modelos de IA.
+
+
+**Nuestro compromiso con la igualdad de oportunidades**
+ En Alsa apostamos por la diversidad y la igualdad de oportunidades. Estamos comprometidos con la creación de un entorno inclusivo donde cada persona, independientemente de su nacionalidad, cultura, género, identidad de género, edad, orientación sexual, discapacidad o cualquier otra condición personal, tenga las mismas oportunidades para desarrollar todo su potencial.
+   
+
+  
+
+ Por eso, tomamos nuestras decisiones de contratación basándonos en tu perfil, conocimientos, experiencia y talento, porque valoramos tu pasión por aportar y mejorar con nosotros el futuro de la movilidad sostenible. Además, garantizamos un proceso de selección justo y accesible. Si tienes una discapacidad o necesitas alguna adaptación durante el proceso de selección o incorporación, no dudes en comunicárnoslo.
+   
+
+  
+
+ Continúa tu camino con nosotros/as. ¿Te subes?
+   
+
+  
+
+**\#HastaDondeTúQuieras \#TalentoAlsa**",Alsa,,fulltime,False,entry level,Information Technology,Ground Passenger Transportation,1923,"Madrid, Spain",5001-10000 employees,Transportation & Logistics,500M-1B,Subsidiary,30.000€ - 50.000€,26.000€ - 35.000€,,3.3,30000.0,26000.0,,50000.0,35000.0,,40000.0,30500.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,1,1,1,0,1,1
+li-4347748778,Senior Product Data Analyst,"Booksy connects beauty, wellness and health professionals with local customers, powering millions of appointments annually. As a Booksy employee, you'll join a team of 800\+ around the world building the fastest growing appointments marketplace. Regardless of the position you hold, you'll make a direct impact every day helping our providers grow their businesses and build loyal client relationships in their communities.
+   
+
+  
+
+ Working in a rapidly growing, ever\-changing scale\-up comes with its own set of opportunities and challenges. If you prefer a stable environment, with clear processes and structures then, we've got to be honest, you won't always find that here. However, if you enjoy inventively solving problems with others, helping create clarity when things get confusing, and prioritising your own path within ambiguity, then the chances are that you'll love the opportunities available to grow your career at Booksy.
+   
+
+  
+
+ Our Vision
+   
+
+  
+
+ Be the destination for scheduling, empowering service providers to thrive and consumers to discover and book services.
+   
+
+  
+
+ Our Values
+   
+
+  
+
+* People first: We empower and elevate the service provider, the consumer, and their communities
+* Act like an owner: We take responsibility for our actions and their results
+* Work as a team: We collaborate and care about the success of our team and others
+* Shoot for the moon: We have ambitious goals and overcome obstacles with tenacity.
+
+
+ Interested in joining us?
+   
+
+  
+
+ Due to our explosive growth and global expansion, we are looking for an experienced Senior Product Data Analyst, who has strong numerical and analytical skills, but also an understanding of business metrics and a commercial mindset. At this position, you will analyze millions of transactions and data points recorded on our clients all around the world. You will have the opportunity to work in an agile environment with Scrum Teams.
+   
+
+  
+
+ Your responsibilities
+   
+
+  
+
+* Drive insights: Understand funnels, ecosystems, user behaviors, and long\-term trends in the adoption of our products to identify opportunities for step\-changes of specific customer segments
+* Metric Definition: Define and analyze key metrics that reflect the success of products and allow us to monitor the health of product adoption in the markets we serve
+* Growth Opportunities: Identify growth opportunities, remove barriers for product adoption, retention, engagement, and/or monetization by quantitative analysis, data mining, and the presentation of data to see beyond the numbers and understand how our merchants and consumers interact with Booksy products
+* Reporting: Prepare, monitor and adjust reports and reporting tools to best contribute to Product Team results
+* Collaboration: Cooperate with Product Teams to support them in their product related decisions based on data
+* Process automation: Lead efforts to automate data management and reporting processes, working closely with Business Intelligence Analysts and Data Engineers to enhance efficiency
+* Ownership: Take ownership of the more complex business challenges, owning them end to end with minimal levels of support
+* Collaboration with stakeholders: Consulting with senior stakeholders across the organisation to understand their business needs and determine the best data / analytics approach delivering value from our data in a clear and actionable manner
+* Co\-responsible for driving the development of the domain and mentoring less experienced analysts
+
+
+**Requirements**
+* Extensive experience in an analytical role dealing with large volumes of data
+* Excellent experience working with databases and excellent knowledge of SQL (BigQuery would be an asset) to create complex queries and analyses
+* Strong experience with product optimization or growth work i.e. product A/B testing, funnel/website optimization, conversion analysis, events monitoring.
+* Collaboration: Ability to collaborate and communicate effectively within the team, with internal stakeholders i.e. product managers, engineers, UX designers, data engineers
+* Data\-Driven Insights: Proven experience in providing insights and recommendations based on data analysis
+* Communication Skills: Excellent verbal and written communication skills, with the ability to present complex findings to both technical and non\-technical audiences
+* Data Visualization: Familiarity with data visualization tools like PowerBI, Looker, Tableau, QlikView, or others
+* Educational Background: A higher degree in statistics, mathematics, or another technical field
+* Language Skills: Proficiency in spoken and written English",Booksy,,fulltime,False,mid-senior level,Analyst,Internet Marketplace Platforms,2015,"Warsaw, Poland",501-1000 employees,Information Technology,50M-100M,Private Company,80.000€ - 120.000€,48.000€ - 65.000€,,3.7,80000.0,48000.0,,120000.0,65000.0,,100000.0,56500.0,,1,1,0,0,1,0,1,0,0,1,0,0,0,0,1,1,0,1,1,0,0,1,0,1,1
+li-4339248020,Data Analyst (Finance Department),"**TripleTen** 
+ is a service that empowers individuals, regardless of their prior experience, to embark on the exciting and challenging journey of mastering IT professions such as software engineering, data science, business intelligence analytics, and QA engineering in a feasible and accessible way, ultimately leading to employment opportunities.
+   
+
+  
+
+*Our mission is to ensure that every student has the opportunity to successfully master a new profession and become a valuable member of the IT industry. We are successfully producing highly desirable tech professionals in the most competitive EdTech market in the world \- the US market.*
+ What you will do:
+   
+
+  
+
+* Maintain and develop financial reporting for all business units (Product, Marketing, HQ);
+* Analyze key metrics such as First Cash, Bookings, Refunds, Revenue;
+* Supervise revenue recognition process, adapt revenue recognition to the new products
+* Work on automating financial reports and processes using modern tools (PySpark, Airflow, Tableau);
+* Develop dashboards and reports for various stakeholders (management, operational teams);
+* Collaborate closely with the CFO and other teams to create analytics that meet current and strategic business needs.
+
+
+ Requirements:
+   
+
+  
+
+* 2\+ years of experience as a financial analyst or in a related role;
+* Strong understanding of financial metrics and their impact on business processes (Revenue, Bookings, ARPPU, Cash In, etc.);
+* Sufficiently proficient in Python and SQL for analytics \& automatisation;
+* Working experience on analytics tools required (SQL, Excel, Tableau, Python, PySpark, Airflow);
+* English proficiency at B2 level or higher.
+
+
+**Preferred qualifications:**
+* Familiar with educational products;
+* Able to independently analyze data and generate hypotheses;
+* Experience with PySpark.
+
+
+ What we can offer you:
+   
+
+  
+
+* Remote full\-time collaboration
+* Extended medical insurance for employees and 80% compensation of insurance for family members (if you are already in Belgrade and join our team there);
+* A comfortable digital office. We use modern digital tools—Miro, Notion, Zoom, etc.— to make collaborating together process seamless;
+* Professional freedom, where we trust your experience instead of wasting each other's time and effort micromanaging;
+* Tangible results measured by the percentage of students who find a job after completing one of our courses;
+* Growth. Our product is expanding quickly, so it's a great time to get on board and challenge yourself;
+* Diverse and tight\-knit team which is spread out across Serbia, the US, Georgia, Armenia, Israel and more.",TripleTen,"Madrid, Community of Madrid, Spain",fulltime,True,mid-senior level,Information Technology,E-Learning Providers,2021,"New York, USA",501-1000 employees,Education,50M-100M,Private Company,35.000€ - 55.000€,35.000€ - 50.000€,,3.5,35000.0,35000.0,,55000.0,50000.0,,45000.0,42500.0,,1,1,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,1,1,0,0,1,0,0,1
+li-4293584395,BUSINESS ANALYTICS – CONSULTANT MARKETING & CUSTOMER ANALYTICS,"**NTT Data somos todas las personas que la formamos. Un equipo de más de 139\.000 profesionales, tan diverso cómo diversos son los 50 países en los que estamos presentes y los diferentes sectores en los que desarrollamos nuestra actividad; telecomunicaciones, entidades financieras, industria, utilities, energía, administración pública y sanidad.** 
+
+
+
+
+  
+
+
+
+
+
+**¿Nuestra misión? Ofrecer soluciones tecnológicas, de negocio, estrategia, desarrollo y mantenimiento de aplicaciones, siendo un referente en consultoría. Todo gracias a la colaboración entre equipos, la calidad humana de nuestra gente y a que no nos conformamos con lo establecido, buscamos siempre la innovación que nos acerca al futuro.** 
+
+
+
+
+  
+
+
+
+
+
+**Descripción de la oferta**
+ :
+ 
+
+
+
+  
+
+
+
+
+
+ NTT DATA desea contratar un/una consultor/a de proyectos analíticos para el departamento de Business Analytics (con
+ **especialidad en Customer \& Marketing Analytics** 
+ ) que sea capaz de obtener conclusiones de negocio a partir de grandes volúmenes de información mediante la realización de análisis estadísticos y modelos de analítica avanzada.
+ 
+
+
+
+  
+
+
+
+
+
+**Tareas a realizar:**
+
+
+
+
+  
+
+
+
+
+* Participar en el desarrollo end to end de proyectos basados en datos.
+* Aplicar técnicas de análisis y visualización de datos.
+* Realizar análisis avanzados y aplicar técnicas novedosas que permitan generar insights de alto valor.
+* Entender las necesidades del cliente y proporcionar soluciones técnicas adecuadas.
+* Preparar informes de resultados para presentaciones con el cliente.
+
+
+
+  
+
+
+
+
+
+**Formación Académica
+ 
+ :** 
+
+
+
+
+  
+
+
+
+
+
+ Formación en Matemáticas, Estadística, Física, Ingeniería o Economía. Valorable formación complementaria en Inteligencia Artificial, Data Science, Business Analytics, Big Data o similar.
+ 
+
+
+
+  
+
+
+
+
+
+**Experiencia
+ 
+ :** 
+
+
+
+
+  
+
+
+
+
+
+ Entre 1 y 3 años de experiencia en proyectos de Business Analytics o Data Science. Valorable vinculación a proyectos de Customer \& Marketing Analytics.
+ 
+
+
+
+  
+
+
+
+
+
+**Conocimientos:**
+
+
+
+
+  
+
+
+
+
+
+**Requerido:** 
+
+
+
+
+  
+
+
+
+
+* Estadística descriptiva y exploratoria aplicada a la detección de patrones y tendencias en datos.
+* Conocimiento experto de al menos un lenguaje estadístico: Python o R.
+* Conocimientos de SQL y bases de datos relacionales.
+* Técnicas avanzadas de Machine Learning y Advanced Analytics: Forecasting, Clasificación, Regresión, Optimización, Segmentación, etc.
+* Visualización y comunicación a clientes, incluyendo uso de Power Point, Excel u otras herramientas como PowerBI, Tableau, etc.
+
+
+
+  
+
+
+
+
+
+**Valorado:** 
+
+
+
+
+  
+
+
+
+
+* Experiencia en proyectos de Marketing (Marketing Mix Modelling, Atribución, Marketing Digital…) y/o Customer (CLTV, Modelos de Churn, Modelos de Recomendación, NBA…)
+* Experiencia en análisis de datos de marketing digital, incluyendo campañas de redes sociales, email marketing, publicidad en línea, SEO, entre otros.
+* Conocimiento y uso de plataformas y servicios analíticos cloud: AWS, Azure Microsoft, Google Cloud.
+* Tecnologías Big Data: Spark, Hadoop, Impala, etc.
+* Nivel medio\-alto de inglés (B2/C1\)
+
+
+
+  
+
+
+
+
+
+**Competencias:**
+
+
+
+
+  
+
+
+
+
+* Fuerte pensamiento analítico
+* Gran capacidad de comunicación
+* Trabajo en equipo y colaborativo
+* Orientación al cliente
+* Curiosidad y adaptabilidad tecnológica
+
+
+
+  
+
+
+
+
+
+**¿Qué te ofrecemos?**
+
+
+
+
+  
+
+
+
+
+
+ Te ofrecemos la incorporación a una compañía que marca la diferencia estando cerca de nuestros clientes, superando las expectativas, gestionando proactivamente nuestros proyectos y a nuestros clientes y centrándonos en la calidad a través de la selección de los empleados con la mentalidad adecuada para asegurar nuestro crecimiento.
+ 
+
+
+
+  
+
+
+
+
+
+ Más allá del alcance de tu responsabilidad directa, formarás parte de la práctica de Business Consulting en la que te encontrarás con un equipo dinámico, joven, entusiasta y siempre orientado hacia el éxito, a partir de una fuerte cultura emprendedora pero, sobre todo, de un gran ambiente de trabajo, en el que todos formamos parte de un proyecto compartido, y en el que todos somos importantes.
+ 
+
+
+
+  
+
+
+
+
+
+ Trabajamos día a día para crear un entorno en el que podamos explorar, vivir y potenciar nuestra propia singularidad.
+ 
+
+
+
+  
+
+
+
+
+
+ \#WeAreAllUnique \#YouMakeUsUnique",NTT DATA Europe & Latam,"Madrid, Community of Madrid, Spain",fulltime,False,mid-senior level,Consulting,IT Services and IT Consulting,1988,"Tokyo, Japan",10001+ employees,Information Technology,10B+,Subsidiary,45.000€ - 65.000€,35.000€ - 48.000€,,3.6,45000.0,35000.0,,65000.0,48000.0,,55000.0,41500.0,,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,1,0,1,1,0,0,0,0,0,0
+li-4324683224,Expression of Interest - Join us at Xata!,"*Location: Remote from Europe or the United States (East Coast only).*
+ At Xata, we're always on the lookout for talented individuals who are eager to join us on our mission to redefine what databases are capable of.
+   
+
+  
+
+ While we may not have a specific role that matches your expertise right now, we’re growing fast—and we’d love to hear from you!
+   
+
+  
+
+ By submitting an expression of interest, you’ll:
+   
+
+  
+
+* Be among the first to hear about future opportunities that match your skills and interests.
+* Get a chance to showcase your passion for Xata and what you can bring to the team.
+* Build a connection with our team and stay on our radar for exciting roles.
+
+
+**Our mission:**
+ At Xata we’re on a mission to radically simplify the way developers work with data with our Postgres database platform.
+   
+
+  
+
+ We make managing database infrastructure easy giving developers all the functionality their application needs to evolve at scale.
+   
+
+  
+
+**What we’re building at Xata:**
+ Modern applications are complex. We are building a Postgres Database Platform that augments PostgreSQL with the functionality modern applications need at scale.
+   
+
+  
+
+ In every feature we build, we optimise for developer experience that will ultimately reduce our customers time to market or dramatically simplify hard architectural problems at scale. Our application is highly intuitive and is great for data collaboration with the entire team.
+   
+
+  
+
+**How to apply:**
+ Tell us about yourself! Submit your resume, portfolio, GitHub repo or LinkedIn profile, along with a short note about what your ideal position is.
+   
+
+  
+
+**Working at Xata:**
+* We’re stable. We raised $35M and have years of runway.
+* We're remote first and have more than 10 years of experience leading distributed teams at Elastic. Our team is distributed around the world, mainly in Europe and the east coast of the USA.
+* Be part of a healthy culture, a culture that truly thrives innovation, a culture that empowers people and cares about the team members
+* We work asynchronously. We don’t do agile, the team meets weekly to check\-in and then we use Github, Notion and Slack.
+* You'll have autonomy, lead features or projects, and bring ideas to the table.
+* We are community\-driven and deeply care about the success of our users and customers.
+* Our team is diverse with over 40% women.
+* Xata is female\-founded and the first developer platform to have an all\-female board of directors.
+* We incentivise Conference meet\-ups
+
+
+**What we offer all of our employees:**
+* Competitive salary and stock options.
+* Friendly, diverse and inclusive work environment.
+* 30 vacation days (not including local public holidays).
+* 2 months full paid parental leave.
+* Flexibility, autonomy and impact.
+* Home office set\-up budget \+ co\-working space stipend.
+* We support continuous learning with budgets for conferences, courses and books.
+* Healthcare.
+* 2 company offsites per year, with partners and kids welcome as well. So far we’ve been to Italy, Greece, Spain and Portugal. Join our next one in Iceland!
+* Ample opportunity and support for career development and impact, there are no boundaries to your growth here at Xata.
+
+
+**Our investors:**
+ Xata is well\-financed by amazing investors, including Guillermo Rauch (founder of Vercel), Shay Banon (co\-founder and CEO of Elastic), Neha Narkhede (founder of Confluent), Elad Gil, Christian Bach, and Mathias Biilmann (founders of Netlify), and many others.
+   
+
+  
+
+ We raised a $30 million Series A from top investors (Index Ventures and Redpoint), having the first ever 100% female board for such a technical company..
+   
+
+  
+
+**We care about diversity in tech:**
+ If you come from an underrepresented background in tech, we strongly encourage you to apply. We strongly believe that our success is driven by the talented and diverse team brought together from a variety of backgrounds, cultures and countries. We are always challenging ourselves to build an inclusive culture that allows us to build innovative and successful products.
+   
+
+  
+
+ Our founder, Monica Sarbu, has also founded a non\-profit organisation called Tupu that helps tech companies support diversity in tech through mentorship.
+   
+
+  
+
+ We're eager to hear from you and if you decide to apply, we're rooting for you!",Xata.io,"Barcelona, Catalonia, Spain",fulltime,True,internship,Other,Software Development,2020,"San Francisco, USA",11-50 employees,Information Technology,1M-10M,Startup,25.000€ - 40.000€,10.000€ - 16.000€,,N/A,25000.0,10000.0,,40000.0,16000.0,,32500.0,13000.0,,1,1,1,0,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0
+li-4347830012,Data Engineer,"*Join a global team shaping the future of data products and advanced analytics.* 
+
+
+
+
+  
+
+
+
+
+
+ Are you passionate about building modern data platforms, designing scalable pipelines, and turning raw data into real business impact? Do you enjoy collaborating with stakeholders, coaching others, and experimenting with new technologies?
+ 
+
+
+
+ If so—
+ **we’d love to meet you in sunny Barcelona.** 
+
+
+
+
+  
+
+
+
+
+
+**Why this role matters** 
+
+
+
+
+ As a Senior Data Engineer, you will play a key role in creating and maintaining the data foundation that supports reporting, analytics, and AI/ML solutions across a global organization. You will design and build end\-to\-end data flows, ensuring that high\-quality, reliable, and accessible data is always available where it matters most.
+ 
+
+
+
+ Internal Job Description \- Data…
+ 
+
+
+
+  
+
+
+
+
+
+ Your work directly contributes to better decision\-making, improved data quality, and a smarter data\-driven culture. Success is measured not just by pipeline reliability, but by the value your solutions bring to people across the business.
+ 
+
+
+
+ Internal Job Description \- Data…
+ 
+
+
+
+  
+
+
+
+
+
+ 🚀
+ **What you’ll do** 
+
+
+
+
+**1\. Build \& Evolve the Data Platform** 
+
+
+
+* Design and implement scalable, future\-proof data pipelines using modern cloud technologies.
+* Support a wide range of use cases—from advanced analytics to real\-time data services.
+* Internal Job Description \- Data…
+
+
+
+**2\. Champion Data Quality \& Security** 
+
+
+
+* Lead data transformation efforts and embed quality, governance, and security best practices into everything you build.
+* Continuously monitor, optimize, and document data flows for reliability and transparency.
+* Internal Job Description \- Data…
+
+
+
+**3\. Collaborate \& Enable** 
+
+
+
+* Work closely with business and technical teams to translate needs into practical, scalable data solutions.
+* Support data product development and help stakeholders make informed decisions.
+* Internal Job Description \- Data…
+
+
+
+**4\. Mentor \& Innovate** 
+
+
+
+* Support junior engineers, share best practices, and help elevate the team’s engineering culture.
+* Drive continuous improvement through automation, CI/CD, and exploration of new tools.
+* Internal Job Description \- Data…
+
+
+
+  
+
+
+
+
+
+**What you bring** 
+
+
+
+* 6\+ years of experience building modern data pipelines (ETL/ELT).
+* Strong expertise in cloud\-native data engineering (e.g., orchestration tools, lakehouse/lake storage, transformation frameworks).
+* Advanced skills in SQL, Python, (Py)Spark.
+* Ability to design maintainable, scalable data models.
+* Solid understanding of data governance, quality frameworks, and security.
+* Experience with DevOps, CI/CD, and IaC tooling.
+* Strong communication skills and comfort working with stakeholders in an agile environment.
+* Bonus: experience with ERP data or manufacturing environments; mentoring experience.
+* Internal Job Description \- Data…
+
+
+
+  
+
+
+
+
+
+**About the team** 
+
+
+
+
+ You’ll be part of a global data team responsible for developing and maintaining the company\-wide data platform and data products. The team drives innovation, enhances data quality, ensures compliance, and promotes a data\-driven culture across the organization.",Tech Rise,"Barcelona, Catalonia, Spain",fulltime,False,mid-senior level,Engineering,Staffing and Recruiting,N/A,"Barcelona, Spain",11-50 employees,Information Technology,1M-10M,Private Company,80.000€ - 120.000€,40.000€ - 55.000€,,N/A,80000.0,40000.0,,120000.0,55000.0,,100000.0,47500.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+li-4347742703,Data Analyst,"En Lognext llevamos más de 18 años identificando e implementando soluciones tecnológicas prácticas que nos permitan seguir avanzando y optimicen nuestras operaciones, acompañando a los equipos con talento experto de alto rendimiento y haciendo de la tecnología una fuerza transformadora en nuestro día a día.
+ 
+
+
+
+  
+
+
+
+
+
+ Buscamos un/a
+ ***Quality of Installations Data Analyst***
+ con talento para incorporarse a nuestro equipo para una multinacional líder en el
+ **sector de la seguridad** 
+ .
+ 
+
+
+
+  
+
+
+
+
+
+**¿Qué buscamos?** 
+
+
+
+
+ • Buscamos una persona con fuerte orientación a la investigación y al detalle.
+ 
+
+
+
+ • Experiencia previa en análisis de indicadores y KPIs, especialmente vinculados a procesos operativos o de instalación.
+ 
+
+
+
+ • Dominio de
+ **SQL** 
+ y
+ **Power BI** 
+ (imprescindibles).
+ 
+
+
+
+ • Experiencia con
+ **PowerPoint** 
+ para presentaciones ejecutivas.
+ 
+
+
+
+ • Deseable conocimiento en metodologías
+ **Six Sigma** 
+ o
+ **8D** 
+ .
+ 
+
+
+
+ • Formación en
+ **Matemáticas, Ingeniería o Data Analytics** 
+ (o similar).
+ 
+
+
+
+ • Buen nivel de inglés (mínimo B2\).
+ 
+
+
+
+  
+
+
+
+
+
+**¿Cuáles serán tus principales funciones y responsabilidades?** 
+
+
+
+
+ • Analizar indicadores y KPIs relacionados con la calidad y el rendimiento de las instalaciones.
+ 
+
+
+
+ • Identificar oportunidades de mejora en procesos y resultados.
+ 
+
+
+
+ • Estructurar los análisis y presentarlos de forma clara y visual.
+ 
+
+
+
+ • Colaborar con el equipo para medir y entender problemas tanto en remoto como in situ (visitas puntuales a viviendas).
+ 
+
+
+
+ • Elaborar informes y cuadros de mando para la dirección.
+ 
+
+
+
+  
+
+
+
+
+
+**¿Qué ofrecemos?** 
+
+
+
+
+ • 💰Salario competitivo
+ 
+
+
+
+ • 💼Retribución flexible
+ 
+
+
+
+ • 📚 Programa de formación técnica, certificaciones e idiomas
+ 
+
+
+
+ • 🚀 Plan de desarrollo profesional
+ 
+
+
+
+ • ⏰ Flexibilidad horaria
+ 
+
+
+
+ • 🎉 Eventos de teambuilding y voluntariado
+ 
+
+
+
+ • 🏆 Programa de recomendación (Referral Program)
+ 
+
+
+
+  
+
+
+
+
+
+*Únete a un equipo de* 
+***NEXTERS***
+*que van más allá, un equipo donde la creatividad, el ingenio y la audacia marcan la diferencia en un mundo lleno de oportunidades.* 
+
+
+
+
+*En Lognext apostamos por la igualdad entre mujeres y hombres y prueba de ello tenemos Plan de Igualdad registrado y publicado. Asimismo, creemos que en la multiculturalidad existe una fuente de valores, experiencias y conocimiento que aportan valor añadido a nuestros proyectos; por ello creemos en la diversidad y estamos comprometidos con ella. Trabajamos día a día para crear entornos en los que se trate con respeto y dignidad sin importar de dónde vengas; no discriminamos por motivos de raza, religión o creencias, etnia, discapacidad, edad, nacionalidad, estado civil, orientación sexual o género.* 
+
+
+
+
+  
+
+
+
+
+
+*\#Empleo \#Tecnología \#Innovación \#DesarrolloProfesional \#Igualdad \#Diversidad \#Calidad \#AnálisisDeDatos*",Lognext,"Madrid, Community of Madrid, Spain",fulltime,False,associate,Analyst and Quality Assurance,IT Services and IT Consulting,N/A,"Madrid, Spain",11-50 employees,Information Technology,<1M,Startup,35.000€ - 50.000€,26.000€ - 34.000€,,N/A,35000.0,26000.0,,50000.0,34000.0,,42500.0,30000.0,,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+li-4323604150,Working Student Data Analytics (m/f/d),"**What We Expect**
+ We are looking for a working student who wants to be part of a dynamic, digitally addicted, multicultural team to set up a data analytics structure in a live corporate environment. You will actively shape the digital transformation of our business, which has high management attention and dedication.
+   
+
+  
+
+* Collect, process, and analyze large and complex data sets.
+* Support the development and implementation of data analytics solutions.
+* Prepare presentations, reports, and visualizations to effectively communicate data findings to stakeholders.
+* Collaborate with other departments to provide data insights that inform decision\-making and drive business outcomes.
+* Assist with data quality control processes and ensure accuracy and completeness of data.
+* Participate in data governance and data management initiatives.
+
+
+**Who we are looking for**
+* Advanced bachelor\- or early master studies in the field of computer science, data science, statistics, or any equivalent field.
+* Strong analytical skills with the ability to collect, organize, analyze, and disseminate significant amounts of information with attention to detail and accuracy.
+* Experience in SQL is a must, experience with Python or a similar programming language is nice to have
+* Experience in data visualization tools like PowerBI is nice to have
+* An experimental and entrepreneurial mindset and willingness to build things from scratch or optimize ones that already exist.
+* Fluent in spoken and written English. German is a plus.
+* Excellent communication and teamwork skills.
+* Prior internship or work experience in a related field is preferred.
+
+
+**What we offer**
+* Collaborate with and learn from our data engineers, data scientists, and data architects on projects with real business impact
+* Work on a state\-of\-the\-art cloud data platform using Azure Cloud, Databricks, and PowerBI
+* Build production\-grade data pipelines and deploy them
+* Analyze large datasets (\>1 TB) of both IoT data and business process data
+* Duration of the internship: January\-July (can be adjusted)
+* Schedule: 5 hours/day; 9 a.m. to 2 p.m. (can be adjusted)
+
+
+**Who We Are**
+ People are at the center of everything we do at TK Elevator – we work as one team, watch out for each other’s safety and share a common vision to keep the world moving. This is your chance to go beyond and impact the future of urban mobility. We are looking for talented people who want to start or develop their professional career with us.
+   
+
+  
+
+ With integrated cloud\-based solutions such as our MAX platform, we embrace the full potential of digitalization, transforming ourselves into a digitally augmented company to make life easier, more efficient and more comfortable.
+   
+
+  
+
+**Contact**
+ If you are passionate about technology and driven to make an impact, we invite you to apply and become an integral part of our team. Your contributions will help shape the future of our business in the digital age.",TK Elevator,"Madrid, Community of Madrid, Spain",parttime,False,internship,Information Technology,"Machinery Manufacturing, Facilities Services, and Construction",2020,"Essen, Germany",10001+ employees,Manufacturing,5B-10B,Private Company,18.000€ - 25.000€,8.000€ - 14.000€,,3.5,18000.0,8000.0,,25000.0,14000.0,,22500.0,11000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,1,1
+li-4347663397,Senior Data Quality & Governance Analyst,"**Arktic** 
+ es una expedición. Una aventura construida por un grupo de profesionales que cree en el oficio de consultor, una exploración constante del negocio, la tecnología y la transformación de organizaciones. Nuestro objetivo va siguiendo un mapa, pero es tan importante llegar como descubrir nuevas rutas, superar retos y dejar un legado.
+ 
+
+
+
+  
+
+
+
+
+
+**Aquí, nuestra gente es lo más importante.** 
+ Cada profesional ocupa el lugar que le corresponde, permitiendo que el talento y la experiencia brillen por sí solas. La construcción de relaciones sólidas y la excelencia en el delivery son parte de los cimientos ya que la confianza con nuestros clientes es tan vital como la calidad de los resultados que entregamos.
+ 
+
+
+
+  
+
+
+
+
+
+ Somos una empresa joven, dinámica y 100 % española, que une consultoría de negocio, tecnología y experiencia digital (DX) para acompañar a nuestros clientes en cada paso de su evolución, siempre desde el conocimiento, la pasión y la colaboración.
+ 
+
+
+
+  
+
+
+
+
+
+ En esta ocasión buscamos incorporar un/a
+ **Senior Data Quality \& Governance Analyst** 
+ para apoyar las áreas de calidad y gobernanza del dato dentro del proyecto
+ *Banking Build\-Out* 
+ de uno de nuestros
+ **clientes del sector bancario en EE. UU.** 
+
+
+
+
+  
+
+
+
+
+
+**Responsabilidades** 
+
+
+
+* Identificar las fuentes principales de datos (
+ *golden sources* 
+ ) para los informes de riesgo de Leveraged Finance.
+* Detectar brechas o faltas de información y coordinar con los equipos implicados cómo solucionarlas.
+* Documentar la trazabilidad completa del dato, desde el origen hasta el informe final.
+* Detectar problemas existentes de calidad de datos y acordar planes de acción para solucionarlos.
+* Revisar los controles actuales de calidad del dato, identificar mejoras y trabajar con los equipos para reforzarlos.
+
+
+
+  
+
+
+
+
+
+**Requisitos** 
+
+
+
+* **Experiencia en proyectos similares dentro de CIB**
+* Experiencia como
+ *data analyst* 
+ o
+ *business analyst* 
+ , idealmente en proyectos relacionados con riesgo.
+* Experiencia trabajando con bases de datos y realizando consultas en
+ **SQL** 
+ .
+* **Nivel de inglés fluido.**
+* Buena comunicación y capacidad para presentar información de forma clara.
+
+
+
+  
+
+
+
+
+
+**Qué ofrecemos** 
+
+
+
+* **Participación en un proyecto internacional** 
+ de gran relevancia dentro del sector bancario.
+* **Incorporación estable** 
+ en proyectos de larga duración, con continuidad y posibilidades reales de proyección.
+* **Excelente ambiente de trabajo** 
+ , con equipos colaborativos y una cultura abierta y cercana.
+* **Plan de carrera y formación continua** 
+ , incluyendo certificaciones, acompañamiento y desarrollo profesional.
+* **Trabajo con equipos multidisciplinares** 
+ de diferentes áreas y países, en un entorno dinámico y global.
+* **Flexibilidad y modelo híbrido** 
+ , combinando trabajo en remoto con días puntuales en oficina o cliente.
+
+
+
+  
+
+
+
+
+
+ 📩 ¿Te interesa el reto? ¡Queremos conocerte!
+ 
+
+
+
+  
+
+
+
+
+
+*En Arktic garantizamos la igualdad de oportunidades con independencia del género, origen nacional, orientación sexual, religión o discapacidad, trabajamos juntos para crear un ambiente inclusivo donde todos puedan alcanzar su máximo potencial.*",Arktic,"Madrid, Community of Madrid, Spain",fulltime,False,mid-senior level,Information Technology,Business Consulting and Services,N/A,"Madrid, Spain",11-50 employees,Consulting & Professional Services,1M-10M,Private Company,75.000€ - 110.000€,40.000€ - 55.000€,,N/A,75000.0,40000.0,,110000.0,55000.0,,92500.0,47500.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,1,0,1,1
+li-4338738631,Junior Business Analyst (BI/Power BI),"En la Dirección de Grandes Redes buscamos incorporar un/a
+ **Junior Business Analyst** 
+ para la Dirección de Grandes Redes. Te enfocarás en la
+ **automatización y digitalización** 
+ del área de Administración, transformando el Big Data en decisiones estratégicas.
+ 
+
+
+
+  
+
+
+
+
+
+ Puesto presencial en la oficina de Bilbao.
+ 
+
+
+
+  
+
+
+
+
+
+**Tus Funciones Principales:** 
+ 📊
+ 
+
+
+
+  
+
+
+
+
+
+**1\) Modelado y Gestión de Datos Financieros** 
+
+
+
+* Gestionar, limpiar y modelar grandes volúmenes de datos financieros (Big Data) de diversas fuentes y países para una visión unificada.
+
+
+- 
+
+
+**2\) Desarrollo y Automatización en Power BI y SharePoint:** 
+
+
+
+* Diseñar, desarrollar e implementar
+ **dashboards interactivos en Power BI** 
+ para la automatización de reporting financiero (cierres económicos, contabilidad analítica, control de facturación, tesorería, etc.).
+* Manejo y aplicación de
+ **SharePoint** 
+ para la gestión y colaboración de la información.
+
+
+
+  
+
+
+
+
+
+**Lo que esperamos de ti (Requisitos):** 
+ ✅
+ 
+
+
+
+  
+
+
+
+
+* **Formación:** 
+ Grado en
+ **ADE** 
+ (Administración y Dirección de Empresas) o similar
+ **\+ Máster en Business Intelligence (BI)** 
+ o Big Data.
+* **Herramientas BI:** 
+ Dominio
+ **avanzado y experiencia
+ *imprescindible***
+ con
+ **Microsoft Power BI** 
+ .
+* **Experiencia:** 
+ 1\-3 años realizando funciones similares.
+* **SharePoint:** 
+ Conocimiento y manejo de SharePoint.
+* **Idioma:** 
+ Nivel de inglés mínimo B2\.2\.
+
+
+
+  
+
+
+
+
+
+**¿Qué te ofrecemos?** 
+ 🤝
+ 
+
+
+
+  
+
+
+
+
+* Contrato indefinido
+* Banda salarial acorde a experiencia y formación (38\-40K)
+* Horario flexible de entrada e intensiva todos los viernes del año, julio y agosto
+* Plataforma de formación y cursos (técnicos, competenciales, idiomas)
+* Plan de compensación flexible; seguro médico, ticket restaurant, transporte y guardería.
+* Descuentos en más de 400 ofertas de ocio, comercio, gastronomía, etc.,
+* Trabajar en grandes proyectos de Ingeniería y Construcción
+
+
+
+  
+
+
+
+
+
+ Si te gustan los retos y cumples con el perfil, ¡No dudes en inscribirte a nuestra oferta!
+ 
+
+
+
+  
+
+
+
+
+
+ Los principios de selección están basados en los valores, las capacidades y méritos de los candidatos/as. A las candidaturas se les garantiza la igualdad de oportunidades durante todo el proceso.",Elecnor Group,"Bilbao, Basque Country, Spain",fulltime,False,associate,"Finance, Administrative, and Information Technology","Construction and Electric Power Transmission, Control, and Distribution",1958,"Madrid, Spain",5001-10000 employees,Energy & Utilities,1B-5B,Private Company,35.000€ - 55.000€,24.000€ - 32.000€,,3.3,35000.0,24000.0,,55000.0,32000.0,,45000.0,28000.0,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,1,1,0,0,1,1
+li-4339040968,Senior Marketing Data Analyst,"Do you want to change the world? At Cabify, that's what we're doing. We aim to make cities better places to live by improving mobility for the people living in them, connecting riders to drivers at the touch of a button. Maybe one day cities will be places where nobody needs a private car. But we've still got a long way to go...fancy joining us?
+   
+
+  
+
+**About The Position**
+ As a Marketing Data Analyst, you'll be part of an exceptional team of over 30 SQL and data visualization specialists and be focused on a specific problem space ensuring that every decision in Marketing team is data\-driven.
+   
+
+  
+
+ In your day\-to\-day role, you'll work conducting data analysis aimed at helping decision makers to maximize digital traffic sources' return, as well as sizing the impact of flows and communications to our different audiences, including CRM campaigns managed through Braze, all of this by working closely with Engineering discipline. We also follow agile methodologies and foster an environment of knowledge and resource sharing among the department.
+   
+
+  
+
+ If you're passionate about managing large volumes of data, you'll be delighted to know we leverage two different data warehouses, Google BigQuery and Amazon Redshift, as well as multiple data sources related to digital networks and our customer engagement platform, Braze.
+   
+
+  
+
+ We take pride in working with one of the largest Tableau Server platforms in Europe, where we share not only powerful analysis and visualizations but also Self Service Data Sources, making data accessible to the entire company.
+   
+
+  
+
+ You will:
+   
+
+  
+
+ Lead technical data projects autonomously to enhance Marketing analytics capabilities through functions such as:
+   
+
+  
+
+* Exploit large\-scale data warehouses performing efficient SQL.
+* Define ETL and abstract data models in our data warehouse with Airflow.
+* Document and maintain your code and queries in Gitlab.
+* Define analytics and reports using Tableau to communicate results and monitor KPIs regularly.
+* Generate and execute ideas for exploratory analysis to shape future projects and provide action recommendations.
+* Define KPIs and present findings to Marketing team and senior management to guide business and product decisions.
+* Lead discussions with the engineering team to define and design everything required to satisfy our data needs, including network integrations.
+* Help design and define events with Engineering to be consumed by networks and platforms.
+* Develop Data Sources to use across the organization, thus empowering business by exploring data in a trusted environment.
+
+
+ Our ideal candidate has:
+   
+
+  
+
+* Great alignment with our principles, we take this very seriously.
+* **\+3 years** 
+ of working experience as a Data Analyst
+* Proficient in writing and understanding complex SQL and working with large data sets
+* Working expertise of Tableau or PowerBI
+* Product Analytics experience with Amplitude, Datadog, Mixpanel, or similar
+* Graduate degree in Business Administration, Economics, Engineering, Statistics, or related fields
+* Fluency in English and Spanish
+
+
+ Bonus points:
+   
+
+  
+
+* Master's degree in Business Analytics, Business Intelligence, or related
+* Master's degree or certificates on Digital Marketing are a big plus
+* At least 2 years on specific digital marketing related experience
+* Strong knowledge of digital marketing attribution modeling
+
+
+ What's it like to work at Cabify?
+   
+
+  
+
+ We're a company full of happy, motivated people and we never want that to change. Here are some more reasons why it rocks to be part of our high\-performance team:
+   
+
+  
+
+ ⌚ Hybrid Model (2 work\-from\-home days per week plus 6 weeks per year)
+   
+
+  
+
+ 💶 Excellent Salary conditions:
+ **L3 \[38\-53K€]**
+ 🏝️ Recharge days (10 Fridays Off annually)I
+   
+
+  
+
+ 🌍 Our office is located in Madrid.
+   
+
+  
+
+ ⌚ Flexible work environment \& hours.
+   
+
+  
+
+ 🙌 Regular team events.
+   
+
+  
+
+ 🚗 Cabify staff free rides.
+   
+
+  
+
+ 🚀 Personal development programs based on our career paths.
+   
+
+  
+
+ 🧘‍♀️ iFeel: Free access to the iFeel platform, so you can take care of your emotional well\-being through therapy sessions.
+   
+
+  
+
+ 📐 Coursera: your own license in Coursera to take as many courses as you wish and continue developing your skills.
+   
+
+  
+
+ 💳 Flexible compensation plan: Restaurant tickets, transport tickets, healthcare and childcare
+   
+
+  
+
+ 💻 All the equipment you need (you only have to bring your talent).
+   
+
+  
+
+ 🐱 A pet room, so you don't have to leave your furry friend at home
+   
+
+  
+
+ ☕️ And last but not least...free coffee and fruit!
+   
+
+  
+
+ Cabify is proud of being an equal\-opportunity workplace. We celebrate diversity and are committed to creating an inclusive environment for all employees regardless of background, gender, religion, orientation, age, or ability.
+   
+
+  
+
+ Join us!",Cabify,"Madrid, Community of Madrid, Spain",fulltime,False,mid-senior level,Information Technology,Software Development,2011,"Madrid, Spain",1001-5000 employees,Information Technology,100M-500M,Private Company,55.000€ - 85.000€,42.000€ - 58.000€,,3.8,55000.0,42000.0,,85000.0,58000.0,,70000.0,50000.0,,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0,1,1,1,0,1,1,0
+li-4324532961,Técnico Análisis Predictivos (Iberinform Internacional),"**El Grupo Atradius** 
+ ofrece seguros de crédito comercial, servicios de caución y recobro a nivel mundial, y cuenta con presencia en 160 oficinas en 52 países. Los productos que ofrece Atradius protegen a las empresas de todo el mundo frente a los riesgos de impago asociados a la venta de bienes y servicios a crédito.
+   
+
+  
+
+ Creemos en el desarrollo personal y en la
+ *Mentalidad de Crecimiento* 
+ . Nuestra cultura se basa en el trabajo en equipo, la responsabilidad confiable, la mejora continua y un servicio inigualable.
+   
+
+  
+
+ Puedes leer más en nuestro sitio de carreras: https://careers.atradius.com/en/careers.
+   
+
+  
+
+**¿Te apasiona la analítica y los modelos predictivos? ¡Este es tu lugar!**
+**Iberinform Internacional** 
+ filial de información de Atradius Crédito y Caución, especializada en ofrecer
+ **soluciones de información empresarial y analítica avanzada** 
+ busca incorporar un/a
+ **Técnico/a en Análisis Predictivos y Modelos de Valoración** 
+ para impulsar la innovación en la gestión del riesgo empresarial.
+   
+
+  
+
+ Serás responsable de la
+ **mantenimiento y desarrollo de modelos predictivos de morosidad empresarial** 
+ , aportando criterio estadístico y de negocio para garantizar el uso adecuado de los resultados. Además, construirás el soporte técnico, analítico y documental que permita una correcta interpretación de los modelos y la asignación de opiniones de crédito a cada empresa.
+   
+
+  
+
+**Funciones...**
+* Construir, entrenar y mantener modelos predictivos de morosidad, mediante herramientas de gestión y modelado de datos . Modelaje en todas sus fases: definición de variables, pruebas de implantación, seguimiento y calibración.
+* Definir y actualizar el modelo de valoración cuantitativa (opinión de crédito) asegurando coherencia con los modelos predictivos.
+* Establecer reglas de negocio para adaptar las valoraciones a las necesidades de Iberinform y sus clientes.
+* Garantizar la calidad y idoneidad de la información utilizada en los procesos de modelización.
+* Coordinar pruebas y procedimientos para la implantación de nuevos modelos y mejoras.
+* Justificar y defender el score ante la red comercial y, en ocasiones, directamente ante grandes clientes.
+
+
+**Perfil...**
+* Grado en Estadística, Matemáticas, Ingeniería Industrial o similar.
+* Formación complementaria en Data Science, Big Data, ML o Inteligencia Artificial (ideal).
+* Conocimientos y/o experiencia en entornos financieros.
+* Manejo de lenguaje como Python, R, SAS, SQL y Excel.
+* Se valorará experiencia en plataformas como Dataiku.
+
+
+**Qué ofrecemos...**
+* Contrato indefinido y plan de carrera.
+* Modalidad híbrida con flexibilidad horaria.
+* Formación continua .
+* Entorno innovador y colaborativo.
+* Beneficios sociales y buen ambiente laboral.
+
+
+ ✅
+ **¿Te interesa?** 
+ ¡Postúlate y forma parte de nuestro equipo!",Atradius Suomi,"Madrid, Community of Madrid, Spain",fulltime,False,entry level,Engineering and Information Technology,Insurance,1925,"Amsterdam, Netherlands",1001-5000 employees,Finance & Banking,1B-5B,Subsidiary,40.000€ - 50.000€,24.000€ - 32.000€,,3.5,40000.0,24000.0,,50000.0,32000.0,,45000.0,28000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,0,0,1,1
+li-4314166128,Principal Data Analyst,"****Who We Are:****
+**Let's have fun shaping your future!**
+ We are Socialpoint, a world\-renowned mobile game studio proudly part of the Zynga \& Take\-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them!
+   
+
+  
+
+****Who We Are:****
+**Let's have fun shaping your future!**
+ We are Socialpoint, a world\-renowned mobile game studio proudly part of the Zynga \& Take\-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe. We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them!
+   
+
+  
+
+****Position Overview:****
+ We’re looking for a
+ **Principal Data Analyst** 
+ to join our Analytics team. In this senior role, you’ll be a key partner to our game teams, shaping product strategy and driving impactful data\-driven decisions that improve our games, boost player engagement, and fuel business growth.
+   
+
+  
+
+ You’ll combine deep quantitative analysis, business acumen, and technical expertise to uncover insights that matter. As a Principal, you’ll also help elevate analytics standards across the company, mentor analysts, and champion a culture of data\-informed decision\-making.
+   
+
+  
+
+****What You'll Do:****
+* Drive Analytics Strategy: Lead the development of data\-driven strategies for top games, influencing product roadmaps, features, and monetization.
+* Player \& Product Insights: Partner with cross\-functional teams to analyze player behavior, economy trends, and product performance.
+* Experimentation \& Modeling: Design A/B tests and build predictive models (e.g., churn, LTV, segmentation) to assess and forecast outcomes.
+* Leadership \& Communication: Mentor analysts and present insights clearly to senior leadership through compelling storytelling and dashboards.
+* Data Culture \& Infrastructure: Collaborate on improving data tools and pipelines while promoting data literacy and experimentation best practices.
+
+
+****What You Bring:****
+* 5\+ years of experience in analytics or data science roles, ideally in gaming, mobile apps, or digital products.
+* Expert proficiency in SQL and Python for data exploration and analysis.
+* Solid experience with A/B testing, causal inference, and experimentation design.
+* Strong background in applied statistics; experience with Bayesian methods is a plus.
+* Demonstrated experience working with visualization tools like Tableau, Looker, or similar.
+* Ability to translate complex data into clear, actionable insights for both technical and non\-technical audiences.
+* Excellent communication skills, with experience influencing senior stakeholders.
+* Strong business sense and product intuition; you understand how to prioritize what matters most.
+* Experience mentoring or leading other analysts is a big plus.
+* Fast learner, highly meticulous, proactive, and pragmatic.
+
+
+**What's in it for you as a Socialpointer?**
+* Hybrid working model: we ask you to come to our Barcelona office at least 2 days per week
+* A generous 25 days of annual leave, plus public holidays
+* Private medical insurance for you and your family to keep your health bar full
+* Disability and life insurance
+* Choose from the latest iOS or Android device when you join (phone or tablet)
+* Free language lessons in English, Spanish and Catalan
+* Spotify Premium to add the perfect soundtrack to your adventure
+* Legendary social events and parties to let off some steam
+* Take\-Two Interactive employee stock purchase plan (eligibility criteria applies)
+* Professional development budget for skills training
+
+
+**Onsite Perks Include:**
+* State of the art gym facilities
+* Free breakfast, lunch, and specialty coffee
+* Onsite physiotherapist and hairdresser (no wallet needed!)
+
+
+ The list goes on and on… so get your game on and apply now! Click “Apply” to level up and submit your application in English.
+   
+
+  
+
+ We are proud to be an equal opportunity employer, which means we are committed to creating and celebrating diverse thoughts, cultures, and backgrounds throughout our organization. Employment with us is based on substantive ability, objective qualifications, and work ethic – not an individual’s race, creed, color, religion, sex or gender, gender identity or expression, sexual orientation, national origin or ancestry, alienage or citizenship status, physical or mental disability, pregnancy, age, genetic information, veteran status, marital status, status as a victim of domestic violence or sex offenses, reproductive health decision, or any other characteristics protected by applicable law.
+   
+
+  
+
+ As an equal opportunity employer, we are committed to providing the necessary support and accommodation to qualified individuals with disabilities, health conditions, or impairments (subject to any local qualifying requirements) to ensure their full participation in the job application or interview process. Please contact us at recruitment@socialpoint.es to request any accommodations or for support related to your application for an open position.
+   
+
+  
+
+ Please be aware that Socialpoint does not conduct job interviews or make job offers over third\-party messaging apps such as Telegram, WhatsApp, or others. Socialpoint also does not engage in any financial exchanges during the recruitment or onboarding process, and will never ask a candidate for their personal or financial information over an app or other unofficial chat channel. Any attempt to do so may be the result of a scamp or phishing attack, and you should not engage. Socialpoint’s in\-house recruitment team will only contact individuals through their official Company email addresses (i.e., via a zynga.com, naturalmotion.com, smallgiantgames.com, themavens.com, gram.gs, socialpoint.es, take2games.com email domain).",Socialpoint,"Barcelona, Catalonia, Spain",fulltime,False,mid-senior level,Information Technology,Mobile Gaming Apps,2008,"Barcelona, Spain",201-500 employees,Media & Entertainment,50M-100M,Subsidiary,45.000€ - 65.000€,55.000€ - 75.000€,,3.8,45000.0,55000.0,,65000.0,75000.0,,55000.0,65000.0,,1,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,1,1
+li-4347353238,Analista de datos,"EM\&E Group es un grupo español, líder en el diseño, desarrollo y fabricación de soluciones complejas e innovadoras de Defensa y Seguridad. Entre sus productos se incluyen sistemas remotos terrestres y navales, sistemas electrópticos, kits de guiado para munición, así como sistemas robóticos.
+ 
+
+
+
+  
+
+
+
+
+
+ Buscamos
+ **un/a especialista en SQL Server y Power BI** 
+ para incorporarse a nuestro equipo y participar en el diseño, gestión y explotación de datos de la compañía. Tu misión será garantizar la calidad, disponibilidad y eficiencia de nuestras bases de datos y desarrollar modelos y visualizaciones que impulsen la toma de decisiones estratégicas.
+ 
+
+
+
+  
+
+
+
+
+
+ 🎯
+ **Responsabilidades principales** 
+ :
+ 
+
+
+* **Diseño y gestión de bases de datos** 
+ : Crear, estructurar y mantener bases de datos seguras y eficientes en SQL Server.
+* **Modelado de datos** 
+ : Desarrollar modelos de datos robustos e intuitivos, incluyendo la relación entre tablas.
+* **Transformación de datos:** 
+ Utilizar herramientas como Power Query para limpiar, transformar y preparar datos para su análisis.
+* **Desarrollo de informes y dashboards** 
+ : Crear visualizaciones de datos claras y efectivas en Power BI para facilitar la toma de decisiones.
+* **Análisis y optimización** 
+ : Analizar conjuntos de datos, definir KPIs y optimizar el rendimiento de los sistemas y consultas
+
+
+
+  
+
+
+
+
+
+ 🎓
+ **Requisitos del perfil** 
+ :
+ 
+
+
+* Más de
+ **4 años de experiencia**
+* Formación requerida: CFGS en DAW o DAM o similar.
+* Dominio avanzado del lenguaje
+ **SQL** 
+ para consulta y manipulación de bases de datos.
+* **Power BI:** 
+ Conocimiento profundo de la plataforma, incluyendo Power Query (M), DAX (Data Analysis Expressions) y el modelado de datos
+* Experiencia con procesos de Extracción, Transformación y Carga de datos.
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ 💡
+ **¿Qué ofrecemos?** 
+
+
+
+* Contrato estable
+* Más de 22 días de vacaciones
+* Salario competitivo acorde a experiencia
+* Horario de entrada de 07:30 a 09:00 y salida de 17:00 a 18:30\. Viernes y meses de veramo jornada intensiva.
+
+
+
+  
+
+
+
+
+
+ Si te apasiona la tecnología y quieres marcar la diferencia,
+ **te estamos esperando** 
+ .
+ 
+
+
+
+  
+
+
+
+
+
+ 🔗
+ **Apúntate y forma parte del futuro de la defensa en Europa!** 
+
+
+
+
+ \#PowerBi \#Defensa \#OportunidadLaboral \#ETL \#SQL \#SQLServer \#Tecnología \#PowerQuery
+ 
+
+
+
+  
+
+
+
+
+
+*Garantizamos la igualdad de oportunidades en el acceso a este puesto. En aquellas áreas en las que haya menos representación de mujeres u hombres, trabajamos activamente para fomentar un mayor equilibrio*",Escribano Mechanical and Engineering,"Alcalá de Henares, Community of Madrid, Spain",fulltime,False,mid-senior level,Information Technology,Defense and Space Manufacturing,1986,"Alcalá de Henares, Spain",201-500 employees,Aerospace & Defense,50M-100M,Private Company,43.500€ - 65.000€,35.000€ - 48.000€,,3.4,43500.0,35000.0,,65000.0,48000.0,,54250.0,41500.0,,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+li-4338861544,Becario/a Ciencia Datos,"**Elecnor** 
+ es una compañía global con más de 22\.000 trabajadores y presente en más de 50 países que desarrolla y construye proyectos y servicios en los sectores de infraestructuras, energías renovables y nuevas tecnologías.
+ 
+
+
+
+  
+
+
+
+
+
+ Actualmente buscamos incorporar un/a estudiante de último año de Grado Ciencia Datos en para un importante proyecto en Valencia.
+ 
+
+
+
+  
+
+
+
+
+
+**En dependencia del responsable del centro, tus funciones serán:** 
+
+
+
+* Apoyo en la recopilación y preparación de datos.
+* Apoyo en la realización de análisis de datos.
+* Ayudar en el desarrollo y la evaluación de modelos
+* Apoyo en la automatización de tareas de manipulación de datos
+* Trabajar en estrecha colaboración con otros miembros del equipo de ciencia de datos, ingenierios/as y expertos en la materia.
+
+
+
+  
+
+
+
+
+
+**¿Qué esperamos de ti?** 
+
+
+
+* Que seas estudiante de último curso y/o similar.
+* Posibilidad de realizar convenio de prácticas (curriculares o extracurriculares) a través de la universidad/entidad formativa.
+
+
+
+  
+
+
+
+
+
+**¿Qué ofrecemos?** 
+
+
+
+* Incorporación a una gran empresa centrada en el desarrollo y construcción de proyectos y servicios en los sectores de infraestructuras, energías renovables y nuevas tecnologías.
+* Convenio de prácticas curriculares o extracurriculares, con posibilidad de posterior incorporación a plantilla.
+* Ayuda económica al estudio mensual, a determinar, según la jornada de prácticas.",Elecnor Group,"Alacuás, Valencian Community, Spain",parttime,False,internship,"Project Management, Engineering, and Customer Service",Engineering Services and Repair and Maintenance,1958,"Madrid, Spain",5001-10000 employees,Energy & Utilities,1B-5B,Private Company,24.000€ - 35.000€,8.000€ - 14.000€,,3.3,24000.0,8000.0,,35000.0,14000.0,,29500.0,11000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+li-4292961788,Data Analyst EMEA Performance Media,"What You'll Do:
+   
+
+  
+
+ As a Data Analyst in our Analytics, Performance Media, Retail team, you will drive advertising strategies thanks to your oversight of business objectives and technical expertise of our products. You will answer the analytical needs of a set of our largest performance media clients in the retail industry.
+   
+
+  
+
+* Client insights: you will analyse complex data from multiple sources to understand the performance of our advertisers’ campaigns and generate innovative and impactful insights
+* Business strategy: you will partner with account executives, account strategists, and campaign managers to help drive client strategy and direction
+* Client interactions: you will present some of your insights directly to clients in your portfolio, often through videoconference and occasionally in person for which there may be a need to travel
+* Reporting tools and metrics: you will develop and scale reports and metrics that will present actionable insights to teams across the business and strategic leadership.
+* Testing: you will design, monitor and analyse A/B tests to understand better how our products work for clients.
+* Collaborative projects: you will work on ad hoc projects with different teams to automate analyses globally, improve our internal processes and our way of working and scale knowledge across the company
+
+
+ Your work environment:
+   
+
+  
+
+* Hybrid working setup, combining benefits of working in\-office and remotely.
+* A tech\-forward, primarily digital workspace.
+* Need special work hours? Let's talk about it!
+
+
+ Who You Are:
+   
+
+  
+
+* At least 1 year of experience in data analysis.
+* A problem\-solver with a passion for analytics and a logical approach to challenges.
+* Able to solve data problems using Python, SQL, and enthusiastic about automating and scaling solutions.
+* Experience using Generative AI solutions to augment data exploration, automate insights, or generate analytical narratives is strongly preferred.
+* Business\-minded with a goal to turn data insights into actionable strategies.
+* Team player who thrives in a collaborative, inclusive, and vibrant workspace.
+* You are skilled at simplifying complex concepts for diverse audiences, both virtually and in person.
+* Experience in online advertising, marketing, or consulting will be a plus.
+* Fluent in English.
+* Must be eligible to work in Spain full\-time with no restrictions.
+
+
+ We acknowledge that many candidates may not meet every single role requirement listed above. If your experience looks a little different from our requirements but you believe that you can still bring value to the role, we’d love to see your application!
+   
+
+  
+
+ Who We Are:
+   
+
+  
+
+ Criteo is a leader in commerce media, helping brands, agencies, and publishers create meaningful consumer connections through AI\-powered advertising solutions. We’re shaping a more open and sustainable digital future for advertising.
+   
+
+  
+
+ At Criteo, our culture is as unique as it is diverse. From our offices across the globe or from the comfort of home, our 3,600 Criteos collaborate together to build an open, impactful, and forward\-thinking environment.
+   
+
+  
+
+ We foster a workplace where everyone is valued, and employment decisions are based solely on skills, qualifications, and business needs—never on non\-job\-related factors or legally protected characteristics.
+   
+
+  
+
+ What We Offer:
+   
+
+  
+
+ 🏢 Ways of working – Our hybrid model blends home with in\-office experiences, making space for both.
+   
+
+  
+
+ 📈 Grow with us – Learning, mentorship \& career development programs.
+   
+
+  
+
+ 💪 Your wellbeing matters – Health benefits, wellness perks \& mental health support.
+   
+
+  
+
+ 🤝 A team that cares – Diverse, inclusive, and globally connected.
+   
+
+  
+
+ 💸 Fair pay \& perks – Attractive salary, with performance\-based rewards and family\-friendly policies, plus the potential for equity depending on role and level.
+   
+
+  
+
+ Additional benefits may vary depending on the country where you work and the nature of your employment with Criteo.",Criteo,"Barcelona, Catalonia, Spain",fulltime,True,entry level,Information Technology,Advertising Services,2005,"Paris, France",1001-5000 employees,Information Technology,1B-5B,Public Company,35.000€ - 60.000€,28.000€ - 36.000€,,3.9,35000.0,28000.0,,60000.0,36000.0,,47500.0,32000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,1,0,1,1
+li-4324060394,Senior Clinical Data Analyst - Evinova,"**About Evinova**
+ Evinova is a pioneering health tech business with a mission to transform billions of patients’ lives through technology, data, and innovative delivery practices. We deliver globally\-scaled digital health solutions that are science\-based, evidence\-led, and human experience\-driven—serving clinical trial sponsors, research organizations, care teams, and patients across 40\+ countries.
+   
+
+  
+
+ Our platform accelerates clinical development, elevates patient experiences, and enables better health outcomes. By joining Evinova, you’ll be part of a diverse, ambitious team that pushes the boundaries of science by digitally empowering a deeper understanding of the patients we serve. We believe that when unexpected teams come together, bold thinking is unleashed, inspiring life\-changing medicines and digital solutions.
+   
+
+  
+
+ At Evinova, You’ll Help Deliver Digital Health Solutions That Accelerate Clinical Development, Reduce Patient Burden, And Improve Outcomes For Sponsors, Sites, And Patients. You’ll Be Part Of a Team That Values
+   
+
+  
+
+* Science\-led innovation: We follow the science and push boundaries with evidence\-led solutions.
+* Patient\-first mindset: Every decision is made with the patient in mind.
+* Collaboration and empowerment: We believe in the power of diverse teams and encourage bold thinking.
+* Integrity and transparency: We act with accountability and prioritize doing the right thing.
+* Entrepreneurial spirit: We drive sustainable change and take smart risks.
+
+
+**Introduction To Role**
+ Are you ready to lead and inspire a team of Clinical Data Analysts? As a Senior Clinical Data Analyst, you'll play a pivotal role in managing and mentoring our growing team while actively contributing to data delivery. This player\-coach position allows you to shape the team's development, improve processes, and drive strategic impact across our portfolio. You'll be at the forefront of optimizing clinical trial execution and patient outcomes, collaborating closely with cross\-functional teams and providing valuable input on the development of data products and tools that support our mission to deliver market\-leading digital health solutions.
+   
+
+  
+
+**Accountabilities**
+* Lead and Mentor: Manage and develop a team of Clinical Data Analysts, fostering a culture of collaboration, empowerment, and continuous improvement.
+* Data Management: Drive the development, review, and sign\-off of data management documentation, including Data Management Plans and Data Transfer Agreements with customer study teams.
+* Data Standards: Define and validate raw data standards for clinical measurements and digital endpoints (e.g., eCOA, sensor data).
+* Pipeline Configuration: Configure mapping files and test datasets to reflect agreed clinical data flows; validate data outputs to ensure alignment with specifications.
+* Troubleshooting: Collaborate with cross\-functional teams to resolve data\-related issues in production environments, ensuring minimal disruption to clinical operations.
+* Change Management: Submit and track change requests for production deployments and updates.
+* Stakeholder Engagement: Represent the Data Delivery function in internal and external meetings, driving data transfer requirements, timelines, and deliverables.
+* Communication: Communicate effectively with internal teams, Evinova study teams, and customers to ensure smooth data operations.
+* Continuous Improvement: Support ongoing enhancement of data delivery processes and contribute to knowledge sharing across teams.
+
+
+**Essential Skills/Experience**
+* Bachelor’s or Master’s degree in a relevant field (e.g., Clinical Data Management, Computer Science, Data Engineering).
+* Significant experience in clinical data management and digital health delivery.
+* Strong understanding of clinical data standards (e.g., RDS), mapping, and transformation processes.
+* Knowledge of regulatory standards (e.g., GxP, ICH GCP, FDA 21 CFR, GDPR).
+* Familiarity with tools such as AWS S3 (including error logs), JIRA, and scripting languages (e.g., TypeScript).
+* Proficiency with GitHub for basic operations (push, pull, merge, pull requests).
+* Experience working in VSCode or other coding editors.
+* Skilled in JSON text formatting and data mapping, including creating configuration files in JSON and TypeScript.
+* Experience with SAS Universal Viewer (SAS7DBAT).
+* Proficient in the Microsoft suite (Teams, SharePoint, Excel, and Word).
+* Ability to interpret and troubleshoot data pipeline configurations and test outcomes.
+* Excellent communication and collaboration skills across technical and clinical teams.
+* Comfortable working across clinical, technical, and operational teams.
+
+
+ When we put unexpected teams in the same room, we unleash bold thinking with the power to inspire life\-changing medicines. In\-person working gives us the platform we need to connect, work at pace and challenge perceptions. That's why we work, on average, a minimum of three days per week from the office. But that doesn't mean we're not flexible. We balance the expectation of being in the office while respecting individual flexibility. Join us in our unique and ambitious world.
+   
+
+  
+
+ At Evinova we are committed to transforming healthcare through innovation. Our inclusive partnerships internally and externally accelerate efforts to co\-create a digital ecosystem that enhances patient experiences. With a global footprint that provides access to the latest innovations, we harness digital, data, and analytics to reimagine healthcare delivery. Our collaborative culture supports your ambitions and learning at scale while making a meaningful impact on patients' lives.
+   
+
+  
+
+ Ready to make a difference? Apply now to join our team!
+   
+
+  
+
+**Date Posted**
+ 05\-dic\-2025
+   
+
+  
+
+**Closing Date**
+ 11\-dic\-2025
+   
+
+  
+
+ AstraZeneca embraces diversity and equality of opportunity. We are committed to building an inclusive and diverse team representing all backgrounds, with as wide a range of perspectives as possible, and harnessing industry\-leading skills. We believe that the more inclusive we are, the better our work will be. We welcome and consider applications to join our team from all qualified candidates, regardless of their characteristics. We comply with all applicable laws and regulations on non\-discrimination in employment (and recruitment), as well as work authorization and employment eligibility verification requirements.",Evinova,"Barcelona, Catalonia, Spain",fulltime,False,mid-senior level,Information Technology,Pharmaceutical Manufacturing,2023,"Cambridge, UK",201-500 employees,Pharmaceutical & Biotechnology,100M-500M,Subsidiary,45.000€ - 70.000€,45.000€ - 62.000€,,4.0,45000.0,45000.0,,70000.0,62000.0,,55000.0,53500.0,,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,1,0,1,1
+li-4338223758,Analista Power BI,"En
+ **Amara NZero** 
+ , lideramos la Transición Energética 🌱 enfocándonos en la descarbonización ♻️, electrificación ⚡ y eficiencia energética/digitalización 🌐. Con presencia internacional 🌎 y un equipo de más de 2200 personas, nos encontramos en plena expansión internacional.
+ 
+
+
+
+  
+
+
+
+
+
+ Actualmente estamos en búsqueda 🔍 de un
+ **""Analista Power BI""** 
+ para unirse a nuestro equipo de
+ **Business Intelligence** 
+ en Madrid. .
+ 
+
+
+
+  
+
+
+
+
+
+**Responsabilidades ✔:** 
+
+
+
+
+  
+
+
+
+
+* Diseñar, construir y mantener darshboards, reports y modelo de datos interactivos y eficientes.
+* Implementar y optimizar consultas DAX.
+* Arquitectura y modelado de datos.
+* Integración con Microsoft Fabric para la modernización del entorno de datos.
+* Análisis y soporte a las diferentes áreas de negocio a nivel global.
+* Seguimiento y mantenimiento de la seguridad de los informes.
+
+
+
+  
+
+
+
+
+
+**Requisitos 👌🏽:** 
+
+
+
+
+  
+
+
+
+
+* Experiencia: 3 años en Power BI Desktop y Power BI Service.
+* Idiomas: inglés fluido. Contacto directo con países de Europa y USA.
+* Lenguajes clave: DAX y Power Query.
+* Plataformas de datos: componentes de Microsoft Fabric.
+* SQL para extracción y manipulación de datos.
+* Diseño de BBDD y modelafo dimensional (Kimball)
+* Valorable: certificado Microsotf (PL\-300, Power BI Data Analyst), fuente de datos procedentes de SAP S/4 HANA y nociones de Python.
+
+
+
+  
+
+
+
+
+
+**Ofrecemos:** 
+
+
+
+
+  
+
+
+
+
+* Contrato indefinido 📝
+* Horario de lunes a jueves de 8:00 a 17:00 (30 mins comida), viernes hasta las 14:00⏰
+* Jornada intensiva en verano de 8:00 a 15:00 ☀
+* Salario fijo en 12 pagas \+ seguro médico privado \+ retribución flexible 💰
+* 23 días de vacaciones 🧳
+* Un entorno de trabajo ágil 🚀 y colaborativo siguiendo nuestros valores.
+* Oportunidades de desarrollo en un proyecto en pleno crecimiento 🌟.
+
+
+
+  
+
+
+
+
+
+ ¡Únete a nuestro equipo 🤝 y forma
+ **parte de la familia Amara NZero!**",Amara NZero,"Madrid, Community of Madrid, Spain",fulltime,False,associate,General Business and Analyst,Services for Renewable Energy,2007,"Madrid, Spain",51-200 employees,Energy & Utilities,10M-50M,Private Company,35.000€ - 55.000€,26.000€ - 34.000€,,N/A,35000.0,26000.0,,55000.0,34000.0,,45000.0,30000.0,,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+li-4347008779,Data Analyst,"Desde
+ **SOTEC – Grupo ASTEK** 
+ estamos buscando un/a
+ **Analista de Datos** 
+ para proyecto del sector educativo.
+ 
+
+
+
+  
+
+
+
+
+
+ Si tienes
+ **\+5 años de experiencia** 
+ en análisis de datos, dominio de
+ **Power BI (DAX)** 
+ y experiencia en
+ **procesos ETL** 
+ , esta oportunidad es para ti.
+ 
+
+
+
+  
+
+
+
+
+
+ 🔍
+ **Tu misión:** 
+
+
+
+* Mantener y mejorar cuadros de mando críticos (WIP, Información Académica, Matriculación).
+* Dar continuidad al Cuadro de Mando de Directores de Grado y al Panel de Información Académica.
+* Atender solicitudes puntuales de información a través de VITA.
+
+
+
+  
+
+
+
+
+
+ 🎓
+ **Formación requerida:** 
+
+
+
+
+ Ingeniería, Matemáticas, Estadística, Ciencias de Datos o similares, con base cuantitativa y tecnológica. Valorable máster y certificaciones en analítica/Power BI.
+ 
+
+
+
+  
+
+
+
+
+
+ 📅
+ **Inicio:** 
+ Proyecto Temporal con posibilidad de continuidad.
+ 
+
+
+
+ 📍
+ **Modalidad:** 
+ Mixta (Zona Pozuelo)
+ 
+
+
+
+  
+
+
+
+
+
+ SOTEC es una empresa comprometida con la igualdad de oportunidades, sin importar raza, sexo, religión, edad, orientación sexual, estado civil, discapacidad, nacionalidad o identidad de género. Nos esforzamos cada día por eliminar cualquier tipo de sesgo",SOTEC CONSULTING,"Pozuelo de Alarcón, Community of Madrid, Spain",fulltime,False,associate,Consulting,IT Services and IT Consulting,N/A,"Madrid, Spain",201-500 employees,Information Technology,10M-50M,Private Company,40.000€ - 60.000€,26.000€ - 34.000€,,N/A,40000.0,26000.0,,60000.0,34000.0,,50000.0,30000.0,,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+li-4291858411,Data Analyst Senior,"En el
+ **Grupo Sener** 
+ , ponemos al servicio de nuestros clientes el conocimiento de casi siete décadas de ingeniería e innovación tecnológica para ayudarles con los problemas y retos de su día a día.
+   
+
+  
+
+ Necesitamos incorporar perfiles a
+ **Sener Digital** 
+ , que tiene un enfoque absolutamente digital, lo que complementa de manera perfecta el ámbito de actuación con la eficiencia operativa.
+   
+
+  
+
+ Queremos acompañar en la transformación digital de las empresas y de sus negocios en todo tipo de mercados, tales como industria, energía, infraestructuras, transporte, aeroespacial, defensa o salud.
+   
+
+  
+
+ Nuestra misión en
+ **Sener Digital** 
+ es impulsar la digitalización mediante el conocimiento de la industria y los procesos operativos, haciendo que nuestros clientes sean más orientados a los datos, seguros y eficientes ante la creciente competencia del mercado.
+   
+
+  
+
+**Qué harás:**
+ Como
+ **Data Analyst** 
+ en
+ **Sener Digital** 
+ , serás una figura clave en la transformación de datos en conocimiento accionable. Liderarás el diseño de modelos analíticos y visualizaciones avanzadas que respalden la toma de decisiones estratégicas en sectores como industria, energía y aeroespacial. Trabajarás en estrecha colaboración con equipos de negocio, arquitectura de datos y tecnología para garantizar soluciones de alto impacto.
+   
+
+  
+
+ Como
+ **responsabilidades** 
+ clave destacamos las siguientes:
+   
+
+  
+
+ Buscamos a una persona con amplia experiencia trabajando en proyectos y productos de analítica de datos que se una a nuestro equipo para desarrollar e implementar soluciones de analítica en casos de uso reales.
+   
+
+  
+
+* Liderar la identificación de necesidades de negocio en cuanto a la analítica, colaborando con equipos multidisciplinares para definir KPIs, métricas clave y estructuras de datos que ayuden a nuestros productos y clientes a tomar decisiones basadas en datos.
+* Colaborar con los arquitectos de datos en el diseño de modelos de datos analíticos orientados a facilitar el consumo de información mediante herramientas de BI.
+* Desarrollar dashboards e informes avanzados en Power BI, asegurando claridad, impacto visual y alineación con los objetivos de negocio.
+* Validar la calidad de los datos utilizados, proponiendo mejoras en los procesos de ingesta y transformación.
+* Comunicar hallazgos y recomendaciones a stakeholders de alto nivel mediante storytelling y visualizaciones efectivas.
+* Mentorizar a perfiles más junior, promoviendo buenas prácticas en analítica y visualización de datos.
+
+
+**Qué esperamos de ti:**
+* Más de 6 años de experiencia en proyectos de analítica descriptiva, con foco en la entrega de valor a negocio. Se espera que, al menos, 2 años hayan sido liderando esos proyectos.
+* Capacidad para asumir liderazgo técnico en proyectos de analítica descriptiva, colaborando estrechamente con arquitectos de datos.
+* Habilidades de comunicación excepcionales, con capacidad para explicar decisiones técnicas a perfiles no técnicos.
+* Experiencia trabajando en proyectos con metodologías ágiles (Scrum/Kanban), participando activamente en las ceremonias.
+* Experiencia en sectores como energía, industria o aeroespacial, será altamente valorada.
+* Se valorará positivamente la experiencia en la implantación de modelos sencillos de ML o el uso de Generative AI en el contexto de la analítica descriptiva y dashboarding.
+
+
+**Qué te ofrecemos:**
+ Estos son algunos de los beneficios de los que disfrutarás en el
+ **Grupo Sener** 
+ :
+   
+
+  
+
+* Tendrás la oportunidad de participar en proyectos innovadores y de alto nivel tecnológico a nivel internacional, colaborando con un equipo multidisciplinar y altamente cualificado.
+* Disfrutaras de una mejor gestión de tu tiempo a través de nuestras políticas de flexibilidad horaria y trabajo en remoto.
+* Podrás optimizar tu salario con nuestro plan retributivo flexible (tarjeta de comida, seguro médico privado, tickets guardería...) y dispondrás de un seguro de vida y accidentes.
+* Te cuidaremos con nuestro programa de bienestar físico y emocional, que incluye deportes, talleres, etc.
+* Impulsaremos tu desarrollo profesional, con formación técnica, en habilidades, idiomas, etc. para que continúes creciendo y alcanzando tus metas.
+* Promovemos la igualdad de oportunidades, diversidad e inclusión de todas las personas y estamos certificados como Entidad Familiarmente Responsable (efr).
+
+
+ Si te sientes identificado/a con nuestros valores y quieres formar parte de una ingeniería familiar internacional puntera, ¡te esperamos! Queremos llegar tan lejos como quieras llegar tú.",Sener,"Cerdanyola del Vallès, Catalonia, Spain",fulltime,False,mid-senior level,Information Technology,Professional Services,1956,"Bilbao, Spain",1001-5000 employees,Consulting & Professional Services,500M-1B,Private Company,45.000€ - 70.000€,40.000€ - 55.000€,,3.7,45000.0,40000.0,,70000.0,55000.0,,57500.0,47500.0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+li-4331494185,Desarrollador Data Integration & Business Intelligence,"Somos que nuestra diversidad aporta valor a los equipos, a nuestra cultura y a los clientes. Sabemos que las mejores ideas y soluciones surgen en entornos inclusivos donde todos nos sentimos vistos, escuchados y valorados para que podamos desarrollar nuestro máximo talento. Hemos sido reconocidos como uno de los mejores lugares para trabajar en España por la lista Forbes y el ranking de Actualidad Económica, y es que contamos con la mejor propuesta de valor para todos los que formamos parte de Aegon: 🤸‍♂️ Apostamos por la flexibilidad a través de nuestro modelo de trabajo híbrido: contamos con la posibilidad de teletrabajar al menos tres días por semana y también de compartir tiempo en unas oficinas adaptadas a la metodología ágil. 💃🏻 Te ayudamos a conciliar y desconectar, con flexibilidad horaria durante todo el año y jornada intensiva en el verano. 🥰 Las mejores acciones para tu bienestar físico y mental (seguro de salud gratuito, fisioterapia en la oficina, iniciativas de vida saludable, etc.) y un gran abanico de beneficios y ventajas sociales (la empresa hace una alta aportación a tu plan de pensiones, seguro de ahorro para la jubilación, retribución flexible, ayudas a la formación, regalo de Navidad, etc.). 🏔️ Oportunidades de desarrollo a todos los niveles mediante proyectos transversales e internacionales. Contamos con acciones de reconocimiento, compensación variable para todos y feedback continuo. Nuestro modelo de gestión está basado en tener conversaciones de calidad de manera recurrente, donde tendrás un papel protagonista. 💙 Cultura: el 87% de empleados estamos orgullosos de trabajar en Aegon. Somos una empresa internacional, cercana y empática La oportunidad laboral de tu vida
+   
+
+  
+
+ Sobre ti:
+   
+
+  
+
+* Experiencia de al menos 3 años en proyectos de Datos, Business Intelligence y Analytics.
+* Conocimientos sólidos en:
++ ETL (PowerCenter/Informatica Developer) y modelado de datos.
++ SQL / PL\-SQL y entornos DWH / Data Lakes.
++ Power BI para visualización.
++ Servicios AWS (S3, Athena, Redshift, DMS).
+
+* Valorable experiencia en sector seguros.
+* Familiaridad con bases de datos (Oracle, SQL Server, MySQL, PostgreSQL) y entornos Cloud (AWS y Azure).
+
+
+ Sobre la posición
+   
+
+  
+
+* Participar en el diseño y desarrollo de evolutivos y proyectos en la plataforma informacional
+* Analizar requisitos y colaborar con áreas de IT y negocio.
+* Implementar y probar procesos de carga en DataLake/DWH.
+* Documentar y aplicar estándares corporativos.
+* Realizar planes de pruebas unitarias y de usuario.
+* Despliegue de software y resolución de incidencias.
+* Brindar soporte y formación a perfiles menos experimentados.
+
+
+ Apply",Aegon Seguros,,fulltime,False,mid-senior level,Information Technology and Engineering,Financial Services,1983,"The Hague, Netherlands",10001+ employees,Finance & Banking,10B+,Public Company,65.000€ - 90.000€,38.000€ - 52.000€,,3.5,65000.0,38000.0,,90000.0,52000.0,,77500.0,45000.0,,1,1,0,0,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+li-4337099172,Data Analyst con Power BI,"*¿Te apasiona el mundo de Data? ¿Has trabajado como Data Analyst?* 
+
+
+
+
+  
+
+
+
+
+
+ Sí es así, esta oportunidad te encantará. Deja que te expliquemos un poco más:
+ 
+
+
+
+  
+
+
+
+
+
+**Sobre el puesto** 
+ :
+ 
+
+
+* Trabajaras en la digitalización de nuevas iniciativas del área de Data.
+* Mejorar de la integridad de los datos.
+* Realización de dashboards
+* Dispondrás de flexibilidad horaria entre otros beneficios.
+* Tendrás contratación indefinida desde el primer momento.
+* Dispondrás de ticket restaurant, seguro médico y retribución flexible entre otros beneficios.
+
+
+
+  
+
+
+
+
+
+**Sobre ti** 
+ :
+ 
+
+
+* Al menos 3 años de experiencia previa en Data.
+* Experiencia en herramientas de visualización de datos
+ **preferiblemente Power BI.**
+* Experiencia en manejo de Bases de Datos SQL.
+* Capacidad de trabajo en equipo.
+* **Posibilidad de hacer un
+ 
+ modelo 100% remoto**
+
+
+
+  
+
+
+
+
+
+ Si te interesa la oportunidad y conocer todos los detalles, no dudes en aplicar al puesto para que podamos contactarte y hablar mejor sobre la posición, darte todos los detalles y resolver cualquier duda que te pueda surgir.
+ 
+
+
+
+  
+
+
+
+
+
+*Agap2 es una empresa que ofrece igualdad de oportunidades, por ello nos comprometemos a tratar todas las candidaturas por igual en función de sus capacidades, logros y experiencia. Animamos a cualquier persona a presentar su candidatura que será tratada con igualdad de oportunidades independientemente de su raza, nacionalidad, sexo, edad, discapacidad, orientación sexual, identidad de género o cualquier otra característica.*",agap2 Spain,,fulltime,False,associate,Information Technology,IT Services and IT Consulting,2005,"Paris, France",1001-5000 employees,Consulting & Professional Services,100M-500M,Private Company,25.000€ - 45.000€,26.000€ - 34.000€,,3.4,25000.0,26000.0,,45000.0,34000.0,,35000.0,30000.0,,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+li-4341932112,Data Process Analyst,"En ALTEN sabemos que el éxito de nuestros proyectos depende del talento y la implicación de las personas que forman nuestro equipo.
+ 
+
+
+
+ Si tienes experiencia trabajando como Data Process Analyst, disfrutas analizando procesos end\-to\-end, te motiva profundizar en datos para entender qué ocurre en las instalaciones y te sientes cómodo identificando desviaciones, causas raíz y oportunidades de mejora, queremos conocerte.
+ 
+
+
+
+ Buscamos a alguien que aporte solidez analítica, experiencia trabajando con SQL, Power BI y Python, iniciativa para proponer mejoras basadas en datos y capacidad para trabajar en entornos colaborativos, ágiles y con alto nivel de detalle en la comunicación y presentación de resultados.
+ 
+
+
+
+ Nos comprometemos a potenciar tu talento, escuchar tus expectativas y ofrecerte un entorno donde puedas crecer profesionalmente mientras contribuyes a proyectos de alto impacto tecnológico en el área de Calidad de Instalaciones \& Performance.
+ 
+
+
+
+  
+
+
+
+
+
+ ¿Te unes a nuestro \#WelcomeHome?
+ 
+
+
+
+  
+
+
+
+
+
+ ¿Qué buscamos?
+ 
+
+
+
+ • \+2 años de experiencia analizando procesos operativos, identificando desviaciones y trabajando con KPIs.
+ 
+
+
+
+ • Experiencia sólida realizando análisis de datos con SQL (consultas complejas, joins, extracción de datos desde múltiples fuentes).
+ 
+
+
+
+ • Manejo de Power BI para creación de dashboards, reporting visual y modelado de datos.
+ 
+
+
+
+ • Conocimientos en Python aplicados a análisis, automatización o manipulación de grandes volúmenes de datos.
+ 
+
+
+
+ • Capacidad para investigar problemas en instalaciones, profundizar hasta la causa raíz y documentar hallazgos de forma estructurada.
+ 
+
+
+
+ • Experiencia aplicando metodologías de análisis de causa raíz: 8D, 5 Porqués, Ishikawa o similares.
+ 
+
+
+
+ • Habilidad para transformar datos en insights claros y accionables, con alto nivel de detalle en el análisis y en la presentación.
+ 
+
+
+
+ • Capacidad para comunicar resultados de manera clara y visual a equipos locales e internacionales.
+ 
+
+
+
+ • Experiencia trabajando con bases de datos relacionales y estructuras complejas de información.
+ 
+
+
+
+ • Familiaridad con KPIs operativos y técnicos relacionados con procesos, instalaciones o rendimiento.
+ 
+
+
+
+ • Capacidad para obtener información tanto en remoto como realizando visitas puntuales a instalaciones para investigar desviaciones.
+ 
+
+
+
+ • Perfil analítico, orientado a resultados, con pensamiento crítico y autonomía para proponer mejoras basadas en datos.
+ 
+
+
+
+ • Buen manejo de herramientas de trabajo colaborativo (Excel avanzado, PowerPoint, Jira, Confluence o similares).
+ 
+
+
+
+ • Proactividad, curiosidad técnica y gusto por “cacharrear” hasta entender completamente el origen de un problema.
+ 
+
+
+
+ • Buena comunicación, tanto escrita como verbal, y capacidad para presentar conclusiones a distintos niveles de la organización.
+ 
+
+
+
+ • Nivel de inglés B2 en adelante para participar en reuniones y coordinarse con equipos de otros países.
+ 
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ ¿QUÉ PODEMOS OFRECERTE?
+ 
+
+
+
+ \- Formar parte de una gran empresa competitiva y en continuo crecimiento.
+ 
+
+
+
+ \- Integración en un equipo de profesionales altamente cualificado, con un buen clima laboral, innovador y dinámico.
+ 
+
+
+
+ \- Formación especializada y desarrollo profesional continuo.
+ 
+
+
+
+ \- Beneficios sociales y plan de compensación flexible.
+ 
+
+
+
+ \- Retribución competitiva.
+ 
+
+
+
+  
+
+
+
+
+
+ ¿QUIÉNES SOMOS?
+ 
+
+
+
+ Somos un equipo. Formamos parte de ALTEN, una multinacional europea especializada en proporcionar servicios de consultoría, tecnología de la información y servicios de ingeniería a las principales compañías del mercado español.
+ 
+
+
+
+ Si te gustan las cifras, te diremos que en España tenemos una facturación de 217 millones de euros, 9 sedes y un equipo formado por 5\.240 personas.
+ 
+
+
+
+ Además, en ALTEN nos enorgullecemos de ofrecer igualdad de oportunidades con independencia de género, edad, diversidad de capacidades o país de origen. Nuestro compromiso está con el talento y con las personas que lo tienen.",ALTEN,"Madrid, Community of Madrid, Spain",fulltime,False,associate,Information Technology,"Technology, Information and Media and Computer and Network Security",1988,"Boulogne-Billancourt, France",10001+ employees,Consulting & Professional Services,1B-5B,Public Company,40.000€ - 60.000€,26.000€ - 34.000€,,3.5,40000.0,26000.0,,60000.0,34000.0,,50000.0,30000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,1,0,1,0,1,1
+li-4341852044,Data Engineer,"¿Te motiva trabajar en proyectos de datos reales, creando pipelines sólidos y escalables que impactan en decisiones de negocio?
+ 
+
+
+
+  
+
+
+
+
+
+ En
+ **Next Digital** 
+ te ofrecemos un entorno donde la
+ **flexibilidad es de verdad** 
+ , el
+ **ambiente es joven y cercano** 
+ , y donde crecerás rodeado/a de profesionales que disfrutan lo que hacen.
+ 
+
+
+
+  
+
+
+
+
+
+ Nos dedicamos a ayudar a grandes empresas a transformar sus procesos con tecnología puntera. Y lo hacemos desde la cercanía, la autonomía y el aprendizaje continuo. ¿Te unes?
+ 
+
+
+
+  
+
+
+
+
+
+ ✅
+ **¿Qué te ofrecemos?** 
+
+
+
+* **100% remoto real y flexibilidad total.** 
+ Puedes trabajar desde donde quieras y adaptar tu horario a tu vida. Aquí la conciliación es una realidad.
+* **Jornada intensiva en julio, agosto y los viernes.** 
+ Para que disfrutes más de tu tiempo libre sin renunciar a un buen proyecto.
+* **Vacaciones que sí desconectan.** 
+ 23 días laborables \+ semana extra en Navidad \+ 24 y 31 de diciembre libres. Y tú eliges los festivos: Madrid o tu lugar de residencia.
+* **Formación continua y certificaciones a medida.** 
+ Bolsa de horas para formarte (100h / 1000 €), clases de inglés, y te financiamos certificaciones si lo necesitas para tu desarrollo.
+* **Retribución flexible y ayuda para teletrabajo.** 
+ Ticket restaurante, guardería, internet, seguro médico… y 20 €/mes extra por teletrabajar.
+* **Gympass o seguro médico, tú eliges.** 
+ Para que puedas cuidarte por dentro y por fuera.
+* **Actividades de team building y buen rollo real.** 
+ Desde escape rooms hasta cenas, lo importante es vernos, reírnos y pasarlo bien.
+* **Plan de crecimiento y desarrollo profesional.** 
+ Apostamos por el talento y te acompañamos para que sigas subiendo de nivel.
+
+
+
+  
+
+
+
+
+
+ 🧩
+ **Tu rol como Data Engineer en Next Digital** 
+
+
+
+
+ Buscamos a alguien con experiencia sólida construyendo y manteniendo pipelines de datos, con autonomía, curiosidad y ganas de trastear y aprender cosas nuevas.
+ 
+
+
+
+ Te sentirás como en casa si vienes del mundo del
+ **ETL/ELT** 
+ , te gusta optimizar procesos y te motivan los retos técnicos.
+ 
+
+
+
+ 🔧
+ **¿Qué harás en tu día a día?** 
+
+
+
+* Extraer datos desde
+ **APIs, ficheros CSV/Excel o CRMs** 
+ .
+* Analizar información con
+ **SQL** 
+ o
+ **DBT** 
+ .
+* Diseñar y construir
+ **ETLs y pipelines eficientes** 
+ , escalables y mantenibles.
+* Integrar y modelar datos en el
+ **Data Warehouse** 
+ .
+* Aportar ideas, mejorar procesos y proponer nuevas formas de hacer las cosas.
+
+
+
+  
+
+
+
+
+
+ 🌟
+ **Qué te hará brillar en esta posición** 
+
+
+
+* **Tu experiencia con Python y SQL.** 
+ Porque podrás aportar valor desde el primer día.
+* **Conocimientos en Airflow, DBT o Spark.** 
+ No hace falta dominarlos todos, pero sí sentirte cómodo/a en entornos de datos modernos.
+* **Tu visión cloud.** 
+ Especialmente con
+ **AWS** 
+ o
+ **Azure** 
+ , para que puedas acompañar la evolución del stack.
+* **Curiosidad y ganas de aprender.** 
+ Si eres de los/as que siempre está probando herramientas nuevas, encajarás perfectamente.
+* **Responsabilidad y autonomía.** 
+ Nos gusta confiar y que cada persona lidere su trabajo.
+
+
+
+  
+
+
+
+
+
+ 🙌
+ **¿Te unes a Next Digital?** 
+
+
+
+
+ Aquí te ofrecemos mucho más que un trabajo: un espacio donde puedes ser tú, crecer, aportar y disfrutar.
+ 
+
+
+
+ Creemos en la tecnología, pero sobre todo en las personas.
+ 
+
+
+
+ 📩
+ **Si te encaja, inscríbete o escríbenos. ¡Nos encantará conocerte!**",NEXT DIGITAL,,fulltime,False,associate,Information Technology,IT Services and IT Consulting,N/A,N/A,51-200 employees,Information Technology,1M-10M,Private Company,70.000€ - 110.000€,28.000€ - 38.000€,,N/A,70000.0,28000.0,,110000.0,38000.0,,90000.0,33000.0,,1,1,1,1,0,0,1,0,0,0,1,0,0,1,0,1,0,1,1,0,0,1,0,0,0
+li-4323466714,Data Engineer,"Senovo IT is actively looking for Data Engineers with DBT and Databricks experience to join one of our client on freelance contract.
+ 
+
+
+
+  
+
+
+
+
+
+ Contract role: 6\-12 months \+ extension
+ 
+
+
+
+ Languages: only English
+ 
+
+
+
+  
+
+
+
+
+
+**Main requirements:** 
+
+
+
+* 3\-5 years with data engineering
+* PySpark
+* Databricks
+* SQL
+* Python libraries
+* Azure Cloud
+* Kafka
+* Docker/Kubernetes
+* Elasticsearch
+
+
+
+  
+
+
+
+
+
+ If you are interested to discuss more details, please forward your CV as well as contact details to ina@senovo\-it.com",Senovo IT Ltd,,contract,False,mid-senior level,Engineering,Staffing and Recruiting and Financial Services,N/A,"London, UK",11-50 employees,Information Technology,1M-10M,Private Company,60.000€ - 90.000€,45.000€ - 60.000€,,N/A,60000.0,45000.0,,90000.0,60000.0,,75000.0,52500.0,,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+li-4337238291,Trade Operations Data Analyst & Performance Monitoring,"Data Analyst
+   
+
+  
+
+ Report to
+   
+
+  
+
+ Head of Change and Continues Improvement at Global Trade Operations and functionally to Head of Change, Watchtower and Support EMEA Trade Operations.
+   
+
+  
+
+ Mission and Objectives
+   
+
+  
+
+ Within Group BNP Paribas ITO Function, Global Trade Operations, a community of 700\* people in the 3 CIB regions \& 50 countries, leverage on their integrated and global model to accompany the business strategy being the Global Trade operations Platforms a key enablers of the transformation.
+   
+
+  
+
+ The European Trade Finance Service Center has over 140 employees across over 20 nationalities in Spain and provides solutions for Domestic and international Guarantees, Syndicated guarantees, Fronting, Green and sustainable linked guarantees and Documentary products (Import and Export) for both, corporations or institutions, in close collaboration with the Global Trade Solutions teams.
+   
+
+  
+
+ Main responsibilities
+   
+
+  
+
+ The Performance Monitoring and Reporting team is responsible for production of KPIs, reports and dashboards to be sent and shared with main stakeholders and internal clients.
+   
+
+  
+
+**Detailed Responsibilities**
+* Production and analysis of recurrent Report and Dashboards
+* Chairing of SLA meetings with internal stakeholders (Business, IT and Operations).
+* Explore and develop new reports or indicators (identify requirements, sourcing and manage the implementation).
+* Contribute or drive the Continuous Improvement (automation, efficiency, use of new technologies (Python, AI …) on existing indicators. Capacity to act autonomously and proactively.
+* Chairing of SLA meetings with internal clients (MO) and enforce SLA commitments and report
+
+
+**Requirements**
+ Training and occupational experience
+   
+
+  
+
+* Systems and processes:
+* Proficiency in Office (Word/Excel, Power BI)
+* SQL, SSRS ….
+* Power Query, Dax (expert)
+* Data visualisation (expert): Power BI, Tableau, Dataiku….
+* Python (Intermediary.)
+* AI solutions (LLM, Prompting, Data Processing …).
+* Proficiency in Office (Word / Excel / PowerPoint)
+* Trade Finance, Accounting, Cash Management Knowledge (Not mandatory)
+* English (C1 level)
+* French (Not mandatory)
+* Organizational and Analytical skills:
+* Setting priorities, planning actions and methodically progress by coordinating activities and resources in the best efficient way.
+* Risk management. Detecting, analysing and measuring risks, understanding their consequences in a long\-term perspective and acting to reduce them.
+* Adaptability. Adapting one’s behaviour by integrating constraints and opportunities in varying circumstances
+* Client Focus. Ensuring that the client perspective drives all initiatives. Making sure to act to the client’s satisfaction by understanding his needs and providing him with the right solution.
+* Decision\-making skills. Making clear choices at the right time, communicating them and accepting the consequences, taking the environment \& governance in place into account.
+* Delegating. Achieving the bank’s objectives by giving authority and responsibility to the appropriate people. Providing support, directives \& vision.
+* Self Control. Reacting in calm and firm manner in difficult situations to keep delivering a good performance. Mastering one’s reactions and acting with a clear understanding of the situation.
+* Sharing knowledge. Sharing one’s knowledge and experience, providing explanations in a coherent and structured manner, to enable others to put them in practice.
+* Strategic thinking. Looking at things with a logical and sound judgement. Acting with a sense of broader perspective, recognizing important issues from details. Keeping track of long\-term objectives
+* Teamwork. Co\-operative and proactive attitude
+* Ability to report. Keeping hierarchy (included functional link) informed about current activities and their progress in an effective way. Drawing attention towards useful information, risks and sensitive points.
+* A practical approach to problem analysis \& solving.
+* Analytical skills: identifying and presenting key information. Giving a structuring opinion and synthesizing all the elements pertaining to the matter in hand.
+* Integrity. Acting ethically, in compliance with what is said and respecting the company’s values and rules.
+* Ability to communicate clearly – written and oral.
+
+
+**Benefits**
+* Training programs, career plans and internal mobility opportunities, national and international thanks to our presence in different countries.
+* Diversity and Inclusion Committee that ensures an inclusive work environment. In recent years, several employee communities have been created to organize diversity and inclusion awareness actions (PRIDE, We Generations and MixCity).
+* Corporate volunteering program (1 Million Hours 2 Help) in which employees can dedicate time out of their working hours to volunteer activities.
+* Flexible compensation plan.
+* Hybrid telecommuting model (50%).
+* 32 vacation days.
+
+
+**Diversity and inclusion commitment**
+ BNP Paribas Group in Spain is an equal opportunity employer and proud to provide equal employment opportunity to all job seekers. We are actively committed to ensuring that no individual is discriminated against on the grounds of age, disability, gender reassignment, marriage or civil partnership status, pregnancy and maternity/paternity, race, religion or belief, sex or sexual orientation. Equity and diversity are at the core of our recruitment policy because we believe that they foster creativity and efficiency, which in turn increase performance and productivity. We strive to reflect the society we live in, while keeping with the image of our clients.",BNP Paribas,"Madrid, Community of Madrid, Spain",fulltime,False,entry level,Information Technology,Banking,2000,"Paris, France",10001+ employees,Finance & Banking,10B+,Public Company,40.000€ - 60.000€,26.000€ - 34.000€,,3.7,40000.0,26000.0,,60000.0,34000.0,,50000.0,30000.0,,0,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+li-4341392758,Analista de datos,"**Posición:** 
+ Back Office Controller – Especialista en Análisis de datos y Gestión de Proyectos
+ 
+
+
+
+  
+
+
+
+
+
+ Enmarcado dentro del departamento de Movilización de RUBIX
+ 
+
+
+
+  
+
+
+
+
+
+**Funciones:** 
+
+
+
+
+  
+
+
+
+
+* Recopilar y depurar datos de distintas fuentes internas (ERP, CRM, hojas de cálculo, bases de datos).
+* Gestionar y trabajar los datos para definir oportunidades de venta y consolidación.
+* Diseñar, implementar y mantener informes y dashboards (Excel, PowerBI)
+* Automatizar procesos rutinarios y detectar cuellos de botella.
+* Colaborar con equipos y operaciones para identificar oportunidades de optimización de procesos.
+* Participar en proyectos de implantación y captación de negocio.
+* Realizar análisis y presentarlos de forma clara para tomar decisiones.
+* Crear bases de datos, con la información generada en proyectos.
+
+
+
+  
+
+
+
+
+
+**Conocimientos/Experiencia:** 
+
+
+
+
+  
+
+
+
+
+* Perfil ingeniería / Data analyst
+* Ofimática – Excel , Power Bi y/o herramientas de análisis de datos.
+* Capacidad analítica y orientación a resolución de problemas.
+* Experiencia en gestión de proyectos y metodologías ágiles (Scrum, Kanban).
+* Experiencia en entornos de ERP.
+* Experiencia y/o capacidad para realizar presentaciones comerciales y defensa de proyectos ante clientes.
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ En Rubix estamos comprometidos con una sociedad mas inclusiva y donde todos los colectivos tengan un sitio desde el que aporten valor con su trabajo. Es por eso que creemos que Rubix es una empresa donde colectivos infrarrepresentados pueden desarrollarse profesional y humanamente por lo que animamos a que personas con discapacidad a que apliquen a nuestros puestos de trabajo. En el Grupo Rubix trabajamos cada día para garantizar la igualdad de oportunidades y la política de reclutamiento contempla medidas para fomentar la diversidad en nuestra organización.",Rubix Iberia,"Madrid, Community of Madrid, Spain",fulltime,False,associate,"Analyst, Administrative, and Project Management","Industrial Machinery Manufacturing, Transportation, Logistics, Supply Chain and Storage, and Repair and Maintenance",2017,"Paris, France",5001-10000 employees,Manufacturing,1B-5B,Private Company,55.000 - 70.000€,26.000€ - 34.000€,,3.2,55000.0,26000.0,,70000.0,34000.0,,62500.0,30000.0,,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,1,1
+li-4323274688,Analista de Gobierno del Dato,"¿Buscas nuevos retos profesionales? ¿Te gustaría trabajar con nuevas herramientas tecnológicas en proyectos TIC para clientes del Sector Sanitario?
+ 
+
+
+
+  
+
+
+
+
+
+ ¡¡Te estamos esperando!!
+ 
+
+
+
+  
+
+
+
+
+
+ En NTT Data nos encontramos en un momento de crecimiento, motivo por el cual estamos ampliando el equipo de líderes en nuestra área de Sector Público \& Health. Buscamos un
+ ***Analista***
+ de Gobierno del dato, con conocimiento y experiencia en
+ ***IBM Cloud Pak***
+ for Data.
+ 
+
+
+
+  
+
+
+
+
+
+**¿Cuáles serán tus funciones?**
+
+
+
+* Diseñar, implementar y administrar catálogos de datos con IBM Cloud Pak for Data
+* Asegurar la calidad, trazabilidad y seguridad de los activos de datos.
+* Gestionar y mantener entornos de Cloud Pak for Data, garantizando su disponibilidad y evolución.
+* Integrar y administrar flujos de linaje de datos con Manta, generando trazabilidad y reportes de impacto.
+* Automatizar procesos de ingesta y transformación de datos, optimizando el ciclo de vida de los mismos.
+* Colaborar con equipos de negocio y analítica para facilitar el descubrimiento y uso de los datos.
+* Documentar y difundir buenas prácticas de gobierno y gestión de datos.
+
+
+
+  
+
+
+
+
+
+**Conocimientos requeridos:**
+
+
+
+* Experiencia previa en proyectos con IBM Cloud Pak for Data o herramientas similares de catalogación
+* Conocimientos en Watson Knowledge Catalog y gobierno de datos.
+* Experiencia con Manta u otras herramientas de linaje y trazabilidad de datos.
+* Habilidades de scripting (Python)
+
+
+
+  
+
+
+
+
+
+**Requisitos:**
+
+
+
+* Al menos 2 Años de experiencia en gobierno del dato
+* Ingeniería, matemáticas, ciencias de la Salud
+* Conocimientos específicos
+
+
+
+  
+
+
+
+
+
+**¿Qué te ofrecemos?**
+
+
+
+* Colaborar en grandes proyectos en de este sector con mucha proyección.
+* Plan de carrera individualizado y mentorizado con desarrollo integral.
+* Formación ajustada tanto a tus necesidades como a las del mercado actual. Desde nuestra universidad corporativa podrás realizar certificaciones, cursos de idiomas y formaciones ad hoc de competencias y conocimiento de negocio.
+* Una retribución competitiva, con revisión anual de salario y categoría en base a la evolución y desarrollo de tus skills.
+* Beneficios sociales (tickets comida, seguro médico, seguro de vida y accidentes)
+* Conciliación, Flexibilidad horaria y Teletrabajo.
+* Trabajar en un buen ambiente de equipo y con referentes donde podrás aprender de los demás y ellos de ti.
+
+
+
+  
+
+
+
+
+
+ ¡Queremos que formes parte de nuestro equipo!
+ 
+
+
+
+  
+
+
+
+
+
+ En NTT DATA creemos que toda persona es única y diferente y por ello apostamos por una cultura inclusiva que reconoce y valora la diversidad. Trabajamos día a día para crear un entorno en el que podamos explorar, vivir y potenciar nuestra propia singularidad.
+ 
+
+
+
+  
+
+
+
+
+
+ \#WeAreAS \#ApplicationServices \#ProductDevelopment \#ProductEvolution \#Agile \#Fullstack \#Front \#Back \#WeAreAllUnique \#YouMakeUsUnique",NTT DATA Europe & Latam,"Madrid, Community of Madrid, Spain",fulltime,False,associate,Analyst,IT Services and IT Consulting,1988,"Tokyo, Japan",10001+ employees,Information Technology,10B+,Subsidiary,35.000€ - 55.000€,28.000€ - 36.000€,,3.6,35000.0,28000.0,,55000.0,36000.0,,45000.0,32000.0,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,1
+li-4323285746,Data Science,"If you are ready to lead the total reinvention of the company through technology and data, you have an opportunity to join the Accenture team and change the future of our clients and society.
+ 
+
+
+
+  
+
+
+
+
+
+ You will have the opportunity of being part of a highly specialized team, working for our top clients in the evolution of their core systems and the implementation of new digital architectures. As part of the team, you will be working on new data architectures, and you will have plenty of opportunities to upskill and access training and certification processes for a wide range of technologies.
+ 
+
+
+
+  
+
+
+
+
+
+**About the Job** 
+
+
+
+
+ We are looking for passionate, curious and driven team players who are ready to ignite ideas, push boundaries and drive innovation in the area in between Data Engineering and Data Science.
+ 
+
+
+
+ At Accenture you’ll work on innovative projects and develop your career, collaborating with the best teams in the world. You'll learn, grow and advance in an innovative culture that thrives on shared success, diverse ways of thinking and enables boundaryless opportunities that can drive your career in new and exciting ways.
+ 
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+**About the Team** 
+
+
+
+
+ Part of Accenture Strategy and Consulting, we help our clients grow their business in entirely new ways. Artificial Intelligence and Analytics enable our clients to achieve high performance through insights from data \- insights that inform better decisions and strengthen customer relationships.
+ 
+
+
+
+ The team has been at the forefront in helping clients from around the globe and across industries under the umbrella of intelligent operations for the last 18 years. We develop cutting\-edge assets and solutions to reduce costs and improve supply chain and industrial processes, such as optimization of stock levels, demand planning and forecasting, automated warranty solutions, and predictive asset maintenance.
+ 
+
+
+
+ Our team is composed of over 180 Data Scientists and Engineers with specialized background in logistics and industrial processes, including more than 20% PhD’s in the areas of Mathematics, Computer Science, Physics or Statistics. All that knowledge, combined with Accenture’s business experience, fosters an environment that allows us to quickly react to changing business conditions and provide tailored solution for our client’s needs.
+ 
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ The position is based in Madrid or Barcelona in a hybrid work model, combining remote work with in\-office collaboration to foster strong team synergies. It is essential to reside in Spain and have legal work authorization.
+ 
+
+
+
+  
+
+
+
+
+
+ Main tasks:
+ 
+
+
+* Working on data engineering tasks including data ingestion, data quality, ETL processes, to design and implement modern, scalable data solutions using a range of new and highly performant technologies
+* Working on the development of data model and efficient data architecture schemas, from the definition of data governance policies to the availability of data sets for business use case development
+* Working in highly skilled teams advising and supporting our clients on data processing and data management
+* Working in partnership with global clients and large public/private sector organizations
+* Design and implement the data architecture for our clients based on high performance data management technologies
+* Design the integration with legacy data sources
+* Define the standards and best practices to develop applications using new architectures
+* Using good communication skills to understand and deliver client requirements
+* Bring your experience and ideas to innovative engineering, design and strategy
+* Contribute to our internal networks and special interest groups
+* Recommend ways to improve data reliability, efficiency and quality
+* Collaborate with data architects, modelers and IT team members on project goals
+* Build high\-performance algorithms, prototypes, and proof of concepts
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+ Required skills:
+ 
+
+
+* Advanced programming skills in Python and PySpark, eventually including R
+* · SQL and NoSQL based technologies
+* · Good knowledge on Big Data technologies, e.g., Spark, HDFS and Parquet
+* · Good management with REST APIs
+* · Experience on Public Cloud Technologies like AWS, Azure, GCP, etc., or Private Cloud Technologies like Palantir, Splunk, Cloudera, etc.
+* · Hands\-on experience on Snowflake will be also considered
+* · Any exposure to CI/CD (DevOps, GiT, Jira, IaaC) is a plus
+* · Any exposure to ML, AI, DL with focus on MLOps (MLFlow, Prefect, TFX…) is a plus
+* · Experience on: Graph Data Bases (Neo4j, etc.), GenAI, Data Modelling \& Arquitecture, Palantir, Snowflake is a plus
+* 
+
+
+
+ Education: Bachelor’s or Master’s degree in Computer Science, Data Engineering, Mathematics, or related technical field.
+ 
+
+
+
+ Language: Fluency in English is required.
+ 
+
+
+
+ At Accenture, recognized as a Great Place To Work®, we embrace a hybrid work model that leverages technology and our facilities to maintain essential human connection with our teams and clients. This connection supports our culture of inclusion and diversity, making us, according to Refinitiv, the most diverse company in the world.
+ 
+
+
+
+ We also offer benefits such as:
+ 
+
+
+* Health, life, and accident insurance
+* Medical services and wellness programs
+* Flexible compensation and stock purchase plans
+* Flexibility programs (working hours, time off, vacation)
+* Personalized training paths
+* Sustainability programs and Accenture Foundation initiatives
+* Employee diversity networks
+* Additional perks: Bankinter office with special conditions and profit sharing",Accenture,"Madrid, Community of Madrid, Spain",fulltime,True,entry level,Engineering and Consulting,Business Consulting and Services,1989,"Dublin, Ireland",10001+ employees,Consulting & Professional Services,10B+,Public Company,70.000€ - 90.000€,24.000€ - 32.000€,,3.8,70000.0,24000.0,,90000.0,32000.0,,80000.0,28000.0,,1,0,0,1,0,1,1,0,1,0,1,1,1,0,0,1,0,1,1,0,0,1,0,1,1
+li-4336130547,BECA NUEVOS SUMINISTROS (INGENIERIA & DATA ANALYTICS) - PALMA DE MALLORCA,"**Description And Requirements**
+ SOLICITUD BECA 2025
+   
+
+  
+
+ En Endesa tenemos un firme compromiso con la formación y captación del talento. Por eso ofrecemos un Plan de Becas a recién titulados/as universitarios que quieran formar parte de un modelo de aprendizaje colaborativo orientado a adquirir competencias profesionales.
+   
+
+  
+
+ Para esta beca, buscamos personas recién graduadas en
+ **Ingeniería industrial o eléctrica o cualquier otra titulación similar** 
+ o que estén a falta de su TFG, para incorporarse a través de una beca al departamento de
+ **Nuevos Suministros** 
+ en
+ **Palma de Mallorca.**
+**¿Qué hace la Unidad** 
+ ?
+   
+
+  
+
+ El equipo de
+ **Nuevos Suministros** 
+ es el responsable de atender y contestar todas aquellas peticiones de conexión a las redes existentes que nos solicitan los clientes, tanto de consumo como de generación e inyección de energía a la red, enviándoles una valoración tanto técnica como económica para la petición recibida.
+   
+
+  
+
+ Aquellas contestaciones que los clientes aceptan, las debemos tramitar ante las administraciones o recepcionar de los clientes, en función de la solución que se haya optado, para ponerlas en servicio conectándola a la red.
+   
+
+  
+
+**¿En qué colaborarás?**
+ En este proceso de desarrollo, colaborarás en:
+   
+
+  
+
+* Analizar la información de los sistemas con descarga de datos para control de la actividad del área.
+* Revisar los trabajos de las áreas de ingeniería para detectar las mejores prácticas y realizar su implantación.
+* Establecer sistemas de seguimiento de los proyectos de inversión y de mejora en la red.
+
+
+**¿Qué formación y conocimientos van a ser considerados?**
+* Grado en Ingeniería Industrial o eléctrica
+* Inglés C1
+
+
+ Conocimientos/habilidades adicionales:
+   
+
+  
+
+* Capacidad para el análisis de datos, Office, Excel avanzado, bases de datos.
+
+
+**¿Qué ofrecemos?**
+ Prácticas en ENDESA,
+ **Programa SWING:**
+* Ayuda de estudio de 900,00 € brutos mensuales.
+* Horario: Híbrido \- Jornada 35 horas semanales
+* Centro de trabajo en España: Calle Sant Joan de Deu, 1 Palma de Mallorca
+
+
+ Las becas de Endesa tienen una duración de 12 meses. Constan de dos partes, una Formación Práctica en la Empresa y una Formación Académica.
+   
+
+  
+
+ La Formación Práctica en la Empresa tendrá una jornada completa de lunes a viernes, un periodo de descanso de 22 días laborables al año y una ayuda al estudio de 900€ brutos. De forma paralela, se realiza la Formación Académica:
+ **Máster en Gestión Organizacional, Competencias Clave y Analítica de Datos, de la Universidad Camilo José Cela (120 ECTS** 
+ ), en formato online, cuyo objetivo principal es el aprendizaje y la mejora del perfil competencial.
+   
+
+  
+
+**Si crees que esta beca supone una oportunidad de desarrollo para ti, ¡no dudes en postularte!**
+ ""La innovación, la confianza, la proactividad y la responsabilidad son el alma de nuestra organización. Nos respetamos y celebramos nuestra diversidad. Contamos con todas las personas, independientemente de sus capacidades, edad, sexo, raza o género"".",Endesa,"Palma, Balearic Islands, Spain",fulltime,False,internship,"Research, Analyst, and Information Technology",Utilities,1944,"Madrid, Spain",5001-10000 employees,Energy & Utilities,10B+,Subsidiary,45.000€ - 75.000€,8.000€ - 14.000€,,3.5,45000.0,8000.0,,75000.0,14000.0,,60000.0,11000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+li-4341368923,Analista de datos,"¿Te apasiona el análisis de datos y quieres que tu trabajo tenga impacto real en las decisiones de una de las gestoras de fondos de inversión líderes en España? En
+ **BESTINVER** 
+ , buscamos un
+ **Analista de Negocio** 
+ para nuestro equipo de
+ **Negocio \& Marketing Retail,** 
+ con un perfil que combine visión analítica, orientación al detalle y ganas de crecer.
+ 
+
+
+
+  
+
+
+
+
+
+**🔍 ¿Qué harás?** 
+
+
+
+
+  
+
+
+
+
+
+ Reportando a la responsable de Big Data Analytics \& CRM el puesto tendrá como objetivo clave el
+ **entendimiento y análisis del negocio con una visión orientada a cliente:** 
+
+
+
+
+  
+
+
+
+
+* Explotación y extracción de información de las bases de datos
+ **SQL Server** 
+ . Explotación de nuestro datamart
+ **Customer 360**
+* Desarrollo de
+ **análisis e informes a medida** 
+ necesarios para la
+ **toma de decisiones** 
+ : seguimiento del funnel y eficiencia comercial, patrones de comportamiento y tendencias del negocio, análisis y perfilado de clientes, etc.
+* Participar en la
+ **definición, mantenimiento y gestión de las campañas comerciales** 
+ : extracción de públicos objetivo, carga periódica de campañas y seguimiento de resultados.
+* Selección de público objetivo y orquestación de flujos para el
+ **envío de comunicaciones comerciales** 
+ a inversores y potenciales.
+* **Mejora continua de las capacidades del modelo de gestión comercial** 
+ : revisión / reentrenamiento de los
+ **modelos de segmentación y predicción** 
+ , identificación y puesta en marcha de
+ **nuevas alarmas comerciales.**
+* Colaborar en proyectos innovadores de
+ **IA generativa.**
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+**🎯 Lo que buscamos** 
+
+
+
+
+  
+
+
+
+
+* Imprescindible doble Grado
+ **ADE \+ Business Analytics.**
+* Al menos
+ **2 años de experiencia y un máximo de 8 años** 
+ en
+ **consultoría** 
+ y/o en alguna de las siguientes industrias:
+ **Servicios financieros, Seguros, Telecomunicaciones.**
+* Experiencia en el
+ **análisis y tratamiento de datos,** 
+ así como en la
+ **presentación de resultados**
+* Acostumbrado a trabajar en formato proyecto
+ **gestionando hitos y entregables** 
+ , muy enfocado en el desarrollo y soporte a negocio.
+* Entendimiento de los modelos comerciales retail
+ 
+ de
+ **generación de leads, desarrollo y retención de clientes.**
+* Conocimiento y experiencia demostrable en
+ **SQL, R y/o Python.**
+* Conocimientos de
+ **estadística, machine learning y herramientas de visualización** 
+ (Power BI).
+* **Perfil analítico y proactivo** 
+ , con mucha
+ **atención al detalle,** 
+ interesado en
+ **desarrollarse en el ámbito de Data Analytics** 
+ y con
+ 
+ ganas de aprender del
+ **negocio de la gestión de activos,** 
+ que además demuestra un
+ **alto nivel de compromiso** 
+ y un
+ 
+ gran sentido de la
+ **responsabilidad**",Bestinver,"Madrid, Community of Madrid, Spain",fulltime,False,associate,Analyst and Marketing,Investment Management,1987,"Madrid, Spain",201-500 employees,Finance & Banking,500M-1B,Subsidiary,35.000€ - 50.000€,30.000€ - 40.000€,,3.7,35000.0,30000.0,,50000.0,40000.0,,42500.0,35000.0,,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,1,1
+li-4323153804,Data Scientist (Científico/a de Datos),"En
+ **Seresco** 
+ , empresa líder del sector TIC en Asturias, queremos acoger al mejor talento. Estamos presentes e involucrados en multitud de proyectos a nivel nacional e internacional, utilizando los medios y tecnologías más punteras del mercado.
+   
+
+  
+
+ Para ayudar al proceso de expansión nacional e internacional que está viviendo la Compañía, seleccionamos un/a
+ **Data Scientist (Científico/a de Datos)** 
+ para su incorporación al área de Producción de Software.
+   
+
+  
+
+**🤝¿Qué te ofrecemos?**
+* Puesto estable para proyecto de larga duración
+* Integración en un equipo multidisciplinar
+* Desarrollo de carrera profesional, en función de la valía aportada
+* Modalidad híbrida de teletrabajo (podrás alternar unos días presencial y otros en remoto)
+* Jornada completa
+* Centro de trabajo en Oviedo o Vigo
+* Contrato indefinido
+
+
+ Si te unes al equipo de
+ **SERESCO** 
+ , podrás contar con
+ **beneficios** 
+ como:
+   
+
+  
+
+* Una política de RRHH que permitirá la integración perfecta de tu vida personal. Política de teletrabajo muy extendida en la Compañía, tendrás una modalidad de trabajo híbrido.
+* Horario flexible, con jornada continua todos los viernes. Horario de verano durante 4 meses con jornada continua de L\-V,
+* Disfrutarás de 22 días laborables de vacaciones, más el día de nochebuena o nochevieja. El día que no disfrutes aprovecharemos para tomar algo y brindar a nuestra salud.
+* Descuentos exclusivos en multitud de servicios y productos (viajes, automóvil, moda, tiempo libre, deporte, cultura, hogar, tecnología, gastronomía…) a través de la plataforma Corporate Benefits.
+* En SERESCO tenemos la posibilidad de configurar qué queremos hacer con nuestro sueldo bruto (programa Serflex), pudiendo utilizar una parte de forma flexible. Podrás optar a los siguientes servicios:
+* Seguro Médico (Sanitas, IMQ o Caser), incluyendo familiares.
+* Cheque/Tarjeta Gourmet.
+* Tarjeta Transporte.
+* Cheque guardería.
+* Existe también un plan de incentivos muy interesante si nos ayudas a encontrar a profesionales como tú.
+* Como aquí ayudamos a buscar/inventar nuevos proyectos, también existe un plan de recompensa por captación de negocio.
+* Bolsa de apoyo a estudios reglados.
+* Te ayudamos con los idiomas, porque es muy posible que los necesites (inglés y francés).
+* Formación presencial y online, para que puedas mantenerte al día y a tu ritmo.
+* Organización donde todas las puertas están abiertas de verdad.
+
+
+ Requisitos:
+   
+
+  
+
+* Grado o máster en Estadística, Matemáticas, Ciencias de la Computación o áreas afines.
+* Lenguajes de programación: Python, R, SQL.
+* Estadística y machine learning: Experiencia con técnicas avanzadas (regresión, clustering, árboles de decisión, redes neuronales).
+* Herramientas: Uso de librerías como Scikit\-learn, TensorFlow, PyTorch, XGBoost.
+* Visualización: Conocimientos de Matplotlib, Seaborn, Tableau, Power BI o similares.
+* Modelos avanzados: Familiaridad con NLP, series temporales, computer vision.
+* Data wrangling: Experiencia en limpieza y manipulación de datos usando Pandas, Numpy o similares.
+* Experiencia con servicios en la nube para ML/AI como AWS Sagemaker o Google AI Platform.
+
+
+ 🧠COMPETENCIAS
+   
+
+  
+
+* Flexibilidad y gestión del cambio
+* Trabajo en equipo y colaboración
+* Capacidad de innovación
+* Capacidad de comunicación
+* Enfoque analítico para resolver problemas del negocio mediante datos.
+
+
+ En Seresco estamos comprometidos con el fomento de la
+ **Diversidad,** 
+ la
+ **Inclusión,** 
+ la
+ **Responsabilidad Social,** 
+ la
+ **Igualdad** 
+ entre hombres y mujeres y la
+ **Sostenibilidad** 
+ en nuestro ambiente de trabajo. Valoramos las perspectivas únicas que cada persona de nuestro equipo aporta y nos esforzamos por crear una cultura que celebra y respeta la diversidad en todas sus formas. ¡Si buscas una empresa que valore la inclusión y la igualdad de oportunidades, esta es la tuya!",Seresco,"Oviedo, Principality of Asturias, Spain",fulltime,False,not applicable,Engineering and Information Technology,"Technology, Information and Internet",1969,"Oviedo, Spain",501-1000 employees,Information Technology,50M-100M,Private Company,45.000€ - 80.000€,28.000€ - 38.000€,,3.3,45000.0,28000.0,,80000.0,38000.0,,62500.0,33000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,1,0,0,0,0,0
+li-4341102980,Data Analysis Internship,"**¿Te gustaría formar parte de Group After Sales en Volkswagen Group España?** 
+
+
+
+
+  
+
+
+
+
+
+ ¿Realizar un Internship en una compañía donde la flexibilidad es nuestra filosofía de vida y tenemos un modelo de trabajo híbrido (3 días/semana presencial, 2 días/semana teletrabajo)?
+ 
+
+
+
+ ¿Tener 20 días de vacaciones en verano remunerados?
+ 
+
+
+
+ ¿Tener cantina propia y pagar un menú completo con solo 3€?
+ 
+
+
+
+ ¿Tener portátil de empresa?
+ 
+
+
+
+ ¿Participar en los eventos de la marca?
+ 
+
+
+
+ ¿Y la oportunidad de realizar un Master en Management and Digital Business in the Automotive Industry 100% subvencionado por nosotros?
+ 
+
+
+
+  
+
+
+
+
+
+*Todo esto a través de un convenio de prácticas con la escuela de negocios EADA Business School, nueva sede (en Barcelona) con certificados de sostenibilidad, espacios colaborativos, cantina propia, y muchas cosas más…* 
+
+
+
+
+  
+
+
+
+
+
+***¿Te gusta? Sigue leyendo…***
+
+
+
+
+  
+
+
+
+
+
+*Si tienes un Grado Universitario, hablas inglés, y te apasiona el mundo de la movilidad… ¡queremos conocerte!* 
+
+
+
+
+  
+
+
+
+
+
+**¿Qué nos hace especiales?** 
+
+
+
+
+  
+
+
+
+
+* Prácticas remuneradas 802€ \+ subvención del 100% del Máster.
+* Eventos de la compañía.
+* Cantina propia subvencionada, solo pagarás un menú de 3€.
+* Portátil de empresa.
+* Vacaciones en verano remuneradas : 20 días.
+* Trabajo híbrido: 3 días en la oficina y 2 días de teletrabajo.
+
+
+
+  
+
+
+
+
+
+***¿Cómo será tu día a día con nosotros?***
+
+
+
+
+  
+
+
+
+
+
+**Auditorías y Control de Calidad:** 
+
+
+
+
+ • Realizar auditorías de estándares de red (AE\+, QDA, Workshop Test).
+ 
+
+
+
+ • Supervisar la base de datos de seguimiento de proyectos y asegurar la
+ 
+
+
+
+ correcta información en sistemas.
+ 
+
+
+
+ • Preparar datos para facturación de servicios a la red y atender consultas
+ 
+
+
+
+ sobre planificación de auditorías.
+ 
+
+
+
+  
+
+
+
+
+
+**Reporting y Comunicación:** 
+
+
+
+
+ • Elaborar informes periódicos para Gerencia y marcas: indicadores de
+ 
+
+
+
+ calidad, cuadros de mando, Q\-Report, control de proveedores, encuestas y
+ 
+
+
+
+ certificados ISO.
+ 
+
+
+
+ • Generar notificaciones de resultados de auditorías y coordinar procesos de
+ 
+
+
+
+ escalación.
+ 
+
+
+
+  
+
+
+
+
+
+**Gestión Documental y Coordinación:** 
+
+
+
+
+ • Adaptar y actualizar el Manual de Operaciones de Servicio (M.O.S.).
+ 
+
+
+
+ • Coordinar con proveedores locales y Alemania para resolver incidencias.
+ 
+
+
+
+ • Gestionar plazos de actualización y publicación de cambios con usuarios
+ 
+
+
+
+ internos.
+ 
+
+
+
+  
+
+
+
+
+
+***¿Qué REQUISITOS debes cumplir para formar parte de nuestro equipo?***
+
+
+
+
+  
+
+
+
+
+* Haber terminado una titulación universitaria de grado o máster (IMPRESCINDIBLE).
+* Disponibilidad jornada completa.
+* No estar cursando estudios actualmente, DEBES tener disponibilidad para cursar el Máster que ofrece el programa.
+* Orientación al detalle, apasionado del sector, alta capacidad de aprendizaje.
+* Iniciativa, innovación, entusiasmo por nuevos retos.
+* Usuario habitual de Microsoft Office: Excel, Power Point, Outlook.
+* Dominio de inglés es un
+ *MUST* 
+ , conocimientos de alemán serán muy valorados.
+
+
+
+  
+
+
+
+
+
+***¿Te das cuenta de que ya estás en el futuro?***
+
+
+
+
+  
+
+
+
+
+
+*Es una oportunidad única de formar parte de nuestro equipo y crecer dentro de un sector en plena transformación.* 
+
+
+
+
+  
+
+
+
+
+
+***¿Te lo vas a perder?***
+
+
+
+
+  
+
+
+
+
+
+***¡Tú talento tiene infinitas posibilidades!***
+
+
+
+
+***Creating our future, together.***",Volkswagen Group España Distribución,"Barcelona, Catalonia, Spain",fulltime,False,internship,Sales and Marketing,Motor Vehicle Manufacturing,1937,"Wolfsburg, Germany",10001+ employees,Automotive,10B+,Subsidiary,12.000€ - 18.000€,10.000€ - 16.000€,,3.8,12000.0,10000.0,,18000.0,16000.0,,15000.0,13000.0,,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+li-4336731288,Data Analyst (Power BI),"¡Impulsa tu carrera con AXPE Consulting! 🚀💻
+ 
+
+
+
+  
+
+
+
+
+
+ En
+ **AXPE Consulting** 
+ estamos revolucionando el mundo de la Tecnología y queremos que formes parte de esta aventura. Te invitamos a vivir una experiencia única en una compañía multinacional con presencia en Europa y América, que no solo mira al futuro, sino que lo construye.
+ 
+
+
+
+  
+
+
+
+
+
+ Nuestros valores son el motor que impulsa nuestro propósito y define nuestra identidad: en AXPE,
+ **apostamos por el TALENTO** 
+ .
+ 
+
+
+
+  
+
+
+
+
+
+ 🔍
+ **¿Eres un/a Data Analyst con visión analítica y pasión por los datos?** 
+
+
+
+
+ Desde nuestro Departamento de
+ **Data \& Analytics** 
+ , buscamos un perfil con experiencia en modelado, visualización y procesamiento de datos para apoyar la creación de soluciones escalables, fiables y orientadas al negocio.
+ 
+
+
+
+  
+
+
+
+
+
+ Si te mueve la curiosidad, la precisión y el deseo de mejorar cómo las compañías entienden y utilizan sus datos…
+ **¡esta oportunidad es para ti!** 
+
+
+
+
+  
+
+
+
+
+
+ 💡 ¿Qué esperamos de ti?
+ 
+
+
+
+ • Mínimo
+ **1 año de experiencia** 
+ trabajando con datos.
+ 
+
+
+
+ • Conocimientos básicos de
+ **arquitectura de datos** 
+ ,
+ **cloud** 
+ y conceptos de
+ **data pipelines** 
+ .
+ 
+
+
+
+ • Dominio de
+ **SQL** 
+ y familiaridad con
+ **Python** 
+ ; experiencia con
+ **dbt** 
+ o
+ **Snowflake** 
+ es un plus.
+ 
+
+
+
+ • Experiencia práctica con
+ **Power BI** 
+ para desarrollar dashboards y reports claros y accionables.
+ 
+
+
+
+ • Capacidad para construir y mantener
+ **modelos de datos limpios y bien documentados** 
+ .
+ 
+
+
+
+ • Atención al detalle, capacidad analítica, orientación a resultados y rigor en procesos.
+ 
+
+
+
+ • Perfil curioso, proactivo y orientado a mejorar la accesibilidad y usabilidad del dato para los stakeholders.
+ 
+
+
+
+  
+
+
+
+
+
+ 🎯 Se valorará positivamente:
+ 
+
+
+
+ • Experiencia preparando datasets para análisis como
+ **segmentación, clustering o análisis de tendencias** 
+ .
+ 
+
+
+
+ • Conocimientos básicos en proyectos de
+ **analítica descriptiva o predictiva** 
+ .
+ 
+
+
+
+ • Experiencia colaborando con áreas de negocio para traducir requisitos en visualizaciones y herramientas de autoservicio.
+ 
+
+
+
+ • Buenas prácticas en
+ **documentación, diseño de modelos y visualización de datos** 
+ .
+ 
+
+
+
+ 🌟 ¿Qué te ofrecemos?
+ 
+
+
+
+ • 📍
+ **Proyecto estable** 
+ en un entorno internacional y en crecimiento.
+ 
+
+
+
+ • 💼
+ **Contrato indefinido** 
+ desde el primer día.
+ 
+
+
+
+ • 💰 Salario competitivo, adaptado a tu experiencia y potencial.
+ 
+
+
+
+ • ⚕
+ **Seguro médico** 
+ a precio reducido.
+ 
+
+
+
+ • 📚 Acceso a
+ **formación continua y certificaciones** 
+ para impulsar tu desarrollo profesional.
+ 
+
+
+
+ • 🌍 Incorporarte a un equipo que apuesta por el talento, la innovación y la excelencia.
+ 
+
+
+
+ • 🏡
+ **Horario flexible y teletrabajo** 
+ , facilitando tu conciliación.
+ 
+
+
+
+  
+
+
+
+
+
+ En AXPE,
+ **el talento es nuestro eje** 
+ .
+ 
+
+
+
+ Somos expertos en tecnología y tenemos un firme compromiso con la responsabilidad corporativa. Promovemos la educación tecnológica y ofrecemos oportunidades tanto a nivel formativo como laboral.
+ 
+
+
+
+  
+
+
+
+
+
+ 📢
+ **¡Ser parte de AXPE es liderar la transformación tecnológica!** 
+
+
+
+
+ ¿Estás listo/a para dar el siguiente paso? 🧑 💻🚀",Axpe Consulting,,fulltime,False,mid-senior level,Consulting,IT Services and IT Consulting,2005,"Madrid, Spain",201-500 employees,Information Technology,10M-50M,Private Company,35.000€ - 55.000€,34.000€ - 46.000€,,3.3,35000.0,34000.0,,55000.0,46000.0,,45000.0,40000.0,,1,1,1,1,0,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+li-4341172965,Business Intelligence Analyst (Junior),"En
+ **Domingo Alonso Group** 
+ estamos inmersos en la mayor transformación operativa de nuestro
+ **Contact Center** 
+ y tú serás una pieza clave. Este no es un trabajo de reportes; es un
+ **proyecto disruptivo** 
+ de ingeniería de procesos que fusiona lo mejor del
+ **talento humano** 
+ con el potencial de la
+ **Inteligencia Artificial Generativa** 
+ y los
+ **Agentes Autónomos** 
+ .
+ 
+
+
+
+  
+
+
+
+
+
+ ¿Quién
+ **NOS ENCAJA** 
+ en este puesto?
+ 
+
+
+
+  
+
+
+
+
+
+ Buscamos un
+ **Ingeniero/a recién titulado** 
+ con:
+ 
+
+
+
+  
+
+
+
+
+* **Mentalidad Analítica y de** 
+**Optimización:** 
+ Tu formación te ha preparado para mapear, medir y buscar la máxima eficiencia en cualquier sistema. Aquí podrás llevarla al máximo nivel.
+* **Visión Estratégica:** 
+ Capacidad para ver el ""Big Picture"" y diseñar procesos que sean eficientes y escalables a largo plazo.
+* **Proactividad y Comunicación:** 
+ Eres un agente de cambio que sabe integrar la tecnología y entusiasmar a los equipos para que adopten nuevos métodos de trabajo.
+* **Ganas de Aprender y Probar:** 
+ Curiosidad natural por la IA Generativa, automatización y herramientas como Salesforce. No necesitas experiencia previa, ¡necesitas
+ **ganas de comerte el mundo!**
+
+
+
+  
+
+
+
+
+
+ ¿Cuáles serían tus
+ **RESPONSABILIDADES** 
+ ?
+ 
+
+
+
+  
+
+
+
+
+
+ Como Business Intelligence Analyst Junior, formarás parte de un equipo cuya misión será rediseñar por completo la operativa del Contact Center:
+ 
+
+
+
+  
+
+
+
+
+
+**Optimización de Procesos:** 
+
+
+
+
+  
+
+
+
+
+* Mapear y Auditar los procesos actuales del Contact Center.
+* Rediseñar, Definir y Documentar los nuevos flujos de trabajo orientados a la máxima eficiencia y digitalización.
+
+
+
+  
+
+
+
+
+
+**Liderar la Fusión Humano\-IA:** 
+
+
+
+
+  
+
+
+
+
+* Identificar qué tareas son ideales para la automatización mediante IA Generativa.
+* Colaborar con el equipo técnico para el diseño, implementación y validación de los agentes autónomos, probando su funcionamiento para maximizar la calidad del servicio.
+
+
+
+  
+
+
+
+
+
+**Medición y Monitorización:** 
+
+
+
+
+  
+
+
+
+
+* Definir las Métricas de Éxito (KPIs) que medirán el impacto del nuevo modelo de trabajo híbrido entre equipo humano\-IA.
+* Monitorizar la eficiencia de los agentes autónomos y proponer ajustes continuos.
+* Acompañar, motivar y formar a los equipos humanos en la adopción de los nuevos procesos de trabajo, actuando como puente entre la tecnología y las personas.
+
+
+
+  
+
+
+
+
+
+ ¿Qué te
+ **OFRECEMOS** 
+ ?
+ 
+
+
+
+  
+
+
+
+
+* **Liderazgo Tecnológico:** 
+ Tendrás la oportunidad de ser protagonista. No solo ejecutarás, sino que podrás aportar tus ideas y tu visión de ingeniero/a para mejorar y optimizar desde cero.
+* **Autonomía y Crecimiento** 
+ : Es una oportunidad única para aprender, asumir responsabilidades desde el primer día y crecer profesionalmente en el ámbito de la IA aplicada a la optimización de negocio.
+* **Cultura de Aprendizaje:** 
+ Te proporcionaremos formación continua y recursos para que te familiarices con las tecnologías de IA Generativa y las plataformas clave (como Salesforce), asegurando que siempre estés a la vanguardia.
+* **Flexibilidad horaria** 
+ 8:00 a 16:00 o 9:00 a 17:00 de lunes a viernes.
+
+
+
+  
+
+
+
+
+
+**REQUISITOS MÍNIMOS:** 
+
+
+
+
+  
+
+
+
+
+* Titulación Universitaria (o estar a punto de finalizar) en
+ **Ingeniería de Organización Industrial** 
+ , Ingeniería en
+ **Telecomunicaciones** 
+ o
+ **cualquier Ingeniería** 
+ con fuerte base analítica y de optimización.
+* **Pasión por la Tecnología y la Optimización:** 
+ Curiosidad genuina por la IA, la automatización y los entornos digitales. Queremos que nos hables de tu interés en mejorar procesos.
+* Nivel medio\-alto de Inglés: Necesario para acceder a documentación técnica y colaborar en entornos internacionales.
+* **Capacidad de Análisis:** 
+ Demuestra en la entrevista tu habilidad para estructurar problemas, mapear flujos y proponer soluciones lógicas y eficientes.
+
+
+
+  
+
+
+
+
+
+ Puntos Muy Valorables. Aunque la experiencia previa no es indispensable, si cumples alguno de estos puntos, será un plus para tu candidatura:
+ 
+
+
+
+  
+
+
+
+
+* **Formación de Posgrado:** 
+ Disponer de formación adicional (cursos, másteres, etc.) en áreas relacionadas con
+ **Automatización, Business Intelligence, Data Analytics o Ingeniería de Procesos** 
+ .
+* **Experiencia Práctica** 
+ : Haber participado en
+ **proyectos académicos, prácticas** 
+ , o roles part\-time que demuestren experiencia en optimización o rediseño de procesos (por ejemplo, proyectos de fin de carrera o trabajos universitarios).
+* Estar familiarizado con alguna
+ **herramienta de Reporting/Business Intelligence** 
+ (Power BI, Tableau, Qlik, etc.) o con sistemas de automatización de flujos de trabajo.",Domingo Alonso Group,"Las Palmas de Gran Canaria, Canary Islands, Spain",fulltime,False,not applicable,"Analyst, Engineering, and Information Technology","International Trade and Development, Engineering Services, and Retail Motor Vehicles",1935,"Las Palmas de Gran Canaria, Spain",501-1000 employees,Automotive,100M-500M,Private Company,54.000 - 72.000€,22.000€ - 28.000€,,3.3,54000.0,22000.0,,72000.0,28000.0,,63000.0,25000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,0,0,1,1
+li-4336551871,Analista de datos,"**¡En Inquiba seguimos creciendo!** 
+
+
+
+
+ Buscamos un/a
+ **Analista de Datos de Inventario** 
+ para impulsar la eficiencia y la digitalización de nuestros procesos
+ 
+
+
+
+  
+
+
+
+
+
+**Principales funciones** 
+
+
+
+
+ • Analizar datos de inventario, rotación de stock y consumos para detectar desviaciones y oportunidades de mejora.
+ 
+
+
+
+ • Desarrollar e implementar cuadros de mando (Power BI, Excel, Power Query, etc.) para el seguimiento de KPI’s.
+ 
+
+
+
+ • Automatizar informes y procesos de control de inventario mediante herramientas de análisis y programación (Power BI, Python, Power Apps o similares).
+ 
+
+
+
+ • Colaborar con Producción, Compras y Logística en la planificación de materiales y previsión de demanda.
+ 
+
+
+
+ • Evaluar y optimizar políticas de stock, puntos de pedido y niveles de servicio.
+ 
+
+
+
+ • Asegurar la integridad y calidad de los datos en ERP/MES y CRM.
+ 
+
+
+
+ • Proponer mejoras continuas en los procesos de control de inventario y gestión de datos.
+ 
+
+
+
+  
+
+
+
+
+
+**Requisitos** 
+
+
+
+
+ • Grado en Ingeniería, Matemáticas, Estadística, Economía o similar.
+ 
+
+
+
+ • Formación complementaria en Data Science, Business Analytics o Análisis de Procesos.
+ 
+
+
+
+ • Experiencia mínima de 2 años en análisis de datos, control de inventario o mejora de procesos en entornos industriales o logísticos.
+ 
+
+
+
+ • Dominio avanzado de Excel, Power BI, Power Query y herramientas de análisis de datos.
+ 
+
+
+
+ • Capacidad para interpretar datos y comunicar resultados de forma clara.
+ 
+
+
+
+ • Perfil analítico, organizado, con iniciativa y orientación a resultados.
+ 
+
+
+
+  
+
+
+
+
+
+ Se valorará
+ 
+
+
+
+ • Experiencia previa en Business Analytics, Sales Controlling o Data Transformation.
+ 
+
+
+
+ • Conocimientos en ERP (SAP\-Logon, Microsoft Dynamics, etc.).
+ 
+
+
+
+ • Nivel intermedio\-alto de inglés.",INQUIBA S.A.,"Guareña, Extremadura, Spain",fulltime,False,mid-senior level,Production,Chemical Manufacturing,N/A,"Guareña, Spain",51-200 employees,Manufacturing,10M-50M,Private Company,35.000€ - 55.000€,28.000€ - 38.000€,,N/A,35000.0,28000.0,,55000.0,38000.0,,45500.0,33000.0,,1,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,1,0,1,1
+li-4340557229,Data Analyst,"Details
+   
+
+  
+
+ Join Plexus Tech. We are looking for a Data Engineer/Analyst with at least 3 years of hands\-on experience in ETL processes, data analysis, and modeling, capable of working with multidisciplinary teams and contributing results\-oriented solutions. The selected candidate will participate in data extraction, transformation, and visualization projects, as well as in building analytical models that support decision\-making within the organization.
+   
+
+  
+
+**Requirements**
+* Practical experience in ETL process development.
+* Proficiency in Python applied to data manipulation and analysis.
+* Experience consuming APIs (REST, JSON, authentication).
+* Solid knowledge of SQL and relational data model design.
+* Experience with Power BI (modeling, DAX, visualizations).
+* Knowledge of GIS.
+* Experience with Azure environments (Data Factory, Synapse, etc.).
+* Familiarity with best practices for data security and governance.
+* Basic knowledge of agile methodologies (Scrum, Kanban).
+
+
+ With our hybrid model, Flexology lets you work from wherever your talent flows best: from any of our 24 centers Work from home, or combine both options. The Plexus Tech work ecosystem fosters a collaborative environment within the company.
+   
+
+  
+
+ Work with leading professionals
+   
+
+  
+
+ Access to ongoing training
+   
+
+  
+
+ Career development opportunities
+   
+
+  
+
+ Flexible benefits including health insurance, meal vouchers, childcare, and transportation
+   
+
+  
+
+ ETL, Python, SQL",Plexus Tech,"Madrid, Community of Madrid, Spain",fulltime,True,mid-senior level,Information Technology,IT Services and IT Consulting,2010,"A Coruña, Spain",201-500 employees,Information Technology,10M-50M,Private Company,35.000€ - 55.000€,34.000€ - 45.000€,,3.4,35000.0,34000.0,,55000.0,45000.0,,45000.0,39500.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+li-4340228788,Analista de datos (H/M),"VINCI Energies está presente en 53 países y es líder global en soluciones para la digitalización y la transición energética. En España, desarrolla su actividad a través de tres marcas: Omexom, Actemium y Axians.
+ 
+
+
+
+ Nuestro propósito es conectar infraestructuras, edificios e instalaciones industriales con sistemas de información y energía más fiables, seguros y eficientes, contribuyendo a un futuro sostenible a través de la innovación y la colaboración.
+ 
+
+
+
+  
+
+
+
+
+
+ Omexom, marca de VINCI Energies, está especializada en la generación, transporte, transformación y distribución de energía eléctrica. Ofrecemos una amplia gama de servicios de ingeniería, construcción y mantenimiento, así como soluciones en gestión y procesado de datos, ingeniería mecánica, sistemas de tratamiento de aire y proyectos de obra pública.
+ 
+
+
+
+  
+
+
+
+
+
+ Actualmente estamos en búsqueda de un/a Analista de Datos, para un proyecto importante ubicado en
+ **Gatika.** 
+
+
+
+
+  
+
+
+
+
+
+ La misión de la persona que se incorpore será integrarse al equipo de management de un gran proyecto de infraestructura eléctrica para promover la mejora de procesos internos, el uso de bases de datos, y la toma de decisiones. Para tal fin, se promoverá en particular el management y análisis avanzado de datos, así como el desarrollo de agentes inteligentes.
+ 
+
+
+
+  
+
+
+
+
+
+ Tus principales responsabilidades serán:
+ 
+
+
+* Integrar y cruzar datos provenientes de múltiples fuentes (bases de datos, documentos, APIs).
+* Diseñar dashboards interactivos y visuales (Power BI u otras herramientas).
+* Interpretar y comunicar insights clave a equipos técnicos y no técnicos.
+* Garantizar la calidad, coherencia y trazabilidad de los datos utilizados.
+
+
+
+  
+
+
+
+
+
+ Requisitos:
+ 
+
+
+* Formación profesional superior en: Inteligencia Artificial y Data, Administración de sistemas informáticos en red, Desarrollo de aplicaciones multiplataforma; Desarrollo de aplicaciones Web, o similar.
+* Formación especializada en Inteligencia artificial y Big Data
+* Valorable experiencia de 3 años como analista de datos.
+* Conocimiento de SQL y manejo de bases de datos relacionales
+* Valorable:
+
+
+
+ \-Experiencia en Python
+ 
+
+
+
+ \-Herramientas de visualización: Power BI, Tableau o similares.
+ 
+
+
+
+ \-Experiencia en tratamiento y análisis de datos: Power query
+ 
+
+
+
+ \-Familiaridad con tecnologías de IA: Copilot, modelos de lenguaje, chatbots, NLP.
+ 
+
+
+
+  
+
+
+
+
+
+ ¿Qué te ofrecemos?
+ 
+
+
+* Contratación estable y reales posibilidades de desarrollo profesional.
+* Salario competitivo, acorde a tu experiencia y potencial.
+* Planes de carrera, formación continua y desarrollo dentro del grupo VINCI Energies.
+* Plan de retribución flexible.
+* Medidas de conciliación:
+* Modelo de trabajo híbrido.
+* Jornada intensiva todos los viernes y durante el verano.
+
+
+
+  
+
+
+
+
+
+ Compromiso con la igualdad
+ 
+
+
+
+ En VINCI Energies apostamos por la igualdad de oportunidades y la diversidad. Fomentamos un entorno de trabajo respetuoso, libre de discriminación y basado en la ética, la colaboración y el desarrollo de todas las personas que formamos parte del grupo.",VINCI,"Gatika, Basque Country, Spain",fulltime,False,associate,Information Technology,Construction,1899,"Nanterre, France",10001+ employees,Manufacturing,10B+,Public Company,35.000€ - 55.000€,26.000€ - 34.000€,,3.6,35000.0,26000.0,,55000.0,34000.0,,45000.0,30000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,1,1,1,0,0,0,0,1,0
+li-4342607837,Data Analyst - Product,"**Acerca de EFY**
+ Estamos transformando la forma en que el capital circula en los mercados. Unificamos activos tradicionales y digitales en una plataforma ágil y segura, impulsada por inteligencia financiera y tecnología blockchain.
+   
+
+  
+
+ Nuestro propósito es simple: eliminar fronteras, reducir la burocracia y permitir que personas y empresas operen más allá de los límites del sistema financiero tradicional.
+   
+
+  
+
+**Objetivo del Rol**
+ El objetivo principal será asegurar la trazabilidad end\-to\-end de datos, desde la adquisición de usuarios hasta la monetización, habilitando la construcción de dashboards, métricas y reportes estratégicos para el C\-Level y equipos de producto.
+   
+
+  
+
+**Responsabilidades**
+* Diseñar y mantener modelos de datos que permitan comprender el comportamiento de usuarios y performance de productos
+* Construir, automatizar y optimizar dashboards, métricas y reportes estratégicos para stakeholders de diferentes niveles
+* Asegurar la trazabilidad de datos end\-to\-end, conectando journeys de usuarios desde el onboarding hasta la monetización
+* Identificar oportunidades de mejora en productos y procesos a través de análisis cuantitativos y cualitativos
+* Colaborar con equipos de producto, growth, tecnología y C\-Level en la definición y seguimiento de KPIs críticos
+* Garantizar la calidad, consistencia y disponibilidad de datos para toma de decisiones
+* Traducir necesidades de negocio en requerimientos de datos y análisis concretos
+* Proponer nuevas métricas, metodologías y experimentos que ayuden a optimizar la experiencia de usuario y el crecimiento de EFY
+
+
+**Habilidades Técnicas**
+* SQL avanzado: Extracción y manipulación de datos desde DBs
+* Herramientas BI (QuickSight): Construcción de dashboards interactivos
+* Analítica de producto (Amplitude, Mixpanel, GA4\): Medición de funnels, cohortes y activación
+* Data visualization: Diseño de gráficos claros para C\-Level
+* Conocimientos fintech/crypto: Asegura relevancia de insights
+
+
+**Competencias Blandas**
+* Cumplimiento por encima de todo: si no es legal, no sucede
+* Velocidad con estándares: moverse rápido, sin comprometer calidad
+* Sustancia sobre estatus: decisiones basadas en hechos financieros, no en apariencias
+* Obsesión por el cliente: pensar y actuar siempre en beneficio del usuario
+* Decisiones basadas en datos: convertir métricas en insights accionables
+* Extreme Ownership: asumir responsabilidad total, sin excusas
+
+
+**Educación**
+* Licenciatura en Ingeniería, Matemáticas, Economía, Estadística, Ciencias de la Computación o afines
+* Posgrado o especialización en Analítica, Ciencia de Datos o Gestión de Producto (deseable)
+
+
+**Experiencia Laboral**
+* 3 a 5 años de experiencia como Data Analyst, Product Analyst o Business Analyst en entornos fintech, tecnología o startups
+* Experiencia comprobada en análisis de datos de producto, definición de KPIs y construcción de dashboards
+
+
+**Conocimientos Específicos**
+* Dominio avanzado de SQL y manejo de data warehouses (BigQuery, Snowflake, Redshift, etc.)
+* Experiencia con herramientas de visualización (Looker, Tableau, Power BI, Metabase)
+* Conocimiento en tracking de usuarios, funnels, cohorts y métricas de adquisición/activación/monetización
+* Deseable: Python/R para análisis avanzado, A/B Testing, frameworks de métricas de producto (North Star, Pirate Metrics)
+* Experiencia o entendimiento de industrias digitales, idealmente: fintech, banca digital, e\-commerce, tecnología o startups de alto crecimiento
+
+
+**Educación No Formal**
+* Certificaciones en BI, SQL, Cloud Data Analytics (Google, AWS, Azure)
+* Cursos/talleres en Product Analytics, Experimentación, Growth Metrics (Amplitude, Mixpanel, CXL, Pragmatic Institute)
+* Programas de Data Storytelling o Comunicación con Datos
+
+
+ Si te impulsa la innovación y quieres ser parte de la transformación financiera del futuro, únete a nosotros.
+   
+
+  
+
+ Conócenos: https://www.efyfinance.com/
+   
+
+  
+
+ We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",Efinti,,fulltime,False,associate,"Research, Analyst, and Information Technology","Transportation, Logistics, Supply Chain and Storage",N/A,N/A,11-50 employees,Information Technology,1M-10M,Private Company,50.000€ - 80.000€,26.000€ - 34.000€,,N/A,50000.0,26000.0,,80000.0,34000.0,,65000.0,30000.0,,1,0,0,0,1,0,1,0,1,1,1,1,0,0,1,1,0,1,1,0,0,0,0,1,1
+li-4335912552,Data Analyst,"Rakuten TV is a leading streaming platform, available in 42 countries of Europe, which offers premium Hollywood and local content across various types of access: Transactional Video\-on\-demand (ie buy or rent movies), AVOD (advertising\-based on\-demand content) or FAST (linear free TV channels with ads). It is available across multiple devices, such as CTV, mobile, web, and Telcos set top boxes. Rakuten TV is looking for a highly analytical
+ **Data Analyst**
+ to join our Business Intelligence team in Barcelona.
+ 
+
+
+
+  
+
+
+
+
+
+**Our Rakuten mission:** 
+
+
+
+
+ Contribute to society by creating value through innovation and entrepreneurship. By providing high\-quality services that help our users and partners grow, we aim to advance and enrich society.
+ 
+
+
+
+  
+
+
+
+
+
+**Responsibilities** 
+
+
+
+* Manage all internal and external partner reporting
+* Own key reporting projects end\-to\-end – starting with development of data pipelines to ingest data, cleaning data, creating ETL process for updating data, reporting and performing analysis to provide key insights to stakeholders across the business
+* Help analyze and report on Key performance Indicators (KPIs) defined to monitor the performance of the business across several areas of the business (marketing, content, product, finance, among others)
+* Effectively communicate results and insights with other stakeholders throughout the organization through regular reporting and analysis
+
+
+
+  
+
+
+
+
+
+**Requirements and Experience** 
+
+
+
+* 2\+ years of related experience as a Data Analyst.
+* Strong knowledge of SQL and Python.
+* Experience with ETL using Airflow, Talend, Matillion or any other workflow tools is a plus.
+* Experience in Cloud based platforms such as Snowflake, AWS, Azure, Google Cloud is a plus.
+* Experience working with data visualization tools such as Tableau, Qlikview, Power BI is a plus
+
+
+
+  
+
+
+
+
+
+**Some good reasons to apply:** 
+
+
+
+* Join a leading global tech company.
+* Flexible work: hybrid model, flexible hours and Friday afternoon off!
+* Fast\-track your career in a high\-growth environment.
+* Interesting training resources \& free language classes.
+* Enjoy a great work atmosphere, team activities \& offsites.
+* Modern, sustainable offices near Barcelona beach. Wellbeing focused.
+* Access wellbeing \& mental health platforms.
+* Free coffee, juice \& lunch allowance in the office.
+* Work with a diverse team of 24\+ nationalities!
+* Flexible Remuneration: medical insurance or extra funds for meals/commuting/childcare.
+* Access to Urban Sports!
+
+
+
+  
+
+
+
+
+
+**Rakuten Shugi principles:** 
+
+
+
+
+ Rakuten Group has an unswerving commitment to building an egalitarian society by empowering individuals and companies to be successful in business and in life. We expect “Rakutenians” to model these 5 “Shugi” Principles of Success:
+ 
+
+
+* Always improve, always advance. With enough determination and effort, you can achieve anything.
+* Be passionately professional. Be determined to be the best.
+* Hypothesize \- Practice \- Validate \- Shikumika. Success in business depends on making and executing concrete specific action plans.
+* Maximize Customer Satisfaction. The greatest satisfaction in a service industry is to see our customers smile.
+* Speed!! Speed!! Speed!! Always be conscious of time. Take charge, set clear goals, and engage yourself and your team.
+
+
+
+  
+
+
+
+
+
+**Our D\&I mission:** 
+
+
+
+
+ Rakuten’s corporate mission is to “contribute to society by creating value through innovation and entrepreneurship.” We foster a culture that provides equal opportunities to those who share this founding philosophy and take on the challenge to transform society, regardless gender, age, sexual orientation, race, religion, culture, nationality, disability, or any other status. Diversity is one of Rakuten's core strategies and a driving force for innovation. To continue to provide innovative services, we strive to respect the uniqueness and values of every one of our Rakutenians, located all around the world, and to create environments where they are able to demonstrate their full potential.
+ 
+
+
+
+*When a candidate applies for a position in a Rakuten Group Company, Candidates consent to the use and sharing of their information in accordance with the terms of the Rakuten Recruiting Privacy Policy. Please read the privacy Policy carefully before submitting your application on.* 
+
+
+
+
+*Beware of fraudulent job offers claiming to be from Rakuten. Rakuten does not send unsolicited job offers or request money during the recruitment process. Learn more: https://rakutenemploymentalert.com/*",Rakuten TV,"Barcelona, Catalonia, Spain",fulltime,False,associate,Analyst,Entertainment,2012,"Barcelona, Spain",201-500 employees,Media & Entertainment,50M-100M,Subsidiary,35.000€ - 55.000€,28.000€ - 38.000€,,3.5,35000.0,28000.0,,55000.0,38000.0,,45000.0,33000.0,,1,1,0,0,1,1,1,0,1,1,1,0,1,1,0,1,0,0,1,1,0,0,0,1,1
+li-4336050393,Técnico Data Science,"En
+ **iryo** 
+ , la primera compañía privada española de alta velocidad, trabajamos cada día para ofrecer una experiencia única a nuestros clientes, combinando innovación, sostenibilidad y excelencia operativa. Nuestro equipo es el motor que impulsa esta visión, y seguimos creciendo con personas comprometidas, con talento y ganas de contribuir a un proyecto de referencia en el sector ferroviario.
+ 
+
+
+
+  
+
+
+
+
+
+ Estamos buscando un/a
+ **Técnica/a Data Science** 
+ para ayudar a optimizar la estrategia de ingresos, tarifas y capacidad para maximizar la rentabilidad de nuestras operaciones.
+ 
+
+
+
+  
+
+
+
+
+
+**Responsabilidades:** 
+
+
+
+* Colaborar con el equipo de Data Science en la recopilación, limpieza y análisis de datos.
+* Desarrollar y mantener modelos predictivos y analíticos.
+* Contribuir al diseño y ejecución de experimentos para validar hipótesis y mejorar los modelos existentes.
+* Realizar investigaciones de mercado y análisis competitivo para identificar tendencias y oportunidades.
+* Controlar disponibilidad y precio en los mercados que se le asigne, determinando patrones de precio de la competencia.
+
+
+
+  
+
+
+
+
+
+**Requisitos mínimos:** 
+
+
+
+* Graduado en Matemáticas, Ingeniería, Economía, Computer Science o similar.
+* Habilidades en programación, preferible en Python.
+* Habilidades en estadísticas descriptiva, regresión lineal y modelos de optimización (lineal, dinámica)
+* Conocimiento de herramientas de Business Inteligent, preferiblemente Qlik.
+* Nivel avanzado de inglés.
+* Capacidad analítica y atención al detalle.
+* Compromiso con el proyecto de la compañía.
+
+
+
+  
+
+
+
+
+
+**Qué ofrecemos:** 
+
+
+
+* Incorporarte a una compañía pionera en la movilidad ferroviaria en España.
+* Un entorno dinámico, innovador y con proyectos de alto impacto.
+
+
+
+  
+
+
+
+
+
+ ¿Te sumas al viaje?
+ 
+
+
+
+ Si quieres formar parte de un equipo que está transformando la movilidad en España,
+ **¡te estamos buscando!**",iryo,"Madrid, Community of Madrid, Spain",fulltime,False,not applicable,Analyst and Strategy/Planning,Rail Transportation,2022,"Madrid, Spain",501-1000 employees,Transportation & Logistics,100M-500M,Subsidiary,45.000€ - 70.000€,30.000€ - 40.000€,,3.5,45000.0,30000.0,,70000.0,40000.0,,57500.0,35000.0,,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0,1,0,1,1,0,0,0,0,0,0
