@@ -15,15 +15,22 @@ def calcular_desviacion(llm_val, gpt_val):
     """
     Calcula la desviación entre un valor LLM y uno GPT.
     Retorna: (diferencia, porcentaje) o (None, None) si no se puede calcular.
+    Si LLM es nulo pero GPT tiene valor, devuelve (0, 0) → se acepta GPT.
     """
     try:
-        llm = float(llm_val)
         gpt = float(gpt_val)
     except (ValueError, TypeError):
         return None, None
-    
-    if np.isnan(llm) or np.isnan(gpt):
+    if np.isnan(gpt):
         return None, None
+    
+    try:
+        llm = float(llm_val)
+    except (ValueError, TypeError):
+        # LLM nulo, GPT válido → aceptar GPT sin desviación
+        return 0, 0
+    if np.isnan(llm):
+        return 0, 0
     
     if llm == 0:
         return None, None
@@ -202,6 +209,8 @@ def aplicar_prompt3(archivo_csv: str, archivo_salida: str = None):
 
 
 if __name__ == "__main__":
-    archivo = sys.argv[1] if len(sys.argv) > 1 else "data/JOBS.csv"
-    salida = sys.argv[2] if len(sys.argv) > 2 else None
+    archivo = input("📂 Ruta del CSV de entrada (default: data/JOBS.csv): ").strip()
+    archivo = archivo if archivo else "data/JOBS.csv"
+    salida = input("💾 Ruta del CSV de salida (default: mismo archivo): ").strip()
+    salida = salida if salida else None
     aplicar_prompt3(archivo, salida)
