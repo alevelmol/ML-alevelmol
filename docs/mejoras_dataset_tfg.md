@@ -59,8 +59,7 @@ Para solucionar estos inconvenientes y preparar el dataset para el agente de ML,
 2. **Ingeniería de Características (Feature Engineering):**
    - Transformar el año de fundación a edad real: `Edad = Año_Actual - Company_Age`.
    - Aplicar **Codificación Ordinal** a las variables de tamaño e ingresos (asignando valores enteros secuenciales: 1, 2, 3...).
-   - Aplicar **One-Hot Encoding** (variables dummy) a características categóricas clave como `Nivel`, `Jornada` y `Sector`.
-
+   - Aplicar en `Nivel` el **Label Encoding**.
 3. **Imputación de Valores Nulos:**
    - Para el `Rating` y la `Edad`: Rellenar los valores faltantes utilizando la media/mediana global, o la mediana agrupada por `Sector`.
    - Para variables categóricas faltantes: Crear una categoría de `"Desconocido"` o `"Not Specified"`.
@@ -70,3 +69,6 @@ Para solucionar estos inconvenientes y preparar el dataset para el agente de ML,
 
 5. **Escalado de los Datos (Data Scaling):**
    - Este es el paso más crítico. Se aplicará **StandardScaler** o **MinMaxScaler** a todo el conjunto de datos resultante para asegurar que todas las variables (salario, rating, edad, skills booleanas) compitan en igualdad de condiciones a la hora de calcular la distancia entre clústeres.
+
+6. **Modelo:**
+   - Aplicar modelo `K-Prototypes`. Unifica K-Means y K-Modes. K-Means para datos numericos y K-Modes para datos nominales.
