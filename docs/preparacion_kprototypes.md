@@ -50,7 +50,8 @@ K-Prototypes utiliza la distancia Euclídea para las variables numéricas. Si no
 Una vez ejecutado el pipeline de preprocesamiento y obtenido un dataframe limpio, los pasos para implementar K-Prototypes en Python (usando la librería `kmodes.kprototypes`) son:
 
 1.  **Separación de Datos:** Identificar claramente cuáles son los índices de las columnas numéricas y cuáles son categóricas (las binarias pueden tratarse como categóricas).
-2.  **Conversión de Tipos:** Asegurar que las numéricas sean tipo `float64` y las categóricas sean `object` o `string`.
+2.  **Conversión de Tipos (¡Advertencia Crítica con Variables Binarias!):** Asegurar que las numéricas sean tipo `float64` y las categóricas sean `object` o `string`. 
+    *   **Cuidado con los 0 y 1:** La librería `kmodes` asume por defecto que cualquier columna con números enteros (`int64`, como tus variables de herramientas y beneficios: `python`, `sql`, `teletrabajo`) es una variable numérica y calculará distancias Euclídeas con ellas. **Debes convertir explícitamente estas columnas binarias a texto (`astype(str)`)** antes de introducirlas en el `.fit_predict()` para forzar al algoritmo a tratarlas como categorías y usar la distancia de Hamming.
 3.  **Búsqueda del Número Óptimo de Clusters (K):**
     *   Ejecutar un bucle (por ejemplo, iterando `K` de 2 a 10).
     *   Aplicar el **Método del Codo (Elbow Method)**, graficando el atributo `.cost_` (coste/inercia) del modelo para cada valor de `K`.
@@ -62,3 +63,30 @@ Una vez ejecutado el pipeline de preprocesamiento y obtenido un dataframe limpio
     clusters = kproto.fit_predict(df_limpio, categorical=indices_categoricos)
     ```
 5.  **Análisis de Clústeres:** Examinar los centroides/prototipos resultantes (`kproto.cluster_centroids_`) para interpretar las características definitorias de cada grupo de ofertas de trabajo.
+
+---
+
+## 4. Selección de Variables para el Modelo
+
+Para evitar la maldición de la dimensionalidad y conseguir clústeres bien definidos basados en el **Tech Stack** y la **Cultura de Compensación**, se ha seleccionado el siguiente subconjunto de variables para entrenar el modelo:
+
+### Variables Numéricas (2 variables)
+Se utilizarán sus versiones escaladas (Min-Max) para garantizar que ambas tengan el mismo peso en el cálculo de la distancia Euclídea:
+1.  `scaled_salary`
+2.  `scaled_rating`
+
+### Variables Categóricas Base (5 variables)
+Aportan el contexto de negocio de la oferta y la empresa:
+3.  `Nivel`
+4.  `Sector (GPT)`
+5.  `Company Age (GPT)` (Categorizada: Startup, Joven, Madura, Consolidada, Desconocida)
+6.  `Size (GPT)`
+7.  `Remoto`
+
+### Variables Categóricas de Herramientas (15 variables)
+*Nota: Originalmente valores 0/1. Deben convertirse a `str` antes del entrenamiento.*
+8 a 22: `python`, `excel`, `hadoop`, `spark`, `tableau`, `azure`, `sql`, `etl`, `snowflake`, `powerbi`, `aws`, `r`, `gcp`, `airflow`, `looker`
+
+### Variables Categóricas de Beneficios (10 variables)
+*Nota: Originalmente valores 0/1. Deben convertirse a `str` antes del entrenamiento.*
+23 a 32: `formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`

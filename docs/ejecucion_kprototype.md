@@ -1,0 +1,111 @@
+# Ejecución del Modelo K-Prototypes: Paso a Paso
+
+Este documento registra las decisiones y pasos de código implementados en la primera versión del modelo (`src/model/train_kprototype.py`).
+
+## Paso 1: Carga y Selección de Datos
+El modelo comienza leyendo el dataset `data/JOBS_COMPLETO_REFINADO.csv`. Inmediatamente después, selecciona únicamente el subconjunto de variables definido en la fase de preparación para evitar la maldición de la dimensionalidad:
+- **Numéricas (2)**: `scaled_salary`, `scaled_rating`
+- **Categóricas Base (5)**: `Nivel`, `Sector (GPT)`, `Company Age (GPT)`, `Size (GPT)`, `Remoto`
+- **Herramientas (15)**: `python`, `excel`, `hadoop`, `spark`, `tableau`, `azure`, `sql`, `etl`, `snowflake`, `powerbi`, `aws`, `r`, `gcp`, `airflow`, `looker`
+- **Beneficios (10)**: `formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`
+
+## Paso 2: Tratamiento de Binarios (0/1)
+Para evitar que el algoritmo K-Prototypes procese las habilidades y beneficios (que contienen valores enteros `0` y `1`) como números continuos y estropee el cálculo de distancias euclidianas, se realiza una conversión explícita en el código:
+```python
+for col in tools_cols + benefits_cols:
+    df[col] = df[col].astype(str)
+```
+Esto fuerza a la librería `kmodes` a utilizar la **distancia de Hamming** (coincidencia de categorías) para estas variables, tal como exige la teoría. La variable `Remoto` (booleana) también se convierte a string de forma preventiva.
+
+## Paso 3: Identificación de Índices Categóricos
+El algoritmo K-Prototypes requiere que se le indique explícitamente qué columnas de la matriz deben tratarse como categorías. En el script, se calculan dinámicamente las posiciones (`get_loc()`) de todas las columnas que no son el salario ni el rating, asegurando que se pase el parámetro `categorical=cat_indices` correctamente al modelo.
+
+## Paso 4: Método del Codo (Elbow Method)
+
+Se ha implementado una función `find_optimal_k` para resolver uno de los mayores problemas del clustering: **¿Cómo sabemos en cuántos grupos (K) debemos dividir nuestros datos?** El algoritmo K-Prototypes no sabe cuántos tipos de ofertas de empleo existen en el mercado; nosotros tenemos que decírselo. Para no adivinar este número al azar, utilizamos el **Método del Codo**.
+
+### ¿Qué es el Método del Codo y cómo funciona?
+
+Para entenderlo, primero debemos comprender qué es el **Coste** (también llamado *Inercia* en otros algoritmos como K-Means). 
+El coste es una métrica que calcula **cuánto se parecen entre sí los elementos que están dentro del mismo clúster**. Matemáticamente, mide la distancia entre cada oferta de empleo y el "centro" (centroide) de su clúster. 
+- Si el coste es **muy alto**, significa que las ofertas dentro de un mismo clúster son muy diferentes entre sí (están muy dispersas).
+- Si el coste es **muy bajo**, significa que las ofertas dentro del clúster son prácticamente idénticas (están muy juntas).
+
+**La trampa del Coste:**
+Si tienes 1.000 ofertas de empleo y creas 1.000 clústeres (K=1000), cada oferta será su propio clúster. La distancia al centro será cero y el coste será perfecto (0). Pero esto no nos sirve para nada; el objetivo del clustering es resumir la información en unos pocos grupos útiles, no dejarla como estaba.
+
+**El procedimiento del Codo:**
+1. El script ejecuta el algoritmo K-Prototypes varias veces, empezando con 2 clústeres (K=2), luego con 3, con 4, y así sucesivamente hasta llegar a un máximo (por ejemplo, K=8 o K=10).
+2. Para cada intento, guarda el "Coste" resultante.
+3. Finalmente, dibuja una gráfica de líneas donde el eje X es el número de clústeres (K) y el eje Y es el Coste.
+
+### ¿Cómo se lee la gráfica?
+A medida que aumentamos el número de clústeres, el coste *siempre* va a bajar. Sin embargo, no baja de forma constante:
+- Al pasar de K=2 a K=3 o K=4, veremos una **caída drástica** y en picado en la gráfica. Esto indica que añadir un nuevo clúster está ayudando muchísimo a separar ofertas que eran muy distintas.
+- Llega un punto en el que añadir más clústeres (ej. pasar de K=5 a K=6) hace que la línea baje muy poquito. A partir de aquí, el modelo está empezando a separar cosas que en realidad son muy parecidas, sobre-complicando el análisis sin aportar valor real.
+
+**El "Codo":** Ese punto exacto donde la gráfica deja de caer en picado y empieza a aplanarse formando una curva suave, se parece al codo de un brazo humano. **Ese punto de inflexión es el valor óptimo de K**. Nos indica el equilibrio perfecto: hemos creado suficientes clústeres para capturar la diversidad del mercado, pero no tantos como para que la información sea imposible de analizar.
+
+- El script genera automáticamente esta gráfica de validación y la exporta en `docs/codo_kprototypes.png` para que podamos observarla y decidir el K final antes del entrenamiento definitivo.
+
+## Paso 5: Entrenamiento Final y Exportación
+1. Se instancia el modelo usando `init='Cao'`. Este es el método de inicialización recomendado para datos mixtos en la librería `kmodes`, ya que calcula las frecuencias de las categorías para establecer los centroides iniciales de forma inteligente.
+2. Una vez entrenado (`.fit_predict()`), se asigna la etiqueta del clúster resultante (`Cluster 0`, `Cluster 1`...) a las filas del **dataset original completo**. De este modo, los salarios y ratings conservan sus valores originales interpretables para el análisis posterior.
+3. El dataset etiquetado se exporta a `data/JOBS_CLUSTERED.csv`.
+4. El objeto del modelo entrenado se serializa mediante `joblib` y se guarda en `models/kprototypes_model.pkl` para poder extraer los centroides o predecir nuevos datos en el futuro sin tener que reentrenar.
+
+## Paso 6: Visualización de Clústeres con Seaborn
+Para facilitar la interpretación de los clústeres generados y entender **por qué el modelo agrupó los datos de esta manera**, se ha implementado la función `generate_visualizations()` que utiliza la librería `seaborn` para crear las siguientes gráficas avanzadas en la carpeta `docs/`:
+
+### 1. Distribución de tamaños (`cluster_distribution.png`)
+Un gráfico de barras (`countplot`) para visualizar cuántas ofertas de empleo han caído en cada clúster.
+* **Cómo leer esta gráfica:** El eje X muestra el número de clúster (0, 1, 2...) y el eje Y muestra la cantidad de ofertas. Si un clúster tiene 800 ofertas y los demás tienen 50, el modelo está desequilibrado. Lo ideal es encontrar grupos con un tamaño lo suficientemente representativo para definir una "tendencia" en el mercado laboral.
+
+### 2. Salario por Clúster (`cluster_salary_boxplot.png`)
+Un `boxplot` (diagrama de caja) para observar la mediana, cuartiles y *outliers* del salario en cada grupo.
+* **Cómo leer esta gráfica:** 
+  - La **línea central** de la caja es la **mediana** del salario (el sueldo "típico" de ese grupo).
+  - La **caja** en sí representa el 50% central de las ofertas (donde se concentra la mayoría). Si la caja es muy alargada, hay mucha desigualdad salarial en ese clúster. Si es bajita y compacta, todas las empresas pagan casi lo mismo.
+  - Los **puntos sueltos** por encima o por debajo son *outliers* (ofertas excepcionalmente bien o mal pagadas en comparación con el resto de su grupo).
+
+### 3. Rating por Clúster (`cluster_rating_boxplot.png`)
+Un diagrama de caja idéntico al anterior, pero evaluando el prestigio medio (Rating) de las empresas de cada clúster.
+* **Cómo leer esta gráfica:** Busca diferencias en la mediana. Si el Clúster 1 tiene una caja que oscila entre 4.0 y 4.8, y el Clúster 2 oscila entre 2.5 y 3.2, has descubierto un nicho de empresas "muy valoradas" frente a otro de empresas "poco valoradas".
+
+### 4. Heatmap de Herramientas (`cluster_tools_heatmap.png`)
+Un mapa de calor completo con las 15 herramientas tecnológicas. Muestra el porcentaje exacto de ofertas dentro de cada clúster que exigen cada herramienta.
+* **Cómo leer esta gráfica:** Cada celda muestra un porcentaje (ej. `85` significa que el 85% de las ofertas de ese clúster exigen esa herramienta). Los colores más oscuros indican mayor frecuencia. 
+  - **Ejemplo práctico para el TFG:** Si el Clúster 0 tiene colores oscuros en `python`, `sql`, `aws` y `snowflake`, lo puedes bautizar como el arquetipo **"Modern Data Engineer"**. Si el Clúster 1 está oscuro en `excel` y `powerbi` pero claro en el resto, es el arquetipo **"Analista de Negocio Tradicional"**.
+
+### 5. Perfil Holístico - Heatmap Combinado (`cluster_combined_heatmap.png`)
+Combina las herramientas tecnológicas con los 10 beneficios sociales (seguro, teletrabajo, comedor...). Define la cultura completa de la empresa.
+* **Cómo leer esta gráfica:** Igual que el anterior, pero te permite cruzar conceptos. 
+  - **Ejemplo práctico:** Puedes descubrir que las empresas que piden tecnologías Cloud de vanguardia (`gcp`, `aws`) suelen tener porcentajes altísimos de `teletrabajo` y `seguro_medico`, mientras que los clústeres enfocados en ERPs tradicionales o `excel` suelen exigir más presencialidad (menos teletrabajo) pero ofrecen beneficios como `comedor` o `transporte`.
+
+### 6. Segmentación Salario vs Rating (`scatter_salary_rating.png`)
+Un gráfico de dispersión (`scatterplot`) que sitúa cada oferta en un eje 2D coloreado por clúster.
+* **Cómo leer esta gráfica:** 
+  - Eje X = Nota de la empresa. Eje Y = Salario. 
+  - Busca "nubes" de colores. Si los puntos verdes están arriba a la izquierda y los morados abajo a la derecha, significa que el modelo ha diferenciado entre **"Empresas tóxicas (baja nota) que pagan mucho para retener talento"** y **"Startups amadas (alta nota) que no pueden permitirse grandes sueldos"**. Si los colores están todos mezclados, significa que la relación salario-rating no fue el factor decisivo para que el algoritmo creara los clústeres.
+
+### 7. Impacto de la Exigencia Técnica (`boxplot_salary_vs_num_tools.png`)
+Calcula cuántas herramientas exige cada oferta en total (de 0 a 15) y grafica su relación con el salario, dividido por clúster.
+* **Cómo leer esta gráfica:** 
+  - Eje X = Número total de herramientas pedidas. Eje Y = Salario. 
+  - Observa la tendencia visual: ¿La curva general sube hacia la derecha? Si es así, el mercado laboral premia a los "todoterrenos" (más herramientas = más sueldo). 
+  - Observa los colores: Quizás el Clúster 0 siempre pide 6-8 herramientas y paga mucho, mientras que el Clúster 1 se concentra en la parte izquierda (pidiendo solo 1 o 2 herramientas) y paga menos. Esto valida que la exigencia técnica es un pilar fundamental en la segmentación salarial.
+
+## Paso 7: Diagnóstico y Explicabilidad del Modelo (Carpeta `graphs/`)
+Es crucial no solo mostrar los resultados, sino explicar **cómo y por qué** el modelo ha llegado a esas conclusiones. Se ha creado el script `analyze_kprototype_model.py` que genera gráficos analíticos en la carpeta `graphs/`:
+
+### 1. Importancia de las Variables (`feature_importance.png`)
+Calculada mediante *Permutation Importance* (midiendo cuántas ofertas cambian de clúster si mezclamos aleatoriamente una columna).
+* **Cómo leer esta gráfica:** Las barras más largas arriba son las variables que el algoritmo consideró más vitales para separar a las empresas. Si `python`, `Company Age` o `scaled_salary` están arriba, significa que el mercado laboral se segmenta fuertemente por la adopción tecnológica y el tamaño/edad de la empresa. Las variables con 0% de importancia son ruido que el modelo ha ignorado.
+
+### 2. Valores de los Centroides Numéricos (`centroids_numerical.png`)
+Muestra el "corazón" matemático de cada clúster.
+* **Cómo leer esta gráfica:** Al estar los salarios y ratings escalados (de 0 a 1), podemos compararlos directamente. Si un clúster tiene la barra de `scaled_salary` altísima pero la de `scaled_rating` muy baja, es el clúster del "Sueldo de retención en empresas mal valoradas".
+
+### 3. Pureza de Categorías (`cluster_composition_sector.png` y `_nivel.png`)
+Gráficos de barras apiladas al 100% que muestran la composición demográfica interna de cada clúster.
+* **Cómo leer esta gráfica:** Si en la gráfica del Sector, la barra del Clúster 1 es de un solo color sólido (ej. "Information Technology"), significa que el modelo ha creado un nicho industrial perfecto. Si las barras tienen muchos colores mezclados a partes iguales, significa que el Sector no fue relevante para la agrupación y el modelo se basó en el salario o las herramientas para formar ese clúster.
