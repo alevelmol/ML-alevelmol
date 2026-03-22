@@ -395,7 +395,7 @@ def aplicar_prompt4(archivo_csv: str, archivo_salida: str = None):
         if 'Description' in df.columns:
             desc_col = 'Description'
         else:
-            print("❌ No se encontró columna de descripción")
+            print("No se encontró columna de descripción")
             return None
     
     total = len(df)
@@ -466,7 +466,7 @@ def aplicar_prompt4(archivo_csv: str, archivo_salida: str = None):
         orig = original_tools.get(col, original_benefits.get(col))
         if orig is not None:
             total_cambios += (df[col] != orig).sum()
-    print(f"\n✏️  Total de celdas modificadas: {total_cambios}")
+    print(f"\nTotal de celdas modificadas: {total_cambios}")
     
     # ── Guardar ──
     if archivo_salida is None:

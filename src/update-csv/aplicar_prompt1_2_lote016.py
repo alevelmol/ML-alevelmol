@@ -427,10 +427,10 @@ def aplicar_lote_016():
         if pd.notna(min_v) and pd.notna(max_v) and pd.notna(avg_v):
             if not (min_v < avg_v <= max_v):
                 errores += 1
-                print(f"  ⚠️ Error validación fila {idx}: min={min_v}, avg={avg_v}, max={max_v}")
+                print(f"  Error validación fila {idx}: min={min_v}, avg={avg_v}, max={max_v}")
 
     if errores == 0:
-        print("  ✅ Todas las validaciones min < avg < max pasaron")
+        print("  Todas las validaciones min < avg < max pasaron")
 
     # Sectores identificados
     sectores = df["Sector (GPT)"].dropna().unique()

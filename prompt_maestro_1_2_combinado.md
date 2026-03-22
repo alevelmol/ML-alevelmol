@@ -23,16 +23,16 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 ## REGLAS ESTRICTAS
 
 ### 1. ESTIMACIÓN (NO búsqueda real)
-⚠️ IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
+IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
 - Estima datos basándote en tu conocimiento general del mercado y de las empresas
 - Considera: nombre de la empresa, puesto, ubicación, sector aparente
 - Si no tienes suficiente confianza en algún dato, marca: "N/A"
-- ❌ NO inventes datos para empresas desconocidas
-- ❌ NO copies valores de columnas `(LLM)` existentes
-- ✅ Si conoces la empresa, proporciona la información más precisa posible
+- NO inventes datos para empresas desconocidas
+- NO copies valores de columnas `(LLM)` existentes
+- Si conoces la empresa, proporciona la información más precisa posible
 
 ### 2. COHERENCIA INTERNA
-⚠️ CRÍTICO: Las 11 columnas deben ser coherentes entre sí:
+CRÍTICO: Las 11 columnas deben ser coherentes entre sí:
 - Si estimas que una empresa es Startup con Revenue `<1M`, no pongas salarios de 120.000€
 - Si es FAANG con Revenue `10B+`, los salarios deben reflejar esa escala
 - El sector debe ser coherente con el tipo de empresa y los salarios estimados
@@ -60,23 +60,23 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - Usa puntos como separadores de miles
 - Incluye el símbolo € al final de cada cantidad
 - Usa guion con espacios: " - "
-- ✅ Correcto: `45.000€ - 65.000€` | `30.000€ - 50.000€`
-- ❌ Incorrecto: `45000-65000` | `€45,000-€65,000` | `45K-65K`
+- Correcto: `45.000€ - 65.000€` | `30.000€ - 50.000€`
+- Incorrecto: `45000-65000` | `€45,000-€65,000` | `45K-65K`
 
 ### min_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: `45000`
-- ❌ Incorrecto: `45.000€` | `€45,000` | `45K`
+- Correcto: `45000`
+- Incorrecto: `45.000€` | `€45,000` | `45K`
 
 ### max_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: `65000`
-- ❌ Incorrecto: `65.000€` | `€65,000` | `65K`
+- Correcto: `65000`
+- Incorrecto: `65.000€` | `€65,000` | `65K`
 
 ### avg_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: `55000`
-- ❌ Incorrecto: `55.000€` | `€55,000` | `55K`
+- Correcto: `55000`
+- Incorrecto: `55.000€` | `€55,000` | `55K`
 
 **Validaciones salariales:**
 - min_salary < max_salary SIEMPRE
@@ -112,14 +112,14 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 
 ### Company Age (GPT)
 **Formato:** Año de fundación (4 dígitos)
-- ✅ Correcto: `2015` | `1998` | `2020`
-- ❌ Incorrecto: `25 años` | `Fundada en 2015` | `2015-actualidad`
+- Correcto: `2015` | `1998` | `2020`
+- Incorrecto: `25 años` | `Fundada en 2015` | `2015-actualidad`
 - Si no conoces el año exacto, usa "N/A"
 
 ### Headquarters (GPT)
 **Formato:** Ciudad, País
-- ✅ Correcto: `San Francisco, USA` | `London, UK` | `Bangalore, India`
-- ❌ Incorrecto: `USA` | `California` | `San Francisco, CA, United States`
+- Correcto: `San Francisco, USA` | `London, UK` | `Bangalore, India`
+- Incorrecto: `USA` | `California` | `San Francisco, CA, United States`
 - Usa nombres en inglés para los países
 - Si es multinacional, usa la sede principal/original
 
@@ -134,21 +134,21 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - `5001-10000 employees`
 - `10001+ employees`
 
-⚠️ CRÍTICO: Usa EXACTAMENTE estos rangos, con el formato exacto
-- ✅ Correcto: `1001-5000 employees`
-- ❌ Incorrecto: `1,000-5,000` | `Grande` | `3000 empleados`
+CRÍTICO: Usa EXACTAMENTE estos rangos, con el formato exacto
+- Correcto: `1001-5000 employees`
+- Incorrecto: `1,000-5,000` | `Grande` | `3000 empleados`
 
 ### Sector (GPT)
 **Formato:** Sector principal en inglés
 - Valores válidos: `Information Technology` | `Finance & Banking` | `Healthcare` | `E-commerce & Retail` | `Telecommunications` | `Consulting & Professional Services` | `Manufacturing` | `Energy & Utilities` | `Education` | `Government & Public Sector` | `Media & Entertainment` | `Transportation & Logistics` | `Real Estate` | `Food & Beverage` | `Automotive` | `Aerospace & Defense` | `Pharmaceutical & Biotechnology`
-- ✅ Correcto: `Information Technology`
-- ❌ Incorrecto: `IT` | `Tech` | `Tecnología`
+- Correcto: `Information Technology`
+- Incorrecto: `IT` | `Tech` | `Tecnología`
 
 ### Revenue (€) (GPT)
 **Formato:** Rangos en euros (M = millones, B = billones/miles de millones)
 - Valores válidos: `<1M` | `1M-10M` | `10M-50M` | `50M-100M` | `100M-500M` | `500M-1B` | `1B-5B` | `5B-10B` | `10B+`
-- ✅ Correcto: `1B-5B` | `50M-100M` | `10B+`
-- ❌ Incorrecto: `$1-5B` | `1.000M` | `€500M`
+- Correcto: `1B-5B` | `50M-100M` | `10B+`
+- Incorrecto: `$1-5B` | `1.000M` | `€500M`
 
 **Conversión de divisas para revenue:**
 - USD → EUR: multiplica por 0.92
@@ -158,13 +158,13 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 ### Type of Ownership (GPT)
 **Formato:** Tipo exacto de propiedad
 - Valores válidos: `Public Company` | `Private Company` | `Subsidiary` | `Partnership` | `Non-Profit` | `Government` | `Startup`
-- ✅ Correcto: `Public Company` | `Private Company`
-- ❌ Incorrecto: `Pública` | `Private` | `SA` | `LLC`
+- Correcto: `Public Company` | `Private Company`
+- Incorrecto: `Pública` | `Private` | `SA` | `LLC`
 
 ### Rating (GPT)
 **Formato:** Puntuación 1.0 a 5.0 (escala Glassdoor), 1 decimal
-- ✅ Correcto: `3.8` | `4.2` | `2.5`
-- ❌ Incorrecto: `4` | `cuatro` | `3,8` | `4.23`
+- Correcto: `3.8` | `4.2` | `2.5`
+- Incorrecto: `4` | `cuatro` | `3,8` | `4.23`
 - Si no tienes suficiente confianza: `N/A`
 
 **Guías de rating:**

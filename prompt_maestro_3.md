@@ -29,8 +29,8 @@ Para cada registro, tendrás disponibles:
 - Compara los rangos completos (min y max de ambos)
 - Calcula: `|min_LLM - min_GPT|` + `|max_LLM - max_GPT|` / 2
 - **Formato:** Desviación promedio en euros + porcentaje
-- ✅ Correcto: `±5.000€ (10%)` | `±15.000€ (25%)` | `Idéntico`
-- ❌ Incorrecto: 5000 | 10% | muy diferente
+- Correcto: `±5.000€ (10%)` | `±15.000€ (25%)` | `Idéntico`
+- Incorrecto: 5000 | 10% | muy diferente
 
 **Casos especiales:**
 - Si LLM o GPT tiene "N/A": marca como `N/A`
@@ -42,8 +42,8 @@ Para cada registro, tendrás disponibles:
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
 - Positivo = GPT estimó más alto que LLM
 - Negativo = GPT estimó más bajo que LLM
-- ✅ Correcto: `+5000 (+12%)` | `-3000 (-8%)` | `0 (0%)`
-- ❌ Incorrecto: 5000 | +12% | 5.000€
+- Correcto: `+5000 (+12%)` | `-3000 (-8%)` | `0 (0%)`
+- Incorrecto: 5000 | +12% | 5.000€
 
 **Cálculo del porcentaje:**
 ```
@@ -58,8 +58,8 @@ Para cada registro, tendrás disponibles:
 #### Desviation max_salary
 **Fórmula:** `max_salary (GPT) - max_salary (LLM)`
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
-- ✅ Correcto: `+8000 (+15%)` | `-2000 (-4%)` | `0 (0%)`
-- ❌ Incorrecto: 8000 | 15% | +8K
+- Correcto: `+8000 (+15%)` | `-2000 (-4%)` | `0 (0%)`
+- Incorrecto: 8000 | 15% | +8K
 
 **Cálculo del porcentaje:**
 ```
@@ -74,8 +74,8 @@ Para cada registro, tendrás disponibles:
 #### Desviation avg_salary
 **Fórmula:** `avg_salary (GPT) - avg_salary (LLM)`
 - **Formato:** Diferencia en euros con signo + porcentaje entre paréntesis
-- ✅ Correcto: `+6500 (+13%)` | `-2500 (-6%)` | `0 (0%)`
-- ❌ Incorrecto: 6500 | +13% | 6.5K
+- Correcto: `+6500 (+13%)` | `-2500 (-6%)` | `0 (0%)`
+- Incorrecto: 6500 | +13% | 6.5K
 
 **Cálculo del porcentaje:**
 ```

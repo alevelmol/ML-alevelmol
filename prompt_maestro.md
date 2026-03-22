@@ -15,11 +15,11 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 ## REGLAS ESTRICTAS
 
 ### 1. ESTIMACIÓN (NO búsqueda real)
-⚠️ IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
+IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
 - Estima salarios basándote en tu conocimiento general del mercado
 - Considera: empresa, puesto, ubicación, sector
 - Si no tienes suficiente confianza, marca: "N/A"
-- ❌ NO copies valores de columnas `(LLM)` existentes
+- NO copies valores de columnas `(LLM)` existentes
 
 ### 2. CONVERSIÓN DE DIVISAS A EUROS
 
@@ -44,23 +44,23 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - Usa puntos como separadores de miles
 - Incluye el símbolo € al final de cada cantidad
 - Usa guion con espacios: " - "
-- ✅ Correcto: 45.000€ - 65.000€ | 30.000€ - 50.000€
-- ❌ Incorrecto: 45000-65000 | €45,000-€65,000 | 45K-65K
+- Correcto: 45.000€ - 65.000€ | 30.000€ - 50.000€
+- Incorrecto: 45000-65000 | €45,000-€65,000 | 45K-65K
 
 #### min_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: 45000
-- ❌ Incorrecto: 45.000€ | €45,000 | 45K
+- Correcto: 45000
+- Incorrecto: 45.000€ | €45,000 | 45K
 
 #### max_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: 65000
-- ❌ Incorrecto: 65.000€ | €65,000 | 65K
+- Correcto: 65000
+- Incorrecto: 65.000€ | €65,000 | 65K
 
 #### avg_salary (GPT)
 **Formato:** Solo números enteros, SIN símbolos
-- ✅ Correcto: 55000
-- ❌ Incorrecto: 55.000€ | €55,000 | 55K
+- Correcto: 55000
+- Incorrecto: 55.000€ | €55,000 | 55K
 
 **Estructura:**
 ```csv

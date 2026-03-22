@@ -109,13 +109,13 @@ def aplicar_prompt3(archivo_csv: str, archivo_salida: str = None):
     
     for col in required_llm + required_gpt:
         if col not in df.columns:
-            print(f"❌ Columna requerida no encontrada: {col}")
+            print(f"Columna requerida no encontrada: {col}")
             return None
     
     # Verificar que GPT tiene datos
     gpt_filled = df['min_salary (GPT)'].notna().sum()
     if gpt_filled == 0:
-        print("⚠️  ADVERTENCIA: Las columnas GPT están vacías.")
+        print("ADVERTENCIA: Las columnas GPT están vacías.")
         print("   Ejecuta primero el Prompt Maestro 1 para completar salarios GPT.")
         print("   ¿Continuar de todas formas? Las desviaciones serán todas N/A.")
         # Continuar para poder rellenar las columnas con N/A

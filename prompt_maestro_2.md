@@ -15,25 +15,25 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 ## REGLAS ESTRICTAS
 
 ### 1. ESTIMACIÓN (NO búsqueda real)
-⚠️ IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
+IMPORTANTE: No tienes acceso a internet ni a bases de datos en tiempo real.
 - Estima datos basándote en tu conocimiento general de las empresas
 - Considera: nombre de la empresa, sector aparente, ubicación del trabajo
 - Si no tienes suficiente confianza en algún dato, marca: "N/A"
-- ❌ NO inventes datos para empresas desconocidas
-- ✅ Si conoces la empresa, proporciona la información más precisa posible
+- NO inventes datos para empresas desconocidas
+- Si conoces la empresa, proporciona la información más precisa posible
 
 ### 2. FORMATO DE CADA COLUMNA
 
 #### Company Age (GPT)
 **Formato:** Año de fundación (4 dígitos)
-- ✅ Correcto: 2015 | 1998 | 2020
-- ❌ Incorrecto: 25 años | Fundada en 2015 | 2015-actualidad
+- Correcto: 2015 | 1998 | 2020
+- Incorrecto: 25 años | Fundada en 2015 | 2015-actualidad
 - Si no conoces el año exacto, usa "N/A"
 
 #### Headquarters (GPT)
 **Formato:** Ciudad, País
-- ✅ Correcto: San Francisco, USA | London, UK | Bangalore, India
-- ❌ Incorrecto: USA | California | San Francisco, CA, United States
+- Correcto: San Francisco, USA | London, UK | Bangalore, India
+- Incorrecto: USA | California | San Francisco, CA, United States
 - Usa nombres en inglés para los países
 - Si es multinacional, usa la sede principal/original
 
@@ -48,9 +48,9 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 - `5001-10000 employees`
 - `10001+ employees`
 
-⚠️ CRÍTICO: Usa EXACTAMENTE estos rangos, con el formato exacto (guiones, espacios, mayúsculas)
-- ✅ Correcto: 1001-5000 employees
-- ❌ Incorrecto: 1,000-5,000 | Grande | 3000 empleados
+CRÍTICO: Usa EXACTAMENTE estos rangos, con el formato exacto (guiones, espacios, mayúsculas)
+- Correcto: 1001-5000 employees
+- Incorrecto: 1,000-5,000 | Grande | 3000 empleados
 
 #### Sector (GPT)
 **Formato:** Sector principal en inglés
@@ -73,8 +73,8 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
   - Aerospace & Defense
   - Pharmaceutical & Biotechnology
 
-- ✅ Correcto: Information Technology
-- ❌ Incorrecto: IT | Tech | Tecnología | Software Development
+- Correcto: Information Technology
+- Incorrecto: IT | Tech | Tecnología | Software Development
 
 #### Revenue (€) (GPT)
 **Formato:** Rangos en euros (números + "M" para millones, "B" para billones)
@@ -89,8 +89,8 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
   - `5B-10B` - Entre 5 y 10 billones
   - `10B+` - Más de 10 billones
 
-- ✅ Correcto: 1B-5B | 50M-100M | 10B+
-- ❌ Incorrecto: $1-5B | 1.000M | 1 billón | €500M-€1B
+- Correcto: 1B-5B | 50M-100M | 10B+
+- Incorrecto: $1-5B | 1.000M | 1 billón | €500M-€1B
 
 **Conversión de divisas:** Si conoces revenue en otra moneda, convierte a EUR:
 - USD → EUR: multiplica por 0.92
@@ -108,16 +108,16 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
   - `Government` - Entidad gubernamental
   - `Startup` - Startup (generalmente <5 años y no cotiza)
 
-- ✅ Correcto: Public Company | Private Company
-- ❌ Incorrecto: Pública | Private | Listed | SA | LLC
+- Correcto: Public Company | Private Company
+- Incorrecto: Pública | Private | Listed | SA | LLC
 
 #### Rating (GPT)
 **Formato:** Puntuación de la empresa como empleador, de 1.0 a 5.0 (escala Glassdoor)
 - Valor decimal con 1 decimal (ej: 3.8, 4.2)
 - Basado en tu conocimiento de la reputación de la empresa como empleador
 - Considera: cultura, compensación, equilibrio vida-trabajo, gestión, oportunidades de carrera
-- ✅ Correcto: 3.8 | 4.2 | 2.5
-- ❌ Incorrecto: 4 | cuatro | 3,8 | 4.23 | good
+- Correcto: 3.8 | 4.2 | 2.5
+- Incorrecto: 4 | cuatro | 3,8 | 4.23 | good
 - Si no tienes suficiente confianza para valorar, usa "N/A"
 
 **Guías de estimación:**

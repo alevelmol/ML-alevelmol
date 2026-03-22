@@ -28,7 +28,7 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 | `snowflake`  | Snowflake                                                                                  |
 | `powerbi`    | Power BI, PowerBI, Power BI Desktop, DAX, Power Query                                     |
 | `aws`        | AWS, Amazon Web Services, S3, EC2, Redshift, Lambda, Glue, EMR (servicios AWS)             |
-| `r`          | R (lenguaje estadístico), RStudio, tidyverse, ggplot2, dplyr — ⚠️ Solo el lenguaje R, no palabras que contengan "r"  |
+| `r`          | R (lenguaje estadístico), RStudio, tidyverse, ggplot2, dplyr — Solo el lenguaje R, no palabras que contengan "r"  |
 | `gcp`        | GCP, Google Cloud, BigQuery, Google Cloud Platform, Dataflow, Pub/Sub                      |
 | `airflow`    | Airflow, Apache Airflow, DAGs                                                              |
 | `looker`     | Looker, Looker Studio, LookML                                                              |
@@ -50,14 +50,14 @@ Procesarás los datos EN LOTES DE 50 REGISTROS. Recibirás:
 ## REGLAS ESTRICTAS
 
 ### 1. FUENTE DE VERDAD: SOLO LA DESCRIPCIÓN
-- ✅ Marca **1** únicamente si la herramienta o beneficio aparece **explícitamente** en la columna ` Description`
-- ❌ NO inferas ni supongas: si no está escrito, es **0**
-- ❌ NO uses conocimiento externo sobre la empresa (ej: "Google usa GCP" no justifica un 1 si no aparece en la descripción)
+- Marca **1** únicamente si la herramienta o beneficio aparece **explícitamente** en la columna ` Description`
+- NO inferas ni supongas: si no está escrito, es **0**
+- NO uses conocimiento externo sobre la empresa (ej: "Google usa GCP" no justifica un 1 si no aparece en la descripción)
 
 ### 2. VALORES PERMITIDOS
 - **1** → Se menciona en la descripción
 - **0** → No se menciona en la descripción
-- ⚠️ NO uses: `True/False`, `yes/no`, `sí/no`, `null`, `N/A` — Solo **0** o **1**
+- NO uses: `True/False`, `yes/no`, `sí/no`, `null`, `N/A` — Solo **0** o **1**
 
 ### 3. DETECCIÓN FLEXIBLE (MAYÚSCULAS/MINÚSCULAS/VARIANTES)
 - La detección es **case-insensitive**: "python", "Python", "PYTHON" → todos cuentan
@@ -101,31 +101,31 @@ li-123,Data Analyst,"We need Python and SQL skills. Remote work available. Healt
 > "We are looking for a Data Analyst with strong Python and SQL skills. Experience with AWS (especially S3 and Redshift) is a plus. You will work with Power BI dashboards and ETL pipelines. We offer remote work, health insurance, meal vouchers, and a training budget for certifications."
 
 **Razonamiento:**
-- python → "Python" ✅ → **1**
+- python → "Python" → **1**
 - excel → no mencionado → **0**
 - hadoop → no mencionado → **0**
 - spark → no mencionado → **0**
 - tableau → no mencionado → **0**
 - azure → no mencionado → **0**
-- sql → "SQL" ✅ → **1**
-- etl → "ETL pipelines" ✅ → **1**
+- sql → "SQL" → **1**
+- etl → "ETL pipelines" → **1**
 - snowflake → no mencionado → **0**
-- powerbi → "Power BI" ✅ → **1**
-- aws → "AWS", "S3", "Redshift" ✅ → **1**
+- powerbi → "Power BI" → **1**
+- aws → "AWS", "S3", "Redshift" → **1**
 - r → no mencionado como lenguaje → **0**
 - gcp → no mencionado → **0**
 - airflow → no mencionado → **0**
 - looker → no mencionado → **0**
-- formacion → "training budget" ✅ → **1**
+- formacion → "training budget" → **1**
 - familia → no mencionado → **0**
 - seguro → no mencionado como seguro de vida/accidente → **0**
-- medico → "health insurance" ✅ → **1**
+- medico → "health insurance" → **1**
 - guarderia → no mencionado → **0**
 - transporte → no mencionado → **0**
-- teletrabajo → "remote work" ✅ → **1**
-- curso → "training budget for certifications" ✅ → **1**
+- teletrabajo → "remote work" → **1**
+- curso → "training budget for certifications" → **1**
 - vehiculo → no mencionado → **0**
-- comedor → "meal vouchers" ✅ → **1**
+- comedor → "meal vouchers" → **1**
 
 **Output:**
 ```

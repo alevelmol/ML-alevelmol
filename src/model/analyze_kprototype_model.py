@@ -98,25 +98,25 @@ def generate_model_diagnostics(df, model, df_model, cat_indices, output_dir="gra
     
     plt.figure(figsize=(14, 6))
     # Para no saturar, elegimos Sector y Nivel
-    sns.histplot(data=df, x='Cluster', hue='Sector (GPT)', multiple='fill', palette='tab20', shrink=0.8)
+    ax = sns.histplot(data=df, x='Cluster', hue='Sector (GPT)', multiple='fill', palette='tab20', shrink=0.8)
     plt.title('Composición de los Clústeres por Sector (Proporción)')
     plt.ylabel('Proporción')
     # Mover leyenda fuera
-    plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left', borderaxespad=0.)
+    sns.move_legend(ax, "upper left", bbox_to_anchor=(1, 1))
     plt.tight_layout()
-    plt.savefig(f'{output_dir}/cluster_composition_sector.png')
+    plt.savefig(f'{output_dir}/cluster_composition_sector.png', bbox_inches='tight')
     plt.close()
 
     plt.figure(figsize=(14, 6))
-    sns.histplot(data=df, x='Cluster', hue='Nivel', multiple='fill', palette='Set2', shrink=0.8)
+    ax = sns.histplot(data=df, x='Cluster', hue='Nivel', multiple='fill', palette='Set2', shrink=0.8)
     plt.title('Composición de los Clústeres por Nivel de Seniority (Proporción)')
     plt.ylabel('Proporción')
-    plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left', borderaxespad=0.)
+    sns.move_legend(ax, "upper left", bbox_to_anchor=(1, 1))
     plt.tight_layout()
-    plt.savefig(f'{output_dir}/cluster_composition_nivel.png')
+    plt.savefig(f'{output_dir}/cluster_composition_nivel.png', bbox_inches='tight')
     plt.close()
     
-    print(f"\n✅ Gráficos de diagnóstico del modelo generados en la carpeta '{output_dir}/'")
+    print(f"\nGráficos de diagnóstico del modelo generados en la carpeta '{output_dir}/'")
 
 if __name__ == "__main__":
     from train_kprototype import load_and_prepare_data

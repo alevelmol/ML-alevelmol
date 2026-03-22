@@ -644,7 +644,7 @@ def pipeline_completo():
     for idx, archivo in enumerate(archivos, 1):
         print(f"  {idx}. {archivo['nombre']} (País: {archivo['pais']})")
     
-    print(f"\n⏱️  TIEMPO ESTIMADO: ", end="")
+    print(f"\nTIEMPO ESTIMADO: ", end="")
     if horas > 0:
         print(f"{horas}h {minutos}min")
     else:
