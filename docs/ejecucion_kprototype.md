@@ -48,11 +48,36 @@ A medida que aumentamos el número de clústeres, el coste *siempre* va a bajar.
 
 - El script genera automáticamente esta gráfica de validación y la exporta en `docs/codo_kprototypes.png` para que podamos observarla y decidir el K final antes del entrenamiento definitivo.
 
-## Paso 5: Entrenamiento Final y Exportación
-1. Se instancia el modelo usando `init='Cao'`. Este es el método de inicialización recomendado para datos mixtos en la librería `kmodes`, ya que calcula las frecuencias de las categorías para establecer los centroides iniciales de forma inteligente.
-2. Una vez entrenado (`.fit_predict()`), se asigna la etiqueta del clúster resultante (`Cluster 0`, `Cluster 1`...) a las filas del **dataset original completo**. De este modo, los salarios y ratings conservan sus valores originales interpretables para el análisis posterior.
-3. El dataset etiquetado se exporta a `data/JOBS_CLUSTERED.csv`.
-4. El objeto del modelo entrenado se serializa mediante `joblib` y se guarda en `models/kprototypes_model.pkl` para poder extraer los centroides o predecir nuevos datos en el futuro sin tener que reentrenar.
+## Paso 5: Entrenamiento Final, Cálculo de Centroides y Exportación
+
+Una vez determinado el número óptimo de clústeres (K) mediante el método del codo, procedemos al entrenamiento definitivo. El algoritmo K-Prototypes no es un proceso de un solo paso, sino un bucle iterativo que busca la estabilidad matemática. A continuación se detalla cómo el modelo llega a sus conclusiones:
+
+### 1. Inicialización de Centroides (Método 'Cao')
+El modelo no empieza colocando los centroides (los "perfiles ideales" de cada grupo) al azar. En nuestro script, instanciamos el modelo con `init='Cao'`. Este método es específico para datos mixtos y funciona así:
+*   **Análisis previo:** Antes de agrupar nada, el algoritmo escanea todo el dataset contando las frecuencias de las categorías (ej. cuántas veces aparece `python=1`, cuántas veces el Sector es `Information Technology`).
+*   **Colocación inteligente:** Utiliza estas frecuencias, junto con la densidad de las variables numéricas (Salario y Rating), para colocar los K centroides iniciales en las zonas donde hay mayor concentración de ofertas. Esto evita que el modelo cree clústeres vacíos o tarde demasiado en converger.
+
+### 2. Fase de Asignación (Cálculo de Distancias)
+Con los centroides provisionales en el mapa, el modelo evalúa cada oferta de empleo individualmente y calcula su "distancia" a cada centroide para decidir a qué grupo pertenece. Como tenemos datos mixtos, utiliza una métrica combinada:
+*   **Para el Salario y Rating (Numéricas):** Utiliza la **Distancia Euclidiana** clásica. Mide la diferencia numérica directa.
+*   **Para las Herramientas, Beneficios y Atributos (Categóricas/Binarias):** Utiliza la **Distancia de Matching o Hamming**. Básicamente, cuenta cuántos atributos coinciden exactamente. Si la oferta pide `AWS` y el centroide también, la distancia es 0 (están cerca); si no coinciden, la distancia es 1.
+*   **Ponderación (Gamma):** El algoritmo suma ambas distancias. Para evitar que las variables numéricas (que pueden tener rangos muy amplios) aplasten a las categóricas, K-Prototypes utiliza un parámetro llamado $\gamma$ (gamma) que equilibra el peso de ambos mundos.
+*   Cada oferta se asigna al clúster cuyo centroide le resulte matemáticamente más "cercano".
+
+### 3. Fase de Actualización (Recálculo del Centroide)
+Una vez que todas las ofertas han sido asignadas a un grupo provisional, los centroides se han quedado "descentrados". El algoritmo recalcula la posición exacta de cada centroide basándose en las ofertas que acaban de entrar en su grupo:
+*   **Para Salario y Rating:** El nuevo centroide adopta la **media aritmética** exacta de todas las ofertas de su grupo.
+*   **Para las Categorías y Binarios:** El nuevo centroide adopta la **moda (el valor más frecuente)**. Si el 80% de las ofertas asignadas a este grupo piden `excel`, el centroide se actualiza para exigir `excel`.
+
+### 4. Convergencia
+Como los centroides se han movido a una nueva posición (el verdadero centro de sus grupos), las distancias han cambiado. El modelo vuelve al punto 2: recalcula todas las distancias y reasigna las ofertas. 
+Este bucle (Asignar $\rightarrow$ Recalcular Centroide $\rightarrow$ Asignar) se repite continuamente. El entrenamiento termina (converge) en el momento exacto en el que **ninguna oferta de empleo cambia de clúster** de una iteración a otra. Se ha alcanzado la estabilidad matemática.
+
+### 5. Asignación y Exportación
+Una vez entrenado y estabilizado (`.fit_predict()`):
+1. Se extrae la etiqueta final del clúster resultante (`Cluster 0`, `Cluster 1`...) y se asigna como una nueva columna a las filas del **dataset original completo**. De este modo, los salarios y ratings conservan sus valores originales interpretables (en euros o dólares) para el análisis posterior, en lugar de mantener sus versiones escaladas de 0 a 1.
+2. El dataset ya etiquetado se exporta a `data/JOBS_CLUSTERED.csv`.
+3. El "cerebro" del modelo (el objeto entrenado con la posición final de sus centroides) se serializa mediante `joblib` y se guarda en `models/kprototypes_model.pkl`. Esto permite predecir a qué clúster pertenecería una nueva oferta de empleo en el futuro sin tener que repetir todo este proceso computacional.
 
 ## Paso 6: Visualización de Clústeres con Seaborn
 Para facilitar la interpretación de los clústeres generados y entender **por qué el modelo agrupó los datos de esta manera**, se ha implementado la función `generate_visualizations()` que utiliza la librería `seaborn` para crear las siguientes gráficas avanzadas en la carpeta `docs/`:
