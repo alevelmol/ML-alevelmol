@@ -122,7 +122,7 @@ if __name__ == "__main__":
     from train_kprototype import load_and_prepare_data
     
     print("Cargando modelo y datos para análisis profundo...")
-    input_csv = "data/JOBS_COMPLETO_REFINADO.csv"
+    input_csv = "data/JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv"
     model_path = "models/kprototypes_model.pkl"
     clustered_csv = "data/JOBS_CLUSTERED.csv"
     

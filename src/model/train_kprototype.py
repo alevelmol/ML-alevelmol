@@ -176,7 +176,7 @@ def generate_visualizations(df, output_dir="docs"):
     print(f"  -> Visualizaciones avanzadas guardadas en la carpeta '{output_dir}/'")
 
 if __name__ == "__main__":
-    input_csv = "data/JOBS_COMPLETO_REFINADO.csv"
+    input_csv = "data/JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv"
     
     if not os.path.exists(input_csv):
         print(f"Error: No se encuentra el archivo en {input_csv}. Asegúrate de ejecutar desde la raíz.")

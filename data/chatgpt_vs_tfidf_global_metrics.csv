@@ -1,0 +1,2 @@
+rows,tools_compared,total_decisions,tp,tn,fp,fn,global_error_rate,global_accuracy,global_precision,global_recall,global_f1,rows_with_any_error,row_error_rate
+1006,15,15090,2694,10350,1327,719,0.13558648111332008,0.8644135188866799,0.6699825913951754,0.7893348959859361,0.7247780468119451,681,0.6769383697813122
