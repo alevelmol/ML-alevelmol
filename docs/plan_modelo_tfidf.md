@@ -1,35 +1,37 @@
-# Plan de Acción: Modelo TF-IDF y Bolsa de Palabras para Extracción de Herramientas
+# Implementación: Modelo TF-IDF y Bolsa de Palabras para Extracción y Corrección de Herramientas
 
-Este documento detalla el plan para crear un modelo TF-IDF (Term Frequency - Inverse Document Frequency) basado en una Bolsa de Palabras (Bag of Words) con el objetivo de extraer las herramientas tecnológicas requeridas en las descripciones de las ofertas de trabajo de nuestro dataset.
+Este documento detalla el pipeline implementado para crear un modelo TF-IDF (Term Frequency - Inverse Document Frequency) basado en una Bolsa de Palabras (Bag of Words) con el objetivo de extraer las herramientas tecnológicas reales en las descripciones de las ofertas y corregir los errores previos del clasificador LLM (ChatGPT).
 
 ## FASE 1: Preparación y Limpieza de los Datos (Preprocesamiento)
-El texto crudo de las descripciones suele tener ruido que debe ser eliminado antes de alimentar el modelo.
-1. **Carga del Dataset**: Leer el archivo CSV correspondiente utilizando `pandas`.
-2. **Selección de la Columna**: Aislar la columna que contiene el texto de la descripción del trabajo.
-3. **Limpieza del Texto**:
-   - Convertir todo el texto a **minúsculas**.
-   - **Eliminar caracteres especiales**, signos de puntuación y números (dejando excepciones relevantes en nuestro dominio, como "c++" o "c#").
-   - **Tokenización**: Dividir el texto en palabras individuales.
-   - **Eliminación de Stop Words**: Quitar palabras comunes vacías de significado (el, la, de, and, the, of, in...) usando librerías como `nltk` o `spacy`.
+El texto crudo de las descripciones tenía ruido y múltiples variantes para una misma herramienta.
+1. **Carga del Dataset**: Lectura del archivo `JOBS_COMPLETO_REFINADO.csv` y selección dinámica de la columna de descripción identificando cabeceras con posibles espacios.
+2. **Homogeneización y Limpieza**:
+   - Conversión de todo el texto a **minúsculas**.
+   - **Unificación de Variantes**: Se aplicaron reglas de regex para mapear términos comunes (ej. "Amazon Web Services" a "aws", "Power BI" a "powerbi", "Scikit-Learn" a "scikit learn").
+   - **Manejo de Caracteres Especiales**: Limpieza de caracteres no alfanuméricos, conservando explícitamente los símbolos `+` y `#` para no perder `c++` ni `c#`.
+3. **Tokenización Custom**: Creación de un tokenizador propio que permite la extracción de palabras, descartando stop words (español e inglés) y respetando las excepciones antes mencionadas.
 
-## FASE 2: Definición del Enfoque de Extracción
-Dado que TF-IDF extraerá las palabras más *características* de cada oferta, muchas de ellas serán responsabilidades o jerga de negocio (ej. "management", "analysis", "team"), no herramientas. Optaremos por el siguiente enfoque:
-- **Filtrado por Diccionario**: Pre-definiremos una lista de herramientas tecnológicas conocidas (Python, SQL, Tableau, Power BI, AWS, Azure, Excel, Spark, Hadoop, etc.). El modelo TF-IDF se usará para evaluar cuáles de estas herramientas predefinidas son las más relevantes o están presentes en cada oferta.
+## FASE 2: Definición del Enfoque de Extracción Restringido
+Para evitar ruido y falsos positivos, se restringió la bolsa de palabras.
+- **Filtrado por Columnas del CSV**: En lugar de un diccionario abierto, la extracción se limitó **únicamente** a las herramientas tecnológicas que ChatGPT había analizado previamente y que ya contaban con una columna categórica 1/0 en el dataset original (ej: python, excel, hadoop, spark, tableau, azure, sql, etl, snowflake, powerbi, aws, r, gcp, airflow, looker).
 
 ## FASE 3: Construcción del Modelo TF-IDF
-Utilizaremos `scikit-learn` para vectorizar el texto.
+Utilizamos `scikit-learn` para vectorizar el texto.
 1. **Configuración del `TfidfVectorizer`**:
-   - `ngram_range=(1, 2)`: Para capturar palabras sueltas ("python") y bigramas ("power bi", "machine learning").
-   - `max_df`: (Ej. 0.85) Para ignorar términos que aparecen en más del 85% de las ofertas, ya que son demasiado comunes y no aportan valor discriminatorio.
-   - `min_df`: (Ej. 0.01 o 5) Para ignorar términos que aparecen en muy pocas ofertas, reduciendo el ruido o faltas de ortografía.
-   - `vocabulary`: Le pasaremos nuestro diccionario de herramientas predefinido.
-2. **Ajuste y Transformación**: Pasaremos la columna de texto limpio por el vectorizador (`fit_transform`) para crear la matriz TF-IDF. Cada fila representará una oferta de trabajo y cada columna una herramienta de nuestro vocabulario, con su peso asignado.
+   - `ngram_range=(1, 2)`: Para capturar palabras sueltas y bigramas.
+   - `max_df=0.85`: Para ignorar términos excesivamente comunes.
+   - `min_df=5`: Descarte de ruido y menciones extremadamente raras (mínimo 5 ofertas).
+   - `vocabulary`: Nuestro diccionario restringido de herramientas extraído de las presentes en las columnas.
+   - `tokenizer`: Uso del tokenizador regular custom.
+2. **Ajuste y Transformación**: Vectorización del texto limpio para crear la matriz TF-IDF asignando los pesos de cada herramienta verificada a cada oferta.
 
 ## FASE 4: Extracción y Enriquecimiento del Dataset
-1. **Obtener las Herramientas**: Para cada fila (oferta de trabajo), identificaremos aquellas herramientas (columnas) que tengan un peso TF-IDF mayor a `0`.
-2. **Formateo**: Agruparemos estas herramientas extraídas en una lista o en un string separado por comas (ej: `"python, sql, aws"`).
-3. **Guardado**: Crearemos una nueva columna en el DataFrame original (ej: `herramientas_tfidf`) con estos valores y exportaremos el resultado a un nuevo archivo CSV.
+1. **Obtener las Herramientas**: Para cada fila, aquellas herramientas del vocabulario restringido con un peso TF-IDF mayor a `0.0` fueron consideradas como realmente presentes.
+2. **Formateo Base**: Creación de la columna `herramientas_tfidf` separada por comas y exportación al archivo intermedio `JOBS_CON_HERRAMIENTAS_TFIDF.csv`.
 
-## FASE 5: Evaluación y Refinamiento
-1. Revisaremos manualmente una muestra representativa de filas para verificar si las herramientas extraídas son correctas y tienen sentido.
-2. Si detectamos "falsos positivos" o ruido, ajustaremos nuestro vocabulario o las reglas de limpieza y volveremos a ejecutar el pipeline.
+## FASE 5: Evaluación de ChatGPT y Corrección Automática
+En lugar de únicamente refinar manualmente, se automatizó un proceso de auditoría profunda frente a ChatGPT:
+1. **Métricas de Error**: Se automatizó una comparativa de la salida de TF-IDF contra lo reportado en su momento por el LLM en formato binario. Se generaron métricas comprobando una tasa de error global del ~13.56%, y herramientas críticas fallando en más del 20% de las filas (ej. Excel y AWS).
+2. **Corrección de Columnas (Overrides)**: Las columnas donde ChatGPT había fallado en la detección, fueron reescritas y corregidas en el dataset con el patrón binario generado desde el parser determinista TF-IDF.
+3. **Control de Falsos Escenarios**: Se añadió una columna clave denominada `num_herramientas_falladas_chatgpt` para trazar la confiabilidad previa.
+4. **Guardado Final**: Se guardó el resultado robusto en `JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv`. Este fue el Dataframe inyectado posteriormente para entrenar el clústering de K-Prototypes con inputs exactos y libres del sesgo del LLM.
