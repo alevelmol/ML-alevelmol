@@ -15,13 +15,21 @@ import re
 from nltk.corpus import stopwords
 import nltk
 
+# paquetes de visualización avanzada
+from sklearn.manifold import TSNE
+from wordcloud import WordCloud
+import networkx as nx
+import pyLDAvis
+import pyLDAvis.sklearn
+
 # Descargar stopwords en español
 nltk.download('stopwords', quiet=True)
 
-df = pd.read_csv("scrap/data_analyst_jobs_spain_12_12_2025.csv")
+df = pd.read_csv("data/JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv", encoding='utf-8')
+df.columns = df.columns.str.strip()
 
 # Extraer solo las descripciones
-descripciones = df['description'].dropna().astype(str)
+descripciones = df['Description'].dropna().astype(str)
 
 # Obtener stopwords en español
 stop_words = set(stopwords.words('spanish'))
@@ -96,19 +104,49 @@ vectorizer = CountVectorizer(
 # Crear matriz documento-término
 doc_term_matrix = vectorizer.fit_transform(descripciones_limpias)
 
-# Número de tópicos a descubrir
-num_topics = 5
+# Iterar sobre diferentes números de tópicos para encontrar el más coherente
+print("Buscando el número óptimo de tópicos para HERRAMIENTAS (iterando de 2 a 10)...\n")
+mejor_num_topics = 2
+mejor_coherencia = -float('inf')
+mejor_lda_model = None
 
-# Aplicar LDA
-print("Aplicando LDA (Latent Dirichlet Allocation) enfocado en HERRAMIENTAS/TECNOLOGÍAS...\n")
-lda_model = LatentDirichletAllocation(
-    n_components=num_topics,
-    random_state=42,
-    max_iter=20,
-    learning_method='online'
-)
+for n_topics in range(2, 11):
+    lda_temp = LatentDirichletAllocation(
+        n_components=n_topics,
+        random_state=42,
+        max_iter=20,
+        learning_method='online'
+    )
+    lda_temp.fit(doc_term_matrix)
+    
+    # Calcular una pseudo-coherencia basada en la varianza de los pesos de las palabras top
+    # y penalizar la superposición de palabras entre tópicos para asegurar "sentido en el mercado"
+    coherencias = []
+    top_words_sets = []
+    for topic in lda_temp.components_:
+        top_words_idx = topic.argsort()[-10:]
+        coherencias.append(np.std(topic[top_words_idx]))
+        top_words_sets.append(set(top_words_idx))
+    
+    # Penalización por superposición de palabras (queremos tópicos distintos)
+    overlap = 0
+    for i in range(len(top_words_sets)):
+        for j in range(i + 1, len(top_words_sets)):
+            overlap += len(top_words_sets[i].intersection(top_words_sets[j]))
+    
+    avg_coherencia = np.mean(coherencias)
+    score_final = avg_coherencia - (overlap * 0.5) # Ajuste heurístico
+    
+    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Superposición: {overlap})")
+    
+    if score_final > mejor_coherencia:
+        mejor_coherencia = score_final
+        mejor_num_topics = n_topics
+        mejor_lda_model = lda_temp
 
-lda_model.fit(doc_term_matrix)
+num_topics = mejor_num_topics
+lda_model = mejor_lda_model
+print(f"\n=> Seleccionado modelo óptimo con {num_topics} tópicos para HERRAMIENTAS.\n")
 
 # Obtener palabras para cada tópico
 feature_names = np.array(vectorizer.get_feature_names_out())
@@ -143,7 +181,18 @@ ax1.set_xlabel('Tópico')
 ax1.set_ylabel('Distribución Promedio')
 ax1.set_title('Distribución Promedio de Tópicos')
 ax1.set_xticks(range(num_topics))
-ax1.set_xticklabels([f'T{i+1}' for i in range(num_topics)])
+
+# Crear etiquetas con las top 3 palabras para cada tópico de herramientas
+topic_labels_tools = []
+for i, topic in enumerate(lda_model.components_):
+    top_words_idx = topic.argsort()[-3:][::-1]
+    top_words = feature_names[top_words_idx]
+    label = f'T{i+1}\n({", ".join(top_words)})'
+    topic_labels_tools.append(label)
+
+ax1.set_xticklabels(topic_labels_tools, rotation=45, ha='right', fontsize=9)
+# Adjust bottom margin to make room for rotated labels
+plt.subplots_adjust(bottom=0.2)
 
 # Gráfico 2: Heatmap de palabras por tópico
 ax2 = axes[0, 1]
@@ -184,7 +233,7 @@ ax4.set_xticklabels([f'T{i+1}' for i in range(num_topics)])
 ax4.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('lda_analysis.png', dpi=300, bbox_inches='tight')
+plt.savefig('graphs/LDA_model/lda_analysis.png', dpi=300, bbox_inches='tight')
 plt.show()
 
 print("\n" + "=" * 80)
@@ -240,6 +289,96 @@ if len(herramientas_ordenadas_lda) > 0:
     
     print("\nGráfico de herramientas (LDA) guardado como 'herramientas_lda_ranking.png'")
 
+# ============================================================================
+# NUEVAS VISUALIZACIONES: T-SNE, WordCloud, NetworkX y pyLDAvis (Herramientas)
+# ============================================================================
+
+print("\n" + "=" * 80)
+print("GENERANDO VISUALIZACIONES AVANZADAS PARA HERRAMIENTAS...")
+print("=" * 80)
+
+# 1. t-SNE (Mapa de agrupciones 2D)
+print("1. Mapas de Agrupaciones 2D (t-SNE)...")
+tsne_model = TSNE(n_components=2, verbose=0, random_state=42, init='pca')
+tsne_lda = tsne_model.fit_transform(doc_topic_dist)
+dominant_topic = np.argmax(doc_topic_dist, axis=1)
+
+plt.figure(figsize=(12, 8))
+scatter = plt.scatter(tsne_lda[:, 0], tsne_lda[:, 1], c=dominant_topic, cmap='tab10', alpha=0.6, s=15)
+plt.legend(handles=scatter.legend_elements()[0], labels=[f'Tópico {i+1}' for i in range(num_topics)], title="Tópicos", loc="best")
+plt.title('T-SNE: Agrupación de Ofertas de Empleo según Tópicos de Herramientas', fontsize=14, fontweight='bold')
+plt.xlabel('Dimensión 1 (t-SNE)')
+plt.ylabel('Dimensión 2 (t-SNE)')
+plt.savefig('graphs/LDA_model/tsne_herramientas.png', dpi=300, bbox_inches='tight')
+plt.close()
+
+# 2. WordCloud (Nubes de palabras)
+print("2. Generando Nubes de Palabras (WordCloud)...")
+num_filas_wc = (num_topics + 1) // 2
+fig, axes = plt.subplots(num_filas_wc, 2, figsize=(15, 6 * num_filas_wc))
+axes = axes.flatten() if num_topics > 1 else [axes]
+
+for i in range(num_topics):
+    topic_words = dict(zip(feature_names, lda_model.components_[i]))
+    wc = WordCloud(width=800, height=400, background_color='white', colormap='viridis', max_words=50).generate_from_frequencies(topic_words)
+    axes[i].imshow(wc, interpolation='bilinear')
+    axes[i].set_title(f'Tópico {i+1}', fontsize=14, fontweight='bold')
+    axes[i].axis('off')
+
+# Ocultar ejes sobrantes
+for j in range(num_topics, len(axes)):
+    axes[j].axis('off')
+
+plt.tight_layout()
+plt.savefig('graphs/LDA_model/wordcloud_herramientas.png', dpi=300, bbox_inches='tight')
+plt.close()
+
+# 3. Grafo de red (NetworkX)
+print("3. Generando Grafo de Red (NetworkX)...")
+G = nx.Graph()
+for i, topic in enumerate(lda_model.components_):
+    top_words_idx = topic.argsort()[-8:][::-1] # Top 8 palabras por tópico para no saturar
+    topic_node = f"T{i+1}"
+    G.add_node(topic_node, type="topic", size=2000, color='lightcoral')
+    for word_idx in top_words_idx:
+        word = feature_names[word_idx]
+        peso = topic[word_idx]
+        G.add_node(word, type="word", size=800, color='lightblue')
+        G.add_edge(topic_node, word, weight=peso*2) # Multiplicar peso para aristas más gruesas
+
+plt.figure(figsize=(14, 10))
+pos = nx.spring_layout(G, k=0.4, seed=42)
+
+# Colores y tamaños según tipo de nodo
+node_colors = [data['color'] for _, data in G.nodes(data=True)]
+node_sizes = [data['size'] for _, data in G.nodes(data=True)]
+
+# Dibujar nodos
+nx.draw_networkx_nodes(G, pos, node_color=node_colors, node_size=node_sizes, edgecolors='black')
+
+# Aristas con grosor según peso
+edges = G.edges(data=True)
+edge_weights = [data['weight'] for u, v, data in edges]
+nx.draw_networkx_edges(G, pos, width=edge_weights, alpha=0.5, edge_color='gray')
+
+# Etiquetas
+nx.draw_networkx_labels(G, pos, font_size=10, font_weight='bold')
+
+plt.title('Red de Tópicos y Herramientas (NetworkX)', fontsize=16, fontweight='bold')
+plt.axis('off')
+plt.savefig('graphs/LDA_model/network_herramientas.png', dpi=300, bbox_inches='tight')
+plt.close()
+
+# 4. pyLDAvis (Mapa Interactivo)
+print("4. Generando Mapa Interactivo (pyLDAvis)...")
+try:
+    panel = pyLDAvis.sklearn.prepare(lda_model, doc_term_matrix, vectorizer, mds='tsne')
+    pyLDAvis.save_html(panel, 'graphs/LDA_model/pyldavis_herramientas.html')
+    print("   -> Mapa interactivo guardado como 'graphs/LDA_model/pyldavis_herramientas.html'")
+except Exception as e:
+    print(f"   -> Advertencia: No se pudo generar pyLDAvis. Error: {str(e)}")
+
+print("\nTodas las visualizaciones gráficas de herramientas han sido completadas.")
 print("\n" + "=" * 80)
 
 
@@ -334,19 +473,46 @@ vectorizer_beneficios = CountVectorizer(
 # Crear matriz documento-término para beneficios
 doc_term_matrix_beneficios = vectorizer_beneficios.fit_transform(descripciones)
 
-# Número de tópicos de beneficios
-num_topics_beneficios = 4
+# Iterar sobre diferentes números de tópicos para encontrar el más coherente
+print("Buscando el número óptimo de tópicos para BENEFICIOS (iterando de 2 a 8)...\n")
+mejor_num_topics_ben = 2
+mejor_coherencia_ben = -float('inf')
+mejor_lda_beneficios = None
 
-# Aplicar LDA para beneficios
-print(f"Aplicando LDA (Latent Dirichlet Allocation) para beneficios...\n")
-lda_beneficios = LatentDirichletAllocation(
-    n_components=num_topics_beneficios,
-    random_state=42,
-    max_iter=20,
-    learning_method='online'
-)
+for n_topics in range(2, 9):
+    lda_temp = LatentDirichletAllocation(
+        n_components=n_topics,
+        random_state=42,
+        max_iter=20,
+        learning_method='online'
+    )
+    lda_temp.fit(doc_term_matrix_beneficios)
+    
+    coherencias = []
+    top_words_sets = []
+    for topic in lda_temp.components_:
+        top_words_idx = topic.argsort()[-10:]
+        coherencias.append(np.std(topic[top_words_idx]))
+        top_words_sets.append(set(top_words_idx))
+    
+    overlap = 0
+    for i in range(len(top_words_sets)):
+        for j in range(i + 1, len(top_words_sets)):
+            overlap += len(top_words_sets[i].intersection(top_words_sets[j]))
+            
+    avg_coherencia = np.mean(coherencias)
+    score_final = avg_coherencia - (overlap * 0.5)
+    
+    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Superposición: {overlap})")
+    
+    if score_final > mejor_coherencia_ben:
+        mejor_coherencia_ben = score_final
+        mejor_num_topics_ben = n_topics
+        mejor_lda_beneficios = lda_temp
 
-lda_beneficios.fit(doc_term_matrix_beneficios)
+num_topics_beneficios = mejor_num_topics_ben
+lda_beneficios = mejor_lda_beneficios
+print(f"\n=> Seleccionado modelo óptimo con {num_topics_beneficios} tópicos para BENEFICIOS.\n")
 
 # Obtener palabras para cada tópico de beneficios
 feature_names_beneficios = np.array(vectorizer_beneficios.get_feature_names_out())
@@ -392,18 +558,23 @@ fig.suptitle('Análisis LDA de Beneficios Laborales', fontsize=16, fontweight='b
 # Gráfico 1: Distribución promedio de tópicos de beneficios
 ax1 = axes[0, 0]
 avg_topic_dist_ben = doc_topic_dist_beneficios.mean(axis=0)
-labels_beneficios = [
-    'Tiempo Libre &\nFlexibilidad',
-    'Salud &\nBienestar',
-    'Desarrollo\nProfesional',
-    'Compensación\nEconómica'
-]
-colors_beneficios = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#FFA07A']
+colors_beneficios = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#FFA07A', '#9B59B6', '#3498DB', '#F1C40F', '#E74C3C'][:num_topics_beneficios]
 ax1.bar(range(num_topics_beneficios), avg_topic_dist_ben, color=colors_beneficios)
 ax1.set_ylabel('Distribución Promedio', fontsize=11, fontweight='bold')
 ax1.set_title('Distribución de Tópicos de Beneficios')
 ax1.set_xticks(range(num_topics_beneficios))
-ax1.set_xticklabels([f'T{i+1}' for i in range(num_topics_beneficios)])
+
+# Crear etiquetas con las top 3 palabras para cada tópico de beneficios
+topic_labels_benefits = []
+for i, topic in enumerate(lda_beneficios.components_):
+    top_words_idx = topic.argsort()[-3:][::-1]
+    top_words = feature_names_beneficios[top_words_idx]
+    label = f'T{i+1}\n({", ".join(top_words)})'
+    topic_labels_benefits.append(label)
+
+ax1.set_xticklabels(topic_labels_benefits, rotation=45, ha='right', fontsize=9)
+# Adjust bottom margin to make room for rotated labels
+plt.subplots_adjust(bottom=0.2)
 
 # Gráfico 2: Heatmap de beneficios por tópico
 ax2 = axes[0, 1]
@@ -470,5 +641,56 @@ if len(beneficios_ordenados_lda) > 0:
     plt.show()
     
     print("\nGráfico de beneficios (LDA) guardado como 'beneficios_lda_ranking.png'")
+
+# ============================================================================
+# NUEVAS VISUALIZACIONES: T-SNE, WordCloud, NetworkX y pyLDAvis (Beneficios)
+# ============================================================================
+
+print("\n" + "=" * 80)
+print("GENERANDO VISUALIZACIONES AVANZADAS PARA BENEFICIOS...")
+print("=" * 80)
+
+# 1. t-SNE
+print("1. Mapas de Agrupaciones 2D (t-SNE)...")
+tsne_ben = tsne_model.fit_transform(doc_topic_dist_beneficios)
+dominant_topic_ben = np.argmax(doc_topic_dist_beneficios, axis=1)
+
+plt.figure(figsize=(12, 8))
+scatter_ben = plt.scatter(tsne_ben[:, 0], tsne_ben[:, 1], c=dominant_topic_ben, cmap='tab10', alpha=0.6, s=15)
+plt.legend(handles=scatter_ben.legend_elements()[0], labels=[f'Tópico {i+1}' for i in range(num_topics_beneficios)], title="Tópicos", loc="best")
+plt.title('T-SNE: Agrupación de Ofertas de Empleo según Tópicos de Beneficios', fontsize=14, fontweight='bold')
+plt.xlabel('Dimensión 1 (t-SNE)')
+plt.ylabel('Dimensión 2 (t-SNE)')
+plt.savefig('tsne_beneficios.png', dpi=300, bbox_inches='tight')
+plt.close()
+
+# 2. WordCloud
+print("2. Generando Nubes de Palabras (WordCloud)...")
+num_filas_wc_ben = (num_topics_beneficios + 1) // 2
+fig, axes = plt.subplots(num_filas_wc_ben, 2, figsize=(15, 6 * num_filas_wc_ben))
+axes = axes.flatten() if num_topics_beneficios > 1 else [axes]
+
+for i in range(num_topics_beneficios):
+    topic_words = dict(zip(feature_names_beneficios, lda_beneficios.components_[i]))
+    wc = WordCloud(width=800, height=400, background_color='white', colormap='magma', max_words=50).generate_from_frequencies(topic_words)
+    axes[i].imshow(wc, interpolation='bilinear')
+    axes[i].set_title(f'Tópico {i+1}', fontsize=14, fontweight='bold')
+    axes[i].axis('off')
+
+for j in range(num_topics_beneficios, len(axes)):
+    axes[j].axis('off')
+
+plt.tight_layout()
+plt.savefig('wordcloud_beneficios.png', dpi=300, bbox_inches='tight')
+plt.close()
+
+# 3. pyLDAvis
+print("3. Generando Mapa Interactivo (pyLDAvis)...")
+try:
+    panel_ben = pyLDAvis.sklearn.prepare(lda_beneficios, doc_term_matrix_beneficios, vectorizer_beneficios, mds='tsne')
+    pyLDAvis.save_html(panel_ben, 'pyldavis_beneficios.html')
+    print("   -> Mapa interactivo guardado como 'pyldavis_beneficios.html'")
+except Exception as e:
+    print(f"   -> Advertencia: No se pudo generar pyLDAvis para Beneficios. Error: {str(e)}")
 
 print("\n" + "=" * 80)
