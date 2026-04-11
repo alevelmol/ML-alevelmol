@@ -85,24 +85,30 @@ def limpiar_texto(texto):
     texto = re.sub(r'[^a-záéíóúñ\s]', '', texto)
     return texto
 
-# Limpiar descripciones
+# Limpiar descripciones (para análisis de beneficios que usan palabras comunes)
 descripciones_limpias = descripciones.apply(limpiar_texto)
+
+# Para herramientas técnicas usamos solo lowercase sin limpiar caracteres especiales,
+# ya que herramientas como c#, c++, docker-compose o scikit-learn los necesitan.
+descripciones_para_tools = descripciones.str.lower()
 
 # Crear vectorizador enfocado en herramientas técnicas
 def custom_tokenizer(text):
-    words = re.findall(r'\b\w+(?:-\w+)*\b', text)
+    # Patrón que captura términos con caracteres especiales propios de nombres técnicos
+    # (c#, c++, docker-compose, scikit-learn, gitlab-ci, etc.)
+    words = re.findall(r'[a-zA-Z][a-zA-Z0-9#\+\-\.]*', text)
     return [w.lower() for w in words if w.lower() in herramientas_tech]
 
 vectorizer = CountVectorizer(
     max_features=100,
     stop_words=list(stop_words),
-    min_df=1,
+    min_df=2,  # min_df=1 incluía términos de un solo documento (ruido)
     max_df=0.9,
     tokenizer=custom_tokenizer
 )
 
-# Crear matriz documento-término
-doc_term_matrix = vectorizer.fit_transform(descripciones_limpias)
+# Crear matriz documento-término usando texto con caracteres especiales preservados
+doc_term_matrix = vectorizer.fit_transform(descripciones_para_tools)
 
 # Iterar sobre diferentes números de tópicos para encontrar el más coherente
 print("Buscando el número óptimo de tópicos para HERRAMIENTAS (iterando de 2 a 10)...\n")
@@ -114,11 +120,11 @@ for n_topics in range(2, 11):
     lda_temp = LatentDirichletAllocation(
         n_components=n_topics,
         random_state=42,
-        max_iter=20,
+        max_iter=50,  # aumentado de 20 para garantizar convergencia, especialmente con más tópicos
         learning_method='online'
     )
     lda_temp.fit(doc_term_matrix)
-    
+
     # Calcular una pseudo-coherencia basada en la varianza de los pesos de las palabras top
     # y penalizar la superposición de palabras entre tópicos para asegurar "sentido en el mercado"
     coherencias = []
@@ -127,17 +133,22 @@ for n_topics in range(2, 11):
         top_words_idx = topic.argsort()[-10:]
         coherencias.append(np.std(topic[top_words_idx]))
         top_words_sets.append(set(top_words_idx))
-    
-    # Penalización por superposición de palabras (queremos tópicos distintos)
+
+    # Penalización por superposición normalizada por número de pares.
+    # Con la penalización absoluta anterior (overlap * 0.5), añadir más tópicos
+    # acumulaba más pares y penalizaba artificialmente, sesgando la selección a 2 tópicos.
     overlap = 0
     for i in range(len(top_words_sets)):
         for j in range(i + 1, len(top_words_sets)):
             overlap += len(top_words_sets[i].intersection(top_words_sets[j]))
-    
+
+    n_pairs = max(n_topics * (n_topics - 1) / 2, 1)
+    avg_overlap_per_par = overlap / n_pairs  # overlap promedio por par de tópicos
+
     avg_coherencia = np.mean(coherencias)
-    score_final = avg_coherencia - (overlap * 0.5) # Ajuste heurístico
-    
-    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Superposición: {overlap})")
+    score_final = avg_coherencia - (avg_overlap_per_par * 0.5)  # penalización justa e independiente del nº de tópicos
+
+    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Overlap/par: {avg_overlap_per_par:.2f})")
     
     if score_final > mejor_coherencia:
         mejor_coherencia = score_final
@@ -335,44 +346,154 @@ plt.close()
 
 # 3. Grafo de red (NetworkX)
 print("3. Generando Grafo de Red (NetworkX)...")
+
+# Paleta de colores para los tópicos
+TOPIC_PALETTE = [
+    '#E74C3C', '#3498DB', '#2ECC71', '#9B59B6',
+    '#F39C12', '#1ABC9C', '#E91E63', '#FF5722', '#607D8B', '#795548'
+]
+TOP_N_WORDS = 7  # palabras por tópico para no saturar
+
 G = nx.Graph()
+topic_nodes = []
+word_nodes_set = set()
+
 for i, topic in enumerate(lda_model.components_):
-    top_words_idx = topic.argsort()[-8:][::-1] # Top 8 palabras por tópico para no saturar
-    topic_node = f"T{i+1}"
-    G.add_node(topic_node, type="topic", size=2000, color='lightcoral')
+    top_words_idx = topic.argsort()[-TOP_N_WORDS:][::-1]
+    topic_node = f"Tópico {i+1}"
+    topic_color = TOPIC_PALETTE[i % len(TOPIC_PALETTE)]
+    G.add_node(topic_node, tipo="topic", color=topic_color, topic_idx=i)
+    topic_nodes.append(topic_node)
+
     for word_idx in top_words_idx:
         word = feature_names[word_idx]
         peso = topic[word_idx]
-        G.add_node(word, type="word", size=800, color='lightblue')
-        G.add_edge(topic_node, word, weight=peso*2) # Multiplicar peso para aristas más gruesas
+        word_nodes_set.add(word)
+        if not G.has_node(word):
+            G.add_node(word, tipo="word")
+        G.add_edge(topic_node, word, weight=peso, topic_color=topic_color, topic_idx=i)
 
-plt.figure(figsize=(14, 10))
-pos = nx.spring_layout(G, k=0.4, seed=42)
+# Calcular importancia de cada palabra (suma de pesos de sus aristas)
+word_importance = {}
+for word in word_nodes_set:
+    total = sum(data['weight'] for _, _, data in G.edges(word, data=True))
+    word_importance[word] = total
 
-# Colores y tamaños según tipo de nodo
-node_colors = [data['color'] for _, data in G.nodes(data=True)]
-node_sizes = [data['size'] for _, data in G.nodes(data=True)]
+# Posicionamiento: tópicos en círculo exterior, herramientas agrupadas alrededor de su tópico dominante
+import math
 
-# Dibujar nodos
-nx.draw_networkx_nodes(G, pos, node_color=node_colors, node_size=node_sizes, edgecolors='black')
+# Centro y radio del círculo de tópicos
+radius_topics = 2.5
+pos = {}
 
-# Aristas con grosor según peso
-edges = G.edges(data=True)
-edge_weights = [data['weight'] for u, v, data in edges]
-nx.draw_networkx_edges(G, pos, width=edge_weights, alpha=0.5, edge_color='gray')
+angle_step = 2 * math.pi / num_topics
+for i, t_node in enumerate(topic_nodes):
+    angle = i * angle_step - math.pi / 2
+    pos[t_node] = np.array([radius_topics * math.cos(angle), radius_topics * math.sin(angle)])
 
-# Etiquetas
-nx.draw_networkx_labels(G, pos, font_size=10, font_weight='bold')
+# Posicionar cada herramienta cerca de su tópico dominante con dispersión
+radius_words = 1.2
+np.random.seed(42)
+word_to_dominant_topic = {}
+for word in word_nodes_set:
+    edges_w = [(data['topic_idx'], data['weight']) for _, _, data in G.edges(word, data=True) if 'topic_idx' in data]
+    dominant_idx = max(edges_w, key=lambda x: x[1])[0]
+    word_to_dominant_topic[word] = dominant_idx
 
-plt.title('Red de Tópicos y Herramientas (NetworkX)', fontsize=16, fontweight='bold')
-plt.axis('off')
-plt.savefig('graphs/LDA_model/network_herramientas.png', dpi=300, bbox_inches='tight')
+# Agrupar palabras por tópico dominante y distribuirlas en abanico
+from collections import defaultdict
+topic_word_groups = defaultdict(list)
+for word, t_idx in word_to_dominant_topic.items():
+    topic_word_groups[t_idx].append(word)
+
+for t_idx, words_in_group in topic_word_groups.items():
+    t_node = topic_nodes[t_idx]
+    t_angle = t_idx * angle_step - math.pi / 2
+    fan_spread = math.pi * 0.5
+    n = len(words_in_group)
+    for j, word in enumerate(words_in_group):
+        if n == 1:
+            w_angle = t_angle
+        else:
+            w_angle = t_angle - fan_spread / 2 + j * fan_spread / (n - 1)
+        r = radius_words + np.random.uniform(-0.15, 0.15)
+        t_pos = pos[t_node]
+        pos[word] = t_pos + np.array([r * math.cos(w_angle), r * math.sin(w_angle)])
+
+# --- Figura ---
+fig, ax = plt.subplots(figsize=(18, 14))
+fig.patch.set_facecolor('#0F1117')
+ax.set_facecolor('#0F1117')
+
+# Dibujar aristas con color del tópico y grosor según peso
+all_edges = list(G.edges(data=True))
+max_weight = max(d['weight'] for _, _, d in all_edges) if all_edges else 1
+
+for u, v, data in all_edges:
+    if 'topic_color' not in data:
+        continue
+    x0, y0 = pos[u]
+    x1, y1 = pos[v]
+    norm_w = data['weight'] / max_weight
+    lw = 0.8 + norm_w * 4.0
+    alpha = 0.25 + norm_w * 0.55
+    ax.plot([x0, x1], [y0, y1], color=data['topic_color'], linewidth=lw, alpha=alpha, zorder=1)
+
+# Dibujar nodos de herramientas
+word_list = list(word_nodes_set)
+max_importance = max(word_importance.values()) if word_importance else 1
+for word in word_list:
+    x, y = pos[word]
+    norm_imp = word_importance[word] / max_importance
+    size = 120 + norm_imp * 350
+    dominant_t = word_to_dominant_topic[word]
+    color = TOPIC_PALETTE[dominant_t % len(TOPIC_PALETTE)]
+    ax.scatter(x, y, s=size, c=color, alpha=0.85, edgecolors='white', linewidths=0.6, zorder=3)
+    ax.text(x, y - 0.18, word, ha='center', va='top', fontsize=7.5, color='white',
+            fontweight='bold', zorder=4,
+            bbox=dict(boxstyle='round,pad=0.15', facecolor='#0F1117', alpha=0.5, linewidth=0))
+
+# Dibujar nodos de tópicos (encima de todo)
+for i, t_node in enumerate(topic_nodes):
+    x, y = pos[t_node]
+    color = TOPIC_PALETTE[i % len(TOPIC_PALETTE)]
+    ax.scatter(x, y, s=1800, c=color, edgecolors='white', linewidths=2.0, zorder=5)
+    ax.text(x, y, t_node, ha='center', va='center', fontsize=9, color='white',
+            fontweight='bold', zorder=6)
+    # Anotar las top 3 palabras del tópico como subtítulo
+    top3_idx = lda_model.components_[i].argsort()[-3:][::-1]
+    top3_str = ', '.join(feature_names[top3_idx])
+    ax.text(x, y - 0.38, f'({top3_str})', ha='center', va='top', fontsize=6.5,
+            color=color, style='italic', zorder=6)
+
+# Leyenda de tópicos
+legend_handles = [
+    plt.scatter([], [], s=200, c=TOPIC_PALETTE[i % len(TOPIC_PALETTE)],
+                edgecolors='white', linewidths=1, label=f'Tópico {i+1}')
+    for i in range(num_topics)
+]
+legend = ax.legend(
+    handles=legend_handles, title='Tópicos LDA',
+    loc='lower left', framealpha=0.2, facecolor='#1a1d27',
+    edgecolor='white', labelcolor='white', fontsize=9, title_fontsize=10
+)
+legend.get_title().set_color('white')
+
+ax.set_title('Red de Tópicos y Herramientas Tecnológicas', fontsize=18,
+             fontweight='bold', color='white', pad=20)
+ax.axis('off')
+plt.tight_layout()
+plt.savefig('graphs/LDA_model/network_herramientas.png', dpi=300, bbox_inches='tight',
+            facecolor=fig.get_facecolor())
 plt.close()
 
 # 4. pyLDAvis (Mapa Interactivo)
 print("4. Generando Mapa Interactivo (pyLDAvis)...")
 try:
-    panel = pyLDAvis.sklearn.prepare(lda_model, doc_term_matrix, vectorizer, mds='tsne')
+    # pyLDAvis llama internamente a get_feature_names(), eliminado en sklearn moderno.
+    # Se añade el alias para mantener compatibilidad sin modificar la librería.
+    vectorizer.get_feature_names = vectorizer.get_feature_names_out
+    panel = pyLDAvis.sklearn.prepare(lda_model, doc_term_matrix, vectorizer, mds='mmds')
     pyLDAvis.save_html(panel, 'graphs/LDA_model/pyldavis_herramientas.html')
     print("   -> Mapa interactivo guardado como 'graphs/LDA_model/pyldavis_herramientas.html'")
 except Exception as e:
@@ -458,14 +579,15 @@ beneficios_dict = {
 
 # Función para limpiar y tokenizar beneficios
 def custom_tokenizer_beneficios(text):
-    words = re.findall(r'\b\w+(?:\s+\w+)*\b', text.lower())
+    # Mismo patrón corregido: preservar caracteres especiales relevantes
+    words = re.findall(r'[a-zA-Z][a-zA-Z0-9#\+\-\.]*(?:\s+[a-zA-Z][a-zA-Z0-9\-\.]*)*', text.lower())
     return [w.lower() for w in words if w.lower() in beneficios_dict]
 
 # Crear vectorizador para beneficios con LDA
 vectorizer_beneficios = CountVectorizer(
     max_features=50,
     stop_words=list(stop_words),
-    min_df=1,
+    min_df=2,  # min_df=1 incluía términos de un solo documento (ruido)
     max_df=0.9,
     tokenizer=custom_tokenizer_beneficios
 )
@@ -483,27 +605,31 @@ for n_topics in range(2, 9):
     lda_temp = LatentDirichletAllocation(
         n_components=n_topics,
         random_state=42,
-        max_iter=20,
+        max_iter=50,  # aumentado de 20 para garantizar convergencia
         learning_method='online'
     )
     lda_temp.fit(doc_term_matrix_beneficios)
-    
+
     coherencias = []
     top_words_sets = []
     for topic in lda_temp.components_:
         top_words_idx = topic.argsort()[-10:]
         coherencias.append(np.std(topic[top_words_idx]))
         top_words_sets.append(set(top_words_idx))
-    
+
     overlap = 0
     for i in range(len(top_words_sets)):
         for j in range(i + 1, len(top_words_sets)):
             overlap += len(top_words_sets[i].intersection(top_words_sets[j]))
-            
+
+    # Penalización normalizada por número de pares (corrige sesgo hacia menos tópicos)
+    n_pairs = max(n_topics * (n_topics - 1) / 2, 1)
+    avg_overlap_per_par = overlap / n_pairs
+
     avg_coherencia = np.mean(coherencias)
-    score_final = avg_coherencia - (overlap * 0.5)
-    
-    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Superposición: {overlap})")
+    score_final = avg_coherencia - (avg_overlap_per_par * 0.5)
+
+    print(f"Probando con {n_topics} tópicos -> Score: {score_final:.4f} (Coherencia: {avg_coherencia:.4f}, Overlap/par: {avg_overlap_per_par:.2f})")
     
     if score_final > mejor_coherencia_ben:
         mejor_coherencia_ben = score_final
@@ -687,7 +813,9 @@ plt.close()
 # 3. pyLDAvis
 print("3. Generando Mapa Interactivo (pyLDAvis)...")
 try:
-    panel_ben = pyLDAvis.sklearn.prepare(lda_beneficios, doc_term_matrix_beneficios, vectorizer_beneficios, mds='tsne')
+    # Mismo alias de compatibilidad que en el bloque de herramientas
+    vectorizer_beneficios.get_feature_names = vectorizer_beneficios.get_feature_names_out
+    panel_ben = pyLDAvis.sklearn.prepare(lda_beneficios, doc_term_matrix_beneficios, vectorizer_beneficios, mds='mmds')
     pyLDAvis.save_html(panel_ben, 'pyldavis_beneficios.html')
     print("   -> Mapa interactivo guardado como 'pyldavis_beneficios.html'")
 except Exception as e:
