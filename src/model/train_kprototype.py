@@ -7,6 +7,26 @@ import os
 import joblib
 
 def load_and_prepare_data(filepath):
+    """Carga el dataset refinado y lo prepara para el entrenamiento K-Prototypes.
+
+    Lee el CSV con el dataset procesado, selecciona las columnas numéricas,
+    categóricas base, herramientas tecnológicas y beneficios laborales. Convierte
+    las variables binarias de herramientas y beneficios a tipo string para que
+    K-Prototypes las trate como categóricas (distancia Hamming) en lugar de
+    numéricas (distancia euclídea).
+
+    Args:
+        filepath: Ruta al CSV con el dataset refinado, que debe contener columnas
+                  como 'scaled_salary', 'scaled_rating', 'Nivel', 'Sector (GPT)',
+                  las columnas de herramientas y las de beneficios.
+
+    Returns:
+        Tupla (df, df_model, cat_indices) donde:
+          - df es el DataFrame completo original con todas las columnas,
+          - df_model es el subconjunto de columnas usado para el clustering,
+          - cat_indices es la lista de índices de columnas categóricas dentro
+            de df_model, requerida por la API de KPrototypes.
+    """
     print(f"Cargando datos desde: {filepath}")
     df = pd.read_csv(filepath)
 
@@ -57,6 +77,22 @@ def load_and_prepare_data(filepath):
     return df, df_model, cat_indices
 
 def find_optimal_k(df_model, cat_indices, max_k=10):
+    """Calcula el coste del modelo para distintos valores de K usando el método del codo.
+
+    Entrena un modelo K-Prototypes para cada K en el rango [2, max_k] y registra
+    el coste (inercia) de cada uno. Genera un gráfico del codo guardado en
+    'docs/codo_kprototypes.png' para ayudar a seleccionar visualmente el K óptimo.
+
+    Args:
+        df_model: DataFrame preparado por load_and_prepare_data() con las columnas
+                  exactas que usará el modelo.
+        cat_indices: Lista de índices enteros de las columnas categóricas dentro
+                     de df_model.
+        max_k: Número máximo de clústeres a evaluar. Por defecto 10.
+
+    Returns:
+        None. El gráfico del codo se guarda en 'docs/codo_kprototypes.png'.
+    """
     print("\nCalculando el coste para diferentes valores de K (Metodo del Codo)...")
     costs = []
     K = range(2, max_k + 1)
@@ -80,6 +116,25 @@ def find_optimal_k(df_model, cat_indices, max_k=10):
     print("  -> Grafico del codo guardado en 'docs/codo_kprototypes.png'")
 
 def train_model(df_model, cat_indices, k=4):
+    """Entrena el modelo K-Prototypes final con el número de clústeres especificado.
+
+    Usa inicialización 'Cao' (heurística para datos mixtos) con 5 reinicializaciones
+    para evitar mínimos locales. Es el modelo definitivo que se persistirá en disco
+    para análisis posteriores y para asignar clústeres a nuevas ofertas.
+
+    Args:
+        df_model: DataFrame preparado por load_and_prepare_data() con las columnas
+                  exactas que usará el modelo (numéricas + categóricas).
+        cat_indices: Lista de índices enteros de las columnas categóricas, tal como
+                     devuelve load_and_prepare_data().
+        k: Número de clústeres. Debe elegirse a partir del gráfico del codo
+           generado por find_optimal_k(). Por defecto 4.
+
+    Returns:
+        Tupla (kproto, clusters) donde kproto es el objeto KPrototypes entrenado
+        y clusters es el array de enteros con la asignación de clúster de cada
+        oferta de empleo.
+    """
     print(f"\nEntrenando modelo K-Prototypes final con K={k}...")
     matrix = df_model.to_numpy()
     kproto = KPrototypes(n_clusters=k, init='Cao', n_init=5, verbose=1, random_state=42, n_jobs=-1)
@@ -88,6 +143,23 @@ def train_model(df_model, cat_indices, k=4):
     return kproto, clusters
 
 def generate_visualizations(df, output_dir="docs"):
+    """Genera el conjunto completo de visualizaciones analíticas de los clústeres.
+
+    Produce gráficos de distribución de tamaño de clústeres, boxplots de salario
+    y rating, heatmaps de adopción de herramientas por categoría (lenguajes, BI,
+    cloud, ingeniería, ML, BBDD), heatmap combinado herramientas+beneficios, y
+    un scatterplot salario vs. rating coloreado por clúster. Todos los archivos
+    se guardan en output_dir.
+
+    Args:
+        df: DataFrame con la columna 'Cluster' asignada tras el entrenamiento,
+            así como las columnas de herramientas, beneficios, salario y rating.
+        output_dir: Directorio de salida para los archivos .png generados.
+                    Se crea automáticamente si no existe. Por defecto 'docs'.
+
+    Returns:
+        None. Las imágenes se guardan en disco en output_dir.
+    """
     print("\nGenerando visualizaciones analiticas con Seaborn...")
     os.makedirs(output_dir, exist_ok=True)
 
@@ -252,6 +324,14 @@ if __name__ == "__main__":
         generate_visualizations(df_original)
 
         # 6. Guardar el modelo para analisis posterior
+        # Nota: el MinMaxScaler se genera y persiste durante el refinado del dataset
+        # (kprototype_model.py -> refine_dataset -> scale_numeric_features).
+        # Ejecuta kprototype_model.py para generar 'models/feature_scalers.pkl'.
         os.makedirs('models', exist_ok=True)
         joblib.dump(model, 'models/kprototypes_model.pkl')
         print("Modelo guardado en 'models/kprototypes_model.pkl'")
+
+        # Guardar pipeline completo con scaler para nuevas predicciones
+        pipeline = {'model': model, 'n_clusters': k_optimo}
+        joblib.dump(pipeline, 'models/kprototypes_pipeline.pkl')
+        print("Pipeline completo guardado en 'models/kprototypes_pipeline.pkl'")
