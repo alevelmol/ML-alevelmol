@@ -3,11 +3,19 @@
 Este documento registra las decisiones y pasos de código implementados en la primera versión del modelo (`src/model/train_kprototype.py`).
 
 ## Paso 1: Carga y Selección de Datos
-El modelo comienza leyendo el dataset `data/JOBS_COMPLETO_REFINADO.csv`. Inmediatamente después, selecciona únicamente el subconjunto de variables definido en la fase de preparación para evitar la maldición de la dimensionalidad:
+El modelo lee el dataset enriquecido `data/JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv`, generado por el pipeline TF-IDF expandido. Selecciona el subconjunto de variables para evitar la maldición de la dimensionalidad:
 - **Numéricas (2)**: `scaled_salary`, `scaled_rating`
 - **Categóricas Base (5)**: `Nivel`, `Sector (GPT)`, `Company Age (GPT)`, `Size (GPT)`, `Remoto`
-- **Herramientas (15)**: `python`, `excel`, `hadoop`, `spark`, `tableau`, `azure`, `sql`, `etl`, `snowflake`, `powerbi`, `aws`, `r`, `gcp`, `airflow`, `looker`
+- **Herramientas (50)**, organizadas por categoría:
+  - *Lenguajes*: `python`, `r`, `sql`, `scala`, `java`, `javascript`, `html`, `vba`
+  - *BI / Visualización*: `tableau`, `powerbi`, `looker`, `excel`, `qlik`, `mode`, `powerpoint`
+  - *Cloud / DW*: `aws`, `azure`, `gcp`, `snowflake`, `redshift`, `bigquery`, `databricks`
+  - *Ingeniería de datos*: `spark`, `hadoop`, `kafka`, `airflow`, `dbt`, `etl`, `git`, `docker`, `kubernetes`, `linux`, `api`, `hive`
+  - *ML / Ciencia de datos*: `pandas`, `numpy`, `scikit learn`, `tensorflow`, `pytorch`, `matplotlib`, `seaborn`, `plotly`, `spss`, `sas`
+  - *Bases de datos y entornos*: `mysql`, `postgresql`, `mongodb`, `oracle`, `json`, `jupyter`
 - **Beneficios (10)**: `formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`
+
+El script incluye un filtro defensivo que omite automáticamente cualquier columna listada que no esté presente en el CSV, por lo que es robusto a cambios futuros en el dataset.
 
 ## Paso 2: Tratamiento de Binarios (0/1)
 Para evitar que el algoritmo K-Prototypes procese las habilidades y beneficios (que contienen valores enteros `0` y `1`) como números continuos y estropee el cálculo de distancias euclidianas, se realiza una conversión explícita en el código:
@@ -97,24 +105,37 @@ Un `boxplot` (diagrama de caja) para observar la mediana, cuartiles y *outliers*
 Un diagrama de caja idéntico al anterior, pero evaluando el prestigio medio (Rating) de las empresas de cada clúster.
 * **Cómo leer esta gráfica:** Busca diferencias en la mediana. Si el Clúster 1 tiene una caja que oscila entre 4.0 y 4.8, y el Clúster 2 oscila entre 2.5 y 3.2, has descubierto un nicho de empresas "muy valoradas" frente a otro de empresas "poco valoradas".
 
-### 4. Heatmap de Herramientas (`cluster_tools_heatmap.png`)
-Un mapa de calor completo con las 15 herramientas tecnológicas. Muestra el porcentaje exacto de ofertas dentro de cada clúster que exigen cada herramienta.
-* **Cómo leer esta gráfica:** Cada celda muestra un porcentaje (ej. `85` significa que el 85% de las ofertas de ese clúster exigen esa herramienta). Los colores más oscuros indican mayor frecuencia. 
-  - **Ejemplo práctico para el TFG:** Si el Clúster 0 tiene colores oscuros en `python`, `sql`, `aws` y `snowflake`, lo puedes bautizar como el arquetipo **"Modern Data Engineer"**. Si el Clúster 1 está oscuro en `excel` y `powerbi` pero claro en el resto, es el arquetipo **"Analista de Negocio Tradicional"**.
+### 4–9. Heatmaps por Categoría de Herramienta
+Con 50 herramientas, un único heatmap sería ilegible. Se generan **6 heatmaps temáticos independientes**, cada uno con su paleta de color propia para facilitar la lectura:
 
-### 5. Perfil Holístico - Heatmap Combinado (`cluster_combined_heatmap.png`)
-Combina las herramientas tecnológicas con los 10 beneficios sociales (seguro, teletrabajo, comedor...). Define la cultura completa de la empresa.
-* **Cómo leer esta gráfica:** Igual que el anterior, pero te permite cruzar conceptos. 
-  - **Ejemplo práctico:** Puedes descubrir que las empresas que piden tecnologías Cloud de vanguardia (`gcp`, `aws`) suelen tener porcentajes altísimos de `teletrabajo` y `seguro_medico`, mientras que los clústeres enfocados en ERPs tradicionales o `excel` suelen exigir más presencialidad (menos teletrabajo) pero ofrecen beneficios como `comedor` o `transporte`.
+| Archivo | Categoría | Paleta |
+|---|---|---|
+| `heatmap_lenguajes.png` | Lenguajes de programación | Azul |
+| `heatmap_bi_viz.png` | BI y Visualización | Naranja |
+| `heatmap_cloud_dw.png` | Cloud y Data Warehouse | Morado |
+| `heatmap_ingenieria.png` | Ingeniería de Datos | Verde |
+| `heatmap_ml.png` | ML / Ciencia de Datos | Rojo |
+| `heatmap_bbdd.png` | Bases de Datos y Entornos | Amarillo-Marrón |
 
-### 6. Segmentación Salario vs Rating (`scatter_salary_rating.png`)
+* **Cómo leer estos heatmaps:** Cada celda muestra el porcentaje de ofertas de ese clúster que exigen la herramienta. Los colores más oscuros indican mayor frecuencia.
+  - **Ejemplo práctico:** Si en `heatmap_ml.png` el Clúster 2 tiene valores altos en `tensorflow`, `pytorch` y `sklearn`, es el arquetipo **"Data Scientist / ML Engineer"**. Si `heatmap_bi_viz.png` muestra que el Clúster 0 está saturado de `excel` y `powerbi`, es el arquetipo **"Analista de Negocio Tradicional"**.
+
+### 10. Heatmap Global de Herramientas (`cluster_tools_heatmap.png`)
+Vista panorámica con las **50 herramientas** en una sola imagen de gran formato. Útil para comparar perfiles completos entre clústeres de un solo vistazo.
+
+### 11. Perfil Holístico - Heatmap Combinado (`cluster_combined_heatmap.png`)
+Combina las 50 herramientas tecnológicas con los 10 beneficios sociales. Define la cultura completa de la empresa.
+* **Cómo leer esta gráfica:** Permite cruzar stack tecnológico con política de empresa.
+  - **Ejemplo práctico:** Puedes descubrir que las empresas que piden tecnologías Cloud de vanguardia (`gcp`, `aws`) suelen tener porcentajes altísimos de `teletrabajo` y `seguro`, mientras que los clústeres enfocados en `excel` suelen ofrecer más `comedor` o `transporte`.
+
+### 12. Segmentación Salario vs Rating (`scatter_salary_rating.png`)
 Un gráfico de dispersión (`scatterplot`) que sitúa cada oferta en un eje 2D coloreado por clúster.
 * **Cómo leer esta gráfica:** 
   - Eje X = Nota de la empresa. Eje Y = Salario. 
   - Busca "nubes" de colores. Si los puntos verdes están arriba a la izquierda y los morados abajo a la derecha, significa que el modelo ha diferenciado entre **"Empresas tóxicas (baja nota) que pagan mucho para retener talento"** y **"Startups amadas (alta nota) que no pueden permitirse grandes sueldos"**. Si los colores están todos mezclados, significa que la relación salario-rating no fue el factor decisivo para que el algoritmo creara los clústeres.
 
-### 7. Impacto de la Exigencia Técnica (`boxplot_salary_vs_num_tools.png`)
-Calcula cuántas herramientas exige cada oferta en total (de 0 a 15) y grafica su relación con el salario, dividido por clúster.
+### 13. Impacto de la Exigencia Técnica (`boxplot_salary_vs_num_tools.png`)
+Calcula cuántas herramientas exige cada oferta en total (de 0 a 50) y grafica su relación con el salario, dividido por clúster.
 * **Cómo leer esta gráfica:** 
   - Eje X = Número total de herramientas pedidas. Eje Y = Salario. 
   - Observa la tendencia visual: ¿La curva general sube hacia la derecha? Si es así, el mercado laboral premia a los "todoterrenos" (más herramientas = más sueldo). 

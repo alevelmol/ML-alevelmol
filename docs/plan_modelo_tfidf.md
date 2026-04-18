@@ -35,3 +35,39 @@ En lugar de únicamente refinar manualmente, se automatizó un proceso de audito
 2. **Corrección de Columnas (Overrides)**: Las columnas donde ChatGPT había fallado en la detección, fueron reescritas y corregidas en el dataset con el patrón binario generado desde el parser determinista TF-IDF.
 3. **Control de Falsos Escenarios**: Se añadió una columna clave denominada `num_herramientas_falladas_chatgpt` para trazar la confiabilidad previa.
 4. **Guardado Final**: Se guardó el resultado robusto en `JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv`. Este fue el Dataframe inyectado posteriormente para entrenar el clústering de K-Prototypes con inputs exactos y libres del sesgo del LLM.
+
+---
+
+## FASE 6: Expansión del Vocabulario y Enriquecimiento del Dataset
+
+Una vez validado el pipeline inicial con las 15 herramientas originales, se amplió el vocabulario para capturar la cobertura tecnológica completa de las ofertas.
+
+### Motivación
+Las 15 herramientas de la FASE 2 eran las que ChatGPT había etiquetado previamente. Sin embargo, el mercado de análisis de datos incluye muchas más tecnologías relevantes (librerías de ML, bases de datos, herramientas de ingeniería de datos, plataformas cloud, etc.) que no estaban representadas como columnas en el dataset original.
+
+### Vocabulario Expandido
+Se definió `DATA_ANALYSIS_TOOLS`, un diccionario de **74 herramientas** organizadas en 7 categorías:
+
+| Categoría | Herramientas |
+|---|---|
+| Lenguajes | python, r, sql, scala, java, javascript, html, vba |
+| BI / Visualización | tableau, powerbi, looker, excel, qlik, mode, powerpoint |
+| Cloud / DW | aws, azure, gcp, snowflake, redshift, bigquery, databricks |
+| Ingeniería de datos | spark, hadoop, kafka, airflow, dbt, etl, git, docker, kubernetes, linux, api, hive |
+| ML / Ciencia de datos | pandas, numpy, scikit learn, tensorflow, pytorch, matplotlib, seaborn, plotly, spss, sas |
+| Bases de datos | mysql, postgresql, mongodb, oracle, json |
+| Entornos | jupyter |
+
+### Pipeline de Extracción Expandida
+1. **Input**: `JOBS_CON_HERRAMIENTAS_CORREGIDAS_TFIDF.csv` (dataset con las 15 columnas ya corregidas).
+2. **TF-IDF con vocabulario ampliado**: Mismo tokenizador y configuración que en FASE 3, pero con el vocabulario de 74 herramientas.
+3. **Detección de herramientas nuevas**: Se identificaron las herramientas detectadas que no existían aún como columnas en el dataset (55 herramientas nuevas).
+4. **Inserción en posición correcta**: Las nuevas columnas binarias (0/1) se insertaron **inmediatamente después de las 15 columnas de herramientas originales**, no al final, para mantener coherencia estructural.
+5. **Output intermedio**: `JOBS_CON_HERRAMIENTAS_TFIDF_EXPANDIDAS.csv` (113 columnas totales).
+
+### Limpieza y Filtrado del Dataset Final
+Para evitar columnas con poca representatividad estadística que añadirían ruido al modelo:
+- Se eliminaron **herramientas con menos de 10 registros positivos** (<1% de las 1.006 ofertas): cassandra, css, dynamodb, elasticsearch, flink, ggplot, grafana, jenkins, keras, metabase, minitab, powerquery, prefect, redis, rest api, sklearn, stata, superset, teradata, xml (20 herramientas).
+- Se eliminaron columnas de **metadata** ya procesada: `herramientas_tfidf`, `num_herramientas_falladas_chatgpt`.
+
+**Output final**: `JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv` — **91 columnas**, con **50 herramientas tecnológicas** y **10 beneficios** listos para el modelo.

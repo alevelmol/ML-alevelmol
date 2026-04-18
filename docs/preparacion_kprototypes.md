@@ -4,16 +4,21 @@ Este documento detalla el análisis del dataset `JOBS_COMPLETO_GPT.csv` y los pa
 
 ## 1. Análisis Inicial del Dataset
 
-El dataset contiene **1019 registros y 54 columnas**. Es una fuente de datos rica y adecuada para K-Prototypes porque combina diferentes tipos de variables:
+El dataset actual (`JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv`) contiene **1.006 registros y 91 columnas**. Es una fuente de datos rica y adecuada para K-Prototypes porque combina diferentes tipos de variables:
 
-*   **Variables Numéricas:** Salarios (`min_salary (GPT)`, `max_salary (GPT)`, `avg_salary (GPT)`), `Rating (GPT)`, `Company Age (GPT)`.
-*   **Variables Categóricas:** `Industria`, `Size (GPT)`, `Sector (GPT)`, `Revenue (€) (GPT)`, `Type of Ownership (GPT)`, `Nivel`, `Jornada`.
-*   **Variables Binarias (Booleanas o 0/1):** `Remoto`, habilidades tecnológicas (`python`, `excel`, `sql`, `aws`, etc.) y beneficios (`seguro`, `teletrabajo`, `curso`, etc.).
-*   **Texto Libre / Identificadores:** `Id`, `Job`, `Description`, `Company`, `Location`, `Headquarters (GPT)`.
-*   **Metadatos de LLM:** Columnas de control generadas por el prompt (ej. `Range Salary (LLM)`, `Desviation Range Salary`, etc.).
+*   **Variables Numéricas Escaladas (2):** `scaled_salary`, `scaled_rating` (versiones normalizadas de Min-Max de salario y rating original).
+*   **Variables Categóricas Base (5):** `Nivel`, `Sector (GPT)`, `Company Age (GPT)`, `Size (GPT)`, `Remoto`.
+*   **Variables Binarias de Herramientas (50):** Resultado del pipeline TF-IDF expandido. Incluye lenguajes, BI, cloud, ML, bases de datos y herramientas de ingeniería.
+*   **Variables Binarias de Beneficios (10):** `formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`.
+*   **Otras columnas:** Identificadores (`Id`), información de empresa y otros metadatos que pueden usarse para post-análisis pero no para entrenamiento.
 
 **¿Es el CSV correcto para empezar a implementar K-Prototypes directamente?**
-**No.** K-Prototypes es sensible a valores nulos, diferencias de escala en variables numéricas y variables de alta cardinalidad o texto libre. El dataset requiere limpieza y transformación antes de ser introducido al modelo.
+**Sí.** El dataset `JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv` ya ha sido sometido al pipeline completo de limpieza:
+- Variables numéricas escaladas (Min-Max).
+- Valores nulos tratados en fases previas.
+- Herramientas con representatividad insuficiente (<10 registros) ya descartadas.
+- Variables binarias listas para conversión a string y procesamiento por K-Prototypes.
+- Está listo para entrenamiento sin transformaciones adicionales.
 
 ---
 
@@ -83,10 +88,22 @@ Aportan el contexto de negocio de la oferta y la empresa:
 6.  `Size (GPT)`
 7.  `Remoto`
 
-### Variables Categóricas de Herramientas (15 variables)
+### Variables Categóricas de Herramientas (50 variables)
 *Nota: Originalmente valores 0/1. Deben convertirse a `str` antes del entrenamiento.*
-8 a 22: `python`, `excel`, `hadoop`, `spark`, `tableau`, `azure`, `sql`, `etl`, `snowflake`, `powerbi`, `aws`, `r`, `gcp`, `airflow`, `looker`
+
+Estas 50 herramientas provienen del pipeline TF-IDF expandido (`JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv`). Se organizan en 6 categorías temáticas:
+
+| Categoría | Herramientas |
+|---|---|
+| Lenguajes | `python`, `r`, `sql`, `scala`, `java`, `javascript`, `html`, `vba` |
+| BI / Visualización | `tableau`, `powerbi`, `looker`, `excel`, `qlik`, `mode`, `powerpoint` |
+| Cloud / DW | `aws`, `azure`, `gcp`, `snowflake`, `redshift`, `bigquery`, `databricks` |
+| Ingeniería de datos | `spark`, `hadoop`, `kafka`, `airflow`, `dbt`, `etl`, `git`, `docker`, `kubernetes`, `linux`, `api`, `hive` |
+| ML / Ciencia de datos | `pandas`, `numpy`, `scikit learn`, `tensorflow`, `pytorch`, `matplotlib`, `seaborn`, `plotly`, `spss`, `sas` |
+| Bases de datos y entornos | `mysql`, `postgresql`, `mongodb`, `oracle`, `json`, `jupyter` |
+
+Se descartaron las herramientas con menos de 10 registros positivos por ser estadísticamente poco relevantes para el modelo (<1% de las ofertas).
 
 ### Variables Categóricas de Beneficios (10 variables)
 *Nota: Originalmente valores 0/1. Deben convertirse a `str` antes del entrenamiento.*
-23 a 32: `formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`
+`formacion`, `familia`, `seguro`, `medico`, `guarderia`, `transporte`, `teletrabajo`, `curso`, `vehiculo`, `comedor`
