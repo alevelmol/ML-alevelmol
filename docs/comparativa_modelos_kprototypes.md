@@ -350,4 +350,196 @@ El modelo mejorado produce 4 segmentos interpretables, equilibrados y estadísti
 
 ---
 
+## 10. Comparativa de Código: `train_kprototype.py` vs `train_kprototype_improved.py`
+
+Esta sección detalla las diferencias de implementación entre ambos scripts, función por función.
+
+### 10.1 Carga y preparación de datos
+
+**Modelo base — `load_and_prepare_data()`**
+
+```python
+# Variables de entrada: 2 numéricas + 5 categóricas base + ~60 binarias como string
+num_cols      = ['scaled_salary', 'scaled_rating']
+cat_base_cols = ['Nivel', 'Sector (GPT)', 'Company Age (GPT)', 'Size (GPT)', 'Remoto']
+tools_cols    = ['python', 'r', 'sql', ...]   # ~50 columnas
+benefits_cols = ['formacion', 'familia', ...]  # 10 columnas
+
+# Las columnas binarias se convierten a string para forzar distancia de Hamming
+for col in tools_cols + benefits_cols:
+    df[col] = df[col].astype(str)
+
+# 67 columnas en total; 65 de ellas categóricas
+cat_indices = [df_model.columns.get_loc(col)
+               for col in cat_base_cols + tools_cols + benefits_cols]
+```
+
+**Modelo mejorado — `load_and_prepare_data_improved()`**
+
+```python
+# Feature engineering: las ~60 binarias se agregan en 8 scores numéricos
+all_tool_groups = {
+    'score_lenguajes':  TOOLS_LENGUAJES,   # 8 herramientas
+    'score_bi_viz':     TOOLS_BI_VIZ,      # 7 herramientas
+    'score_cloud_dw':   TOOLS_CLOUD_DW,    # 7 herramientas
+    'score_ingenieria': TOOLS_INGENIERIA,  # 7 herramientas
+    'score_devops':     TOOLS_DEVOPS,      # 5 herramientas
+    'score_ml':         TOOLS_ML,          # 10 herramientas
+    'score_bbdd':       TOOLS_BBDD,        # 6 herramientas
+}
+
+for score_col, tools in all_tool_groups.items():
+    present = [t for t in tools if t in df.columns]
+    df[score_col] = df[present].sum(axis=1).astype(float)
+
+df['score_beneficios'] = df[benefits_present].sum(axis=1).astype(float)
+df['total_tools']      = sum(df[[t for t in grp ...]].sum(axis=1) ...)
+
+# 16 columnas en total; solo 5 categóricas (las base)
+num_cols      = ['scaled_salary', 'scaled_rating',
+                 'score_lenguajes', 'score_bi_viz', 'score_cloud_dw',
+                 'score_ingenieria', 'score_devops', 'score_ml',
+                 'score_bbdd', 'score_beneficios', 'total_tools']
+cat_indices   = [df_model.columns.get_loc(c) for c in cat_base_cols]
+```
+
+**Diferencia clave:** el modelo base deja las ~60 columnas binarias como variables categóricas individuales; el mejorado las reduce a 8 scores numéricos mediante suma por dominio tecnológico, eliminando la maldición de la dimensionalidad categórica.
+
+---
+
+### 10.2 Selección de hiperparámetros
+
+**Modelo base — `find_optimal_k()`**
+
+```python
+# Solo registra el coste (inercia); gamma no se controla explícitamente
+for k in range(2, max_k + 1):
+    kproto = KPrototypes(n_clusters=k, init='Cao', n_init=3,
+                         verbose=0, random_state=42, n_jobs=-1)
+    clusters = kproto.fit_predict(matrix, categorical=cat_indices)
+    costs.append(kproto.cost_)
+```
+
+**Modelo mejorado — `tune_gamma()` + `find_optimal_k_improved()`**
+
+```python
+# Paso 1: búsqueda exhaustiva de gamma con K fijo
+for g in [0.1, 0.3, 0.5, 0.7, 1.0, 1.5, 2.0, 3.0]:
+    kp = KPrototypes(n_clusters=k, init='Cao', n_init=5,
+                     gamma=g, verbose=0, random_state=42, n_jobs=-1)
+    labels = kp.fit_predict(matrix, categorical=cat_indices)
+    m = evaluate_clustering(matrix, labels, kp.cost_)
+    # Mejor gamma = mayor Silhouette; en empate, menor Davies-Bouldin
+    ...
+
+# Paso 2: búsqueda de K con el gamma ya optimizado (coste + silhouette juntos)
+for k in range(2, max_k + 1):
+    kp = KPrototypes(n_clusters=k, init='Cao', n_init=5,
+                     gamma=best_gamma, verbose=0, random_state=42, n_jobs=-1)
+    labels = kp.fit_predict(matrix, categorical=cat_indices)
+    m = evaluate_clustering(matrix, labels, kp.cost_)
+    costs.append(m['cost'])
+    silhouettes.append(m['silhouette'])
+```
+
+**Diferencia clave:** el modelo base solo usa el coste para elegir K y deja gamma en el valor por defecto del inicializador Cao. El mejorado incorpora una búsqueda bidimensional: primero optimiza gamma con métricas externas y luego selecciona K observando coste y Silhouette de forma simultánea.
+
+---
+
+### 10.3 Validación del clustering
+
+El modelo base no implementa ninguna función de validación: el único indicador disponible es el coste interno de K-Prototypes.
+
+El modelo mejorado añade `evaluate_clustering()`, que calcula tres métricas externas sobre las columnas numéricas:
+
+```python
+def evaluate_clustering(matrix, labels, cost):
+    # Solo columnas que pueden convertirse a float (ignora strings categóricos)
+    num_matrix = matrix[:, [i for i in range(matrix.shape[1])
+                             if _is_numeric_col(matrix, i)]]
+
+    metrics = {'cost': cost}
+    metrics['silhouette']         = silhouette_score(num_matrix, labels,
+                                                     sample_size=3000, random_state=42)
+    metrics['davies_bouldin']     = davies_bouldin_score(num_matrix.astype(float), labels)
+    metrics['calinski_harabasz']  = calinski_harabasz_score(num_matrix.astype(float), labels)
+    return metrics
+```
+
+Esta función se reutiliza en `tune_gamma()`, `find_optimal_k_improved()` y `compare_models()`, lo que garantiza que todas las evaluaciones usan exactamente la misma lógica.
+
+---
+
+### 10.4 Entrenamiento final
+
+| Parámetro | Modelo base (`train_model`) | Modelo mejorado (`train_improved_model`) |
+|---|---|---|
+| `n_clusters` | 4 (fijo por defecto) | 4 (elegido tras el análisis de K) |
+| `init` | `'Cao'` | `'Cao'` |
+| `gamma` | Calculado por Cao (~0.073) | `best_gamma` (0.30 en ejecución real) |
+| `n_init` | 5 | **15** |
+| `verbose` | 1 | 1 |
+
+El aumento de `n_init` de 5 a 15 implica triple coste computacional en la fase de entrenamiento final, pero reduce sustancialmente el riesgo de converger a un mínimo local, especialmente relevante con el espacio de características más rico del modelo mejorado.
+
+---
+
+### 10.5 Persistencia del modelo
+
+**Modelo base**
+
+```python
+# Guarda el objeto KPrototypes directamente
+joblib.dump(model, 'models/kprototypes_model.pkl')
+
+# Pipeline mínimo: modelo + número de clústeres
+pipeline = {'model': model, 'n_clusters': k_optimo}
+joblib.dump(pipeline, 'models/kprototypes_pipeline.pkl')
+```
+
+**Modelo mejorado**
+
+```python
+# Pipeline completo: incluye gamma y tipo de features para reproducibilidad
+joblib.dump({
+    'model':        model_imp,
+    'n_clusters':   k_optimo,
+    'gamma':        best_gamma,
+    'feature_type': 'engineered_scores',   # documenta el tipo de representación
+}, 'models/kprototypes_improved_pipeline.pkl')
+```
+
+El modelo mejorado persiste también el valor de `gamma` y una etiqueta `feature_type`, lo que permite reproducir exactamente el mismo espacio de características al hacer predicciones sobre nuevas ofertas sin necesidad de consultar el código fuente.
+
+---
+
+### 10.6 Comparativa de outputs generados
+
+| Artefacto | Modelo base | Modelo mejorado |
+|---|---|---|
+| Gráfico del codo | `docs/codo_kprototypes.png` (solo coste) | `docs/codo_kprototypes_improved.png` (coste + Silhouette) |
+| Tuning de gamma | — | `docs/gamma_tuning.png` |
+| Comparativa de métricas | — | `docs/model_comparison.png` + `docs/model_comparison_metrics.csv` |
+| Modelo serializado | `models/kprototypes_model.pkl` + `kprototypes_pipeline.pkl` | `models/kprototypes_improved_pipeline.pkl` |
+| Dataset con clústeres | `data/JOBS_CLUSTERED.csv` (columna `Cluster`) | `data/JOBS_CLUSTERED_IMPROVED.csv` (columna `Cluster_Improved`) |
+| Visualizaciones | `docs/` | `docs/improved/` (carpeta separada para no solapar) |
+
+---
+
+### 10.7 Resumen de diferencias de código
+
+| Aspecto | Modelo base | Modelo mejorado |
+|---|---|---|
+| Representación de herramientas | ~60 columnas binarias como string (categórico) | 8 scores numéricos por dominio |
+| Dimensionalidad total | 67 columnas | 16 columnas |
+| Columnas categóricas | 65 | 5 |
+| Búsqueda de gamma | No (valor por defecto de Cao) | Sí, búsqueda sobre 8 valores |
+| Métricas de validación | Solo coste (inercia) | Coste + Silhouette + Davies-Bouldin + Calinski-Harabasz |
+| Función de evaluación reutilizable | No | Sí (`evaluate_clustering`) |
+| `n_init` en entrenamiento final | 5 | 15 |
+| Información en el pipeline guardado | `model`, `n_clusters` | `model`, `n_clusters`, `gamma`, `feature_type` |
+| Comparativa automática entre modelos | No | Sí (`compare_models`) |
+
+---
+
 *Modelos entrenados sobre `data/JOBS_CON_HERRAMIENTAS_TFIDF_LIMPIAS.csv` (1.006 ofertas). Scripts: `src/model/train_kprototype.py` y `src/model/train_kprototype_improved.py`. Métricas calculadas con `sklearn.metrics`.*
