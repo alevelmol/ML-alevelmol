@@ -48,6 +48,31 @@ def calculate_feature_importance(model, df_model, cat_indices):
     return importances
 
 def generate_model_diagnostics(df, model, df_model, cat_indices, output_dir="graphs"):
+    """Genera diagnósticos avanzados del modelo K-Prototypes entrenado.
+
+    Ejecuta tres análisis de interpretabilidad del modelo:
+    1. Feature Importance por permutación (Label Stability): mide cuántas
+       ofertas cambian de clúster al permutar cada variable, identificando
+       las variables más influyentes en la segmentación.
+    2. Perfilado de centroides numéricos: visualiza los valores escalados (0-1)
+       de los centroides para comparar clústeres en las variables continuas.
+    3. Composición categórica de los clústeres: gráficos de proporción por
+       Sector y Nivel de seniority para interpretar el "perfil" de cada clúster.
+
+    Args:
+        df: DataFrame con la columna 'Cluster' y todas las variables originales,
+            generalmente cargado desde 'data/JOBS_CLUSTERED.csv'.
+        model: Objeto KPrototypes entrenado y cargado desde disco.
+        df_model: DataFrame con las columnas exactas con las que se entrenó el
+                  modelo (mismo orden y tipos que durante el entrenamiento).
+        cat_indices: Lista de índices de columnas categóricas dentro de df_model,
+                     igual que la usada durante el entrenamiento.
+        output_dir: Directorio donde se guardarán los gráficos de diagnóstico.
+                    Por defecto 'graphs'.
+
+    Returns:
+        None. Los gráficos se guardan en disco en output_dir.
+    """
     os.makedirs(output_dir, exist_ok=True)
     
     # 1. Feature Importance (Permutation)
